@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>การกระทำ</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>กำหนดค่าแล้ว</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>กำหนดค่าแล้ว - ใส่ค่าใหม่เพื่อแทนที่</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>คำอธิบาย</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>เปิดใช้งาน</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>กรอกคีย์ลับ</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>การตั้งค่าทั่วไป</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>จัดการการตั้งค่าแอปพลิเคชันระดับโลก การเปลี่ยนแปลงการตั้งค่าที่มีการกำหนดค่าไว้แล้วเป็นแบบอ่านอย่างเดียว</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>ยังไม่ได้กำหนดค่า</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>รีเซ็ต</value>

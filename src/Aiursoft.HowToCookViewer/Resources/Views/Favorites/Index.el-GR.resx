@@ -30,5 +30,8 @@
   <data name="No favorites yet. Go to the recipes page and click ♥ to add some!" xml:space="preserve">
     <value>Δεν υπάρχουν ακόμη αγαπημένα. Πηγαίνετε στη σελίδα συνταγών και κάντε κλικ στο ♥ για να προσθέσετε κάποια!</value>
   </data>
+  <data name="Total {0} recipe(s) favorited" xml:space="preserve">
+    <value>Σύνολο {0} συνταγές στα αγαπημένα</value>
+  </data>
 
 </root>

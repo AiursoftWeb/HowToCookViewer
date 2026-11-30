@@ -51,6 +51,9 @@
   <data name="Search Recipes" xml:space="preserve">
     <value>Pretraži recepte</value>
   </data>
+  <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
+    <value>Pretražite &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recepata na HowToCook</value>
+  </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>Pretraga na temelju AI-ja (vektorska baza podataka)</value>
   </data>
@@ -71,6 +74,9 @@
   </data>
   <data name="and discover something new to cook today." xml:space="preserve">
     <value>i otkrijte nešto novo za kuhanje danas.</value>
+  </data>
+  <data name="{0} recipes with photos" xml:space="preserve">
+    <value>{0} recepata s fotografijama</value>
   </data>
   <data name="‹ Prev" xml:space="preserve">
     <value>‹ Prethodna</value>

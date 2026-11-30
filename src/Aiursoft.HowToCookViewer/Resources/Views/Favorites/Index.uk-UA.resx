@@ -30,5 +30,8 @@
   <data name="No favorites yet. Go to the recipes page and click ♥ to add some!" xml:space="preserve">
     <value>Ще немає улюблених. Перейдіть на сторінку рецептів і натисніть ♥, щоб додати!</value>
   </data>
+  <data name="Total {0} recipe(s) favorited" xml:space="preserve">
+    <value>Всього улюблених рецептів: {0}</value>
+  </data>
 
 </root>

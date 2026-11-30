@@ -30,5 +30,8 @@
   <data name="No favorites yet. Go to the recipes page and click ♥ to add some!" xml:space="preserve">
     <value>目前尚無收藏。前往食譜頁面並點擊 ♥ 來新增！</value>
   </data>
+  <data name="Total {0} recipe(s) favorited" xml:space="preserve">
+    <value>共收藏 {0} 個食譜</value>
+  </data>
 
 </root>

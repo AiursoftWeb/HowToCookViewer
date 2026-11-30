@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>操作</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>已配置</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>已配置 - 输入新值以替换</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>描述</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>启用</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>输入密钥</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>全局设置</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>管理全局应用设置。配置覆盖项为只读。</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>未配置</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>重置</value>

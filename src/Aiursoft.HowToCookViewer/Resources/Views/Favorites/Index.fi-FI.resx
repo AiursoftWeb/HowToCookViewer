@@ -30,5 +30,8 @@
   <data name="No favorites yet. Go to the recipes page and click ♥ to add some!" xml:space="preserve">
     <value>Ei suosikkeja vielä. Siirry reseptisivulle ja napsauta ♥ lisätäksesi suosikkeja!</value>
   </data>
+  <data name="Total {0} recipe(s) favorited" xml:space="preserve">
+    <value>Yhteensä {0} suosikkireseptiä</value>
+  </data>
 
 </root>

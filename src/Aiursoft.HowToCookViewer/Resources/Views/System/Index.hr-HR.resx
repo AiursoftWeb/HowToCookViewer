@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=".NET Version" xml:space="preserve">
+      <data name="(32-bit)" xml:space="preserve">
+    <value>(32-bit)</value>
+  </data>
+  <data name="(64-bit)" xml:space="preserve">
+    <value>(64-bit)</value>
+  </data>
+  <data name=".NET Version" xml:space="preserve">
     <value>.NET verzija</value>
   </data>
   <data name="An overview of the application&apos;s server environment, process, and current request context." xml:space="preserve">
@@ -101,6 +107,9 @@
   </data>
   <data name="Path" xml:space="preserve">
     <value>Putanja</value>
+  </data>
+  <data name="Pending: {0}" xml:space="preserve">
+    <value>Očekivano: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Arhitektura procesa</value>

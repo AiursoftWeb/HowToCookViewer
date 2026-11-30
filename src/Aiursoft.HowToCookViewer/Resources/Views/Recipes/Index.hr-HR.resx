@@ -42,6 +42,9 @@
   <data name="Random Recipe" xml:space="preserve">
     <value>Nasumična receptura</value>
   </data>
+  <data name="Total {0} recipes" xml:space="preserve">
+    <value>Ukupno {0} recepata</value>
+  </data>
   <data name="Try again" xml:space="preserve">
     <value>Pokušaj ponovno</value>
   </data>

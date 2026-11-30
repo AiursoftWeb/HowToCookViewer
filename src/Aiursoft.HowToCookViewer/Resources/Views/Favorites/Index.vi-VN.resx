@@ -30,5 +30,8 @@
   <data name="No favorites yet. Go to the recipes page and click ♥ to add some!" xml:space="preserve">
     <value>Chưa có mục yêu thích nào. Hãy đến trang công thức nấu ăn và nhấp vào ♥ để thêm vào!</value>
   </data>
+  <data name="Total {0} recipe(s) favorited" xml:space="preserve">
+    <value>Tổng cộng {0} công thức được yêu thích</value>
+  </data>
 
 </root>

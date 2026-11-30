@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>Acties</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>Geconfigureerd</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>Geconfigureerd - voer een nieuwe waarde in om te vervangen</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Beschrijving</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>Ingeschakeld</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>Voer geheim in</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Algemene instellingen</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>Algemene toepassingsinstellingen beheren. Configuratie-overschrijvingen zijn alleen-lezen.</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>Niet geconfigureerd</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>Reset</value>

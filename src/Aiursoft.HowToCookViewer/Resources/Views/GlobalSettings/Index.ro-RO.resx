@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>Acțiuni</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>Configurat</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>Configurat - introduceți o valoare nouă pentru a înlocui</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Descriere</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>Activat</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>Introduceți secretul</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Setări globale</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>Gestionați setările globale ale aplicației. Suprascrierile de configurare sunt doar pentru citire.</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>Neconfigurat</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>Reset</value>
