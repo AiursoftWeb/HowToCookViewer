@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>Åtgärder</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>Konfigurerad</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>Konfigurerad – ange ett nytt värde för att ersätta</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Beskrivning</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>Aktiverat</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>Ange hemmelighet</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Globala inställningar</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>Hantera globala programinställningar. Konfigurationsskiftningar är skrivskyddade.</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>Inte konfigurerad</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>Återställ</value>

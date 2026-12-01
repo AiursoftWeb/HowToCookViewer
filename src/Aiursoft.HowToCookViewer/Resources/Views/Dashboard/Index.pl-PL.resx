@@ -237,6 +237,9 @@
   <data name="results for" xml:space="preserve">
     <value>results for</value>
   </data>
+  <data name="{0} recipes with photos" xml:space="preserve">
+    <value>{0} przepisów ze zdjęciami</value>
+  </data>
   <data name="‹ Prev" xml:space="preserve">
     <value>‹ Poprzednia</value>
   </data>

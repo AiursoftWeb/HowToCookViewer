@@ -30,5 +30,8 @@
   <data name="No favorites yet. Go to the recipes page and click ♥ to add some!" xml:space="preserve">
     <value>Inga favoriter ännu. Gå till receptsidan och klicka på ♥ för att lägga till några!</value>
   </data>
+  <data name="Total {0} recipe(s) favorited" xml:space="preserve">
+    <value>Totalt {0} recept markerade som favoriter</value>
+  </data>
 
 </root>

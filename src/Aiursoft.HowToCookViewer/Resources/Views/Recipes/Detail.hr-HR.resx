@@ -75,6 +75,12 @@
   <data name="Expert" xml:space="preserve">
     <value>Ekspert</value>
   </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>Omiljeno</value>
+  </data>
+  <data name="Favorited" xml:space="preserve">
+    <value>Spremljeno u omiljene</value>
+  </data>
   <data name="Hearty" xml:space="preserve">
     <value>Obilan</value>
   </data>
@@ -90,6 +96,9 @@
   <data name="Like" xml:space="preserve">
     <value>Sviđa mi se</value>
   </data>
+  <data name="Liked" xml:space="preserve">
+    <value>Sviđano</value>
+  </data>
   <data name="Login to comment" xml:space="preserve">
     <value>Prijavite se za komentar</value>
   </data>
@@ -104,6 +113,9 @@
   </data>
   <data name="Reply" xml:space="preserve">
     <value>Odgovori</value>
+  </data>
+  <data name="Reply to {0}..." xml:space="preserve">
+    <value>Odgovori {0}...</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>Pošalji odgovor</value>

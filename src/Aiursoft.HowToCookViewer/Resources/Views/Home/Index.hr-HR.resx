@@ -63,6 +63,9 @@
   <data name="Every recipe is automatically translated into 27 languages using AI, so you can cook in your native language." xml:space="preserve">
     <value>Svaki recept automatski se prevodi na 27 jezika uz pomoć veštačke inteligencije, pa možete kuhati na svom materinjem jeziku.</value>
   </data>
+  <data name="Explore {0} Free Recipes" xml:space="preserve">
+    <value>Istražite {0} besplatnih recepata</value>
+  </data>
   <data name="Free Forever" xml:space="preserve">
     <value>Besplatno zauvijek</value>
   </data>

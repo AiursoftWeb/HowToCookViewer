@@ -30,5 +30,8 @@
   <data name="No favorites yet. Go to the recipes page and click ♥ to add some!" xml:space="preserve">
     <value>아직 즐겨찾기가 없습니다. 레시피 페이지로 이동하여 ♥을 클릭하여 추가하세요!</value>
   </data>
+  <data name="Total {0} recipe(s) favorited" xml:space="preserve">
+    <value>총 {0}개의 레시피가 즐겨찾기에 추가되었습니다</value>
+  </data>
 
 </root>

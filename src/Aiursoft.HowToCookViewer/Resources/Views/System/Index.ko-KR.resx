@@ -108,6 +108,9 @@
   <data name="Path" xml:space="preserve">
     <value>경로</value>
   </data>
+  <data name="Pending: {0}" xml:space="preserve">
+    <value>대기 중: {0}</value>
+  </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>프로세스 아키텍처</value>
   </data>

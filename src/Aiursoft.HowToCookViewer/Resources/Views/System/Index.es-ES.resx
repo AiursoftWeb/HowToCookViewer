@@ -108,6 +108,9 @@
   <data name="Path" xml:space="preserve">
     <value>Ruta</value>
   </data>
+  <data name="Pending: {0}" xml:space="preserve">
+    <value>Pendiente: {0}</value>
+  </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Arquitectura del proceso</value>
   </data>

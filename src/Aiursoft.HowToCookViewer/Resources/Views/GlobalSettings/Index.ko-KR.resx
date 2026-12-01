@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>작업</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>구성됨</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>설정됨 - 새 값을 입력하여 교체</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>설명</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>사용됨</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>비밀 입력</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>전역 설정</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>전역 애플리케이션 설정을 관리합니다. 구성 재정의는 읽기 전용입니다.</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>구성되지 않음</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>초기화</value>

@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>कार्रवाई</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>कॉन्फ़िगर किया गया</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>कॉन्फ़िगर्ड - बदलने के लिए एक नया मान्य दर्ज करें</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>विवरण</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>सक्षम</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>गुप्त मूल्य दर्ज करें</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>सार्वविक विन्यास</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>सभी अनुप्रयोग सेटिंग्स को प्रबंधित करें। कॉन्फ़िगरेशन ओवरराइड्स सिर्फ़ पढ़ने के लिए हैं।</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>अव्यवस्थित</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>रीसेट</value>

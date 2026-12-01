@@ -237,6 +237,9 @@
   <data name="results for" xml:space="preserve">
     <value>results for</value>
   </data>
+  <data name="{0} recipes with photos" xml:space="preserve">
+    <value>사진이 있는 {0}개의 레시피</value>
+  </data>
   <data name="‹ Prev" xml:space="preserve">
     <value>‹ 이전</value>
   </data>

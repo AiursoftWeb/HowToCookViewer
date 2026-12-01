@@ -237,6 +237,9 @@
   <data name="results for" xml:space="preserve">
     <value>个搜索结果：</value>
   </data>
+  <data name="{0} recipes with photos" xml:space="preserve">
+    <value>{0} 个带图片的食谱</value>
+  </data>
   <data name="‹ Prev" xml:space="preserve">
     <value>‹ 上一页</value>
   </data>

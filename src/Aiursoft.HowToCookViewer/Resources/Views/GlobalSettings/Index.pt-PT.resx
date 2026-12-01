@@ -21,6 +21,12 @@
       <data name="Actions" xml:space="preserve">
     <value>Ações</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>Configurado</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>Configurado - insira um novo valor para substituir</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Descrição</value>
   </data>
@@ -30,11 +36,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>Ativado</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>Introduzir segredo</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Definições Globais</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>Gerir as definições globais da aplicação. As substituições de configuração são somente leitura.</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>Não configurado</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>Reiniciar</value>
