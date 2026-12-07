@@ -17,6 +17,9 @@ public class RecipeEmbeddingCache(ILogger<RecipeEmbeddingCache> logger)
 {
     private Dictionary<int, List<float[]>> _cache = [];
     private readonly Lock _lock = new();
+    private readonly Lock _queryLocksSync = new();
+    private readonly Dictionary<string, KeyedLockEntry> _queryLocks = new(StringComparer.Ordinal);
+    private readonly SemaphoreSlim _trimLock = new(1, 1);
     private const int MaxEntries = 10_000;
 
     public int Count
@@ -35,6 +38,97 @@ public class RecipeEmbeddingCache(ILogger<RecipeEmbeddingCache> logger)
                 copy[key] = new List<float[]>(list);
             }
             return copy;
+        }
+    }
+
+    /// <summary>
+    /// Acquires a per-query-hash lock so concurrent identical searches compute and persist
+    /// the query embedding once instead of racing into a duplicate-key database error.
+    /// </summary>
+    public async Task<IDisposable> AcquireQueryLockAsync(string cacheKey, CancellationToken ct)
+    {
+        KeyedLockEntry entry;
+        lock (_queryLocksSync)
+        {
+            if (!_queryLocks.TryGetValue(cacheKey, out entry!))
+            {
+                entry = new KeyedLockEntry();
+                _queryLocks[cacheKey] = entry;
+            }
+
+            entry.RefCount++;
+        }
+
+        try
+        {
+            await entry.Semaphore.WaitAsync(ct);
+        }
+        catch
+        {
+            ReleaseQueryLockReference(cacheKey, entry);
+            throw;
+        }
+
+        return new QueryLockLease(this, cacheKey, entry);
+    }
+
+    /// <summary>
+    /// Acquires a lock for trimming the SearchEmbeddings LRU cache so concurrent trims
+    /// do not race to delete the same oldest rows.
+    /// </summary>
+    public async Task<IDisposable> AcquireTrimLockAsync(CancellationToken ct)
+    {
+        await _trimLock.WaitAsync(ct);
+        return new SemaphoreLease(_trimLock);
+    }
+
+    private void ReleaseQueryLockReference(string cacheKey, KeyedLockEntry entry)
+    {
+        lock (_queryLocksSync)
+        {
+            entry.RefCount--;
+            if (entry.RefCount == 0)
+            {
+                _queryLocks.Remove(cacheKey);
+                entry.Semaphore.Dispose();
+            }
+        }
+    }
+
+    private sealed class KeyedLockEntry
+    {
+        public SemaphoreSlim Semaphore { get; } = new(1, 1);
+        public int RefCount;
+    }
+
+    private sealed class QueryLockLease(RecipeEmbeddingCache owner, string cacheKey, KeyedLockEntry entry) : IDisposable
+    {
+        private int _disposed;
+
+        public void Dispose()
+        {
+            if (Interlocked.Exchange(ref _disposed, 1) != 0)
+            {
+                return;
+            }
+
+            entry.Semaphore.Release();
+            owner.ReleaseQueryLockReference(cacheKey, entry);
+        }
+    }
+
+    private sealed class SemaphoreLease(SemaphoreSlim semaphore) : IDisposable
+    {
+        private int _disposed;
+
+        public void Dispose()
+        {
+            if (Interlocked.Exchange(ref _disposed, 1) != 0)
+            {
+                return;
+            }
+
+            semaphore.Release();
         }
     }
 
