@@ -16,9 +16,9 @@ public class RecipeVectorSearchTests
 {
     private const int VectorDimension = 1024;
 
+    private string _dbName = null!;
     private InMemoryContext _db = null!;
     private RecipeEmbeddingCache _cache = null!;
-    private IConfiguration _config = null!;
     private IMemoryCache _memoryCache = null!;
 
     // ─────────────────────────────────────────────────────────────────────────
@@ -28,9 +28,9 @@ public class RecipeVectorSearchTests
     [TestInitialize]
     public void Initialize()
     {
-        var dbName = "VectorSearchTest_" + Guid.NewGuid();
+        _dbName = "VectorSearchTest_" + Guid.NewGuid();
         var dbOptions = new DbContextOptionsBuilder<InMemoryContext>()
-            .UseInMemoryDatabase(dbName)
+            .UseInMemoryDatabase(_dbName)
             .Options;
         _db = new InMemoryContext(dbOptions);
         _cache = new RecipeEmbeddingCache(new LoggerFactory().CreateLogger<RecipeEmbeddingCache>());
@@ -69,12 +69,12 @@ public class RecipeVectorSearchTests
         await _db.SaveChangesAsync();
     }
 
-    private GlobalSettingsService CreateSettingsService()
+    private GlobalSettingsService CreateSettingsService(TemplateDbContext? db = null)
     {
-        _config = new ConfigurationBuilder()
+        var config = new ConfigurationBuilder()
             .AddInMemoryCollection(new Dictionary<string, string?>())
             .Build();
-        return new GlobalSettingsService(_db, _config, null!, _memoryCache, new Microsoft.AspNetCore.DataProtection.EphemeralDataProtectionProvider(), Microsoft.Extensions.Logging.Abstractions.NullLogger<GlobalSettingsService>.Instance);
+        return new GlobalSettingsService(db ?? _db, config, null!, _memoryCache, new Microsoft.AspNetCore.DataProtection.EphemeralDataProtectionProvider(), Microsoft.Extensions.Logging.Abstractions.NullLogger<GlobalSettingsService>.Instance);
     }
 
     /// <summary>
@@ -161,13 +161,22 @@ public class RecipeVectorSearchTests
         return sb.ToString();
     }
 
-    private RecipeVectorSearchService CreateSearchService(HttpMessageHandler? handler = null)
+    private InMemoryContext CreateScopedContext()
     {
-        var settings = CreateSettingsService();
+        var dbOptions = new DbContextOptionsBuilder<InMemoryContext>()
+            .UseInMemoryDatabase(_dbName)
+            .Options;
+        return new InMemoryContext(dbOptions);
+    }
+
+    private RecipeVectorSearchService CreateSearchService(HttpMessageHandler? handler = null, TemplateDbContext? db = null)
+    {
+        var context = db ?? _db;
+        var settings = CreateSettingsService(context);
         var httpClientFactory = handler != null
             ? new TestHttpClientFactory(handler)
             : (IHttpClientFactory)new TestHttpClientFactory(new FakeOllamaEmbedHandler());
-        return new RecipeVectorSearchService(_db, _cache, settings, httpClientFactory, new LoggerFactory().CreateLogger<RecipeVectorSearchService>());
+        return new RecipeVectorSearchService(context, _cache, settings, httpClientFactory, new LoggerFactory().CreateLogger<RecipeVectorSearchService>());
     }
 
     // ─────────────────────────────────────────────────────────────────────────
@@ -417,6 +426,82 @@ public class RecipeVectorSearchTests
     // ─────────────────────────────────────────────────────────────────────────
     // Tests: LRU cache behavior
     // ─────────────────────────────────────────────────────────────────────────
+
+    [TestMethod]
+    public async Task ConcurrentIdenticalSearches_ComputeAndCacheEmbeddingOnlyOnce()
+    {
+        await SeedGlobalSettingsAsync(useAiSearch: true, ollamaInstance: "http://localhost:11434", embeddingModel: "bge-m3");
+        await SeedRecipesWithEmbeddingsAsync();
+
+        var gatedHandler = new GatedCountingOllamaHandler();
+        await using var db1 = CreateScopedContext();
+        await using var db2 = CreateScopedContext();
+        await using var db3 = CreateScopedContext();
+
+        var service1 = CreateSearchService(gatedHandler, db1);
+        var service2 = CreateSearchService(gatedHandler, db2);
+        var service3 = CreateSearchService(gatedHandler, db3);
+
+        var t1 = service1.SearchAsync(db1.Recipes.AsNoTracking(), "番茄炒蛋", 1, 10);
+        await gatedHandler.FirstRequestStarted.Task.WaitAsync(TimeSpan.FromSeconds(5));
+
+        var t2 = service2.SearchAsync(db2.Recipes.AsNoTracking(), "番茄炒蛋", 1, 10);
+        var t3 = service3.SearchAsync(db3.Recipes.AsNoTracking(), "番茄炒蛋", 1, 10);
+
+        // Give concurrent callers time to queue behind the per-query lock.
+        await Task.Delay(100);
+        Assert.AreEqual(1, gatedHandler.CallCount,
+            "Concurrent identical searches should coalesce behind a single Ollama embed call.");
+
+        gatedHandler.ReleaseFirstRequest.TrySetResult();
+
+        var results = await Task.WhenAll(t1, t2, t3);
+        foreach (var (usedAi, _, _) in results)
+        {
+            Assert.IsTrue(usedAi);
+        }
+
+        Assert.AreEqual(1, gatedHandler.CallCount,
+            "Ollama should be called exactly once across concurrent identical searches.");
+        Assert.AreEqual(1, await _db.SearchEmbeddings.CountAsync(e => e.QueryText == HashKey("番茄炒蛋")),
+            "Exactly one SearchEmbedding row should be inserted without duplicate-key races.");
+    }
+
+    [TestMethod]
+    public async Task ConcurrentIdenticalSearches_CancelledWaiterDoesNotBlockOrCorruptLock()
+    {
+        await SeedGlobalSettingsAsync(useAiSearch: true, ollamaInstance: "http://localhost:11434", embeddingModel: "bge-m3");
+        await SeedRecipesWithEmbeddingsAsync();
+
+        var gatedHandler = new GatedCountingOllamaHandler();
+        await using var db1 = CreateScopedContext();
+        await using var db2 = CreateScopedContext();
+        await using var db3 = CreateScopedContext();
+
+        var service1 = CreateSearchService(gatedHandler, db1);
+        var service2 = CreateSearchService(gatedHandler, db2);
+        var service3 = CreateSearchService(gatedHandler, db3);
+
+        var t1 = service1.SearchAsync(db1.Recipes.AsNoTracking(), "宫保鸡丁", 1, 10);
+        await gatedHandler.FirstRequestStarted.Task.WaitAsync(TimeSpan.FromSeconds(5));
+
+        using var cts2 = new CancellationTokenSource();
+        var t2 = service2.SearchAsync(db2.Recipes.AsNoTracking(), "宫保鸡丁", 1, 10, cts2.Token);
+        await Task.Delay(50);
+        await cts2.CancelAsync();
+
+        await Assert.ThrowsAsync<OperationCanceledException>(() => t2);
+
+        gatedHandler.ReleaseFirstRequest.TrySetResult();
+        var (usedAi1, _, _) = await t1;
+        Assert.IsTrue(usedAi1);
+
+        // A subsequent request for the same query should still succeed from cache.
+        var (usedAi3, _, _) = await service3.SearchAsync(db3.Recipes.AsNoTracking(), "宫保鸡丁", 1, 10);
+        Assert.IsTrue(usedAi3);
+        Assert.AreEqual(1, gatedHandler.CallCount);
+        Assert.AreEqual(1, await _db.SearchEmbeddings.CountAsync(e => e.QueryText == HashKey("宫保鸡丁")));
+    }
 
     [TestMethod]
     public async Task CacheHit_UpdatesLastAccessedAt_WhenPastThrottle()
@@ -906,6 +991,39 @@ public class RecipeVectorSearchTests
                 Content = new StringContent(json, Encoding.UTF8, "application/json")
             };
             return Task.FromResult(httpResponse);
+        }
+    }
+
+    private class GatedCountingOllamaHandler : HttpMessageHandler
+    {
+        public int CallCount;
+        public TaskCompletionSource FirstRequestStarted { get; } = new(TaskCreationOptions.RunContinuationsAsynchronously);
+        public TaskCompletionSource ReleaseFirstRequest { get; } = new(TaskCreationOptions.RunContinuationsAsynchronously);
+
+        protected override async Task<HttpResponseMessage> SendAsync(
+            HttpRequestMessage request, CancellationToken ct)
+        {
+            var count = Interlocked.Increment(ref CallCount);
+            if (count == 1)
+            {
+                FirstRequestStarted.TrySetResult();
+                await ReleaseFirstRequest.Task.WaitAsync(ct);
+            }
+
+            var vector = new float[VectorDimension];
+            vector[0] = 1.0f;
+            vector[1] = 1.0f;
+
+            var response = new
+            {
+                embeddings = new[] { vector }
+            };
+
+            var json = JsonConvert.SerializeObject(response);
+            return new HttpResponseMessage(HttpStatusCode.OK)
+            {
+                Content = new StringContent(json, Encoding.UTF8, "application/json")
+            };
         }
     }
 }

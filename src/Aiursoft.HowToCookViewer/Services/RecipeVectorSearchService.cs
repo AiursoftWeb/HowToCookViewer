@@ -236,7 +236,28 @@ public class RecipeVectorSearchService(
         // prefix but differ later — those used to return each other's cached embedding.
         var cacheKey = ComputeQueryCacheKey(text);
 
-        // Check database cache first.
+        // Fast lock-free check for fresh cache hits that do not need an LRU timestamp write.
+        var fastCached = await db.SearchEmbeddings
+            .AsNoTracking()
+            .FirstOrDefaultAsync(e => e.QueryText == cacheKey, ct);
+
+        if (fastCached != null)
+        {
+            var fastVector = EmbeddingHelper.Deserialize(fastCached.Embedding);
+            if (fastVector != null &&
+                fastVector.Length == expectedDimension &&
+                DateTime.UtcNow - fastCached.LastAccessedAt < AccessThrottle)
+            {
+                return fastVector;
+            }
+        }
+
+        // Serialize cache misses, dimension replacements, and LRU timestamp bumps per query hash
+        // so concurrent identical searches compute and insert once instead of tripping MySQL's
+        // unique index (which causes EF Core to emit LogLevel.Error before throwing DbUpdateException).
+        using var queryLock = await cache.AcquireQueryLockAsync(cacheKey, ct);
+
+        // Re-check database cache after acquiring the per-query lock.
         var cached = await db.SearchEmbeddings
             .FirstOrDefaultAsync(e => e.QueryText == cacheKey, ct);
 
@@ -250,14 +271,29 @@ public class RecipeVectorSearchService(
                 if (now - cached.LastAccessedAt >= AccessThrottle)
                 {
                     cached.LastAccessedAt = now;
-                    await db.SaveChangesAsync(ct);
+                    try
+                    {
+                        await db.SaveChangesAsync(ct);
+                    }
+                    catch (DbUpdateConcurrencyException)
+                    {
+                        // Entry was evicted concurrently by TrimCacheAsync; detach and return vector.
+                        db.Entry(cached).State = EntityState.Detached;
+                    }
                 }
 
                 return vector;
             }
 
             db.SearchEmbeddings.Remove(cached);
-            await db.SaveChangesAsync(ct);
+            try
+            {
+                await db.SaveChangesAsync(ct);
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                db.Entry(cached).State = EntityState.Detached;
+            }
         }
 
         // Compute embedding via Ollama.
@@ -313,16 +349,17 @@ public class RecipeVectorSearchService(
 
         // Cache the result in the database.
         var serialized = EmbeddingHelper.Serialize(embedding);
+        var nowUtc = DateTime.UtcNow;
+        var entity = new SearchEmbedding
+        {
+            QueryText = cacheKey,
+            Embedding = serialized,
+            CreatedAt = nowUtc,
+            LastAccessedAt = nowUtc
+        };
         try
         {
-            var now = DateTime.UtcNow;
-            db.SearchEmbeddings.Add(new SearchEmbedding
-            {
-                QueryText = cacheKey,
-                Embedding = serialized,
-                CreatedAt = now,
-                LastAccessedAt = now
-            });
+            db.SearchEmbeddings.Add(entity);
             await db.SaveChangesAsync(ct);
 
             // Trim to MaxCachedQueries entries (circular buffer).
@@ -330,7 +367,8 @@ public class RecipeVectorSearchService(
         }
         catch (DbUpdateException ex)
         {
-            // Race: another request already cached this query. Ignore.
+            // Multi-instance race: another replica already cached this query. Detach and continue.
+            db.Entry(entity).State = EntityState.Detached;
             logger.LogWarning(ex, "Failed to cache query embedding for '{Query}'. Likely a concurrent duplicate.", text);
         }
 
@@ -340,6 +378,8 @@ public class RecipeVectorSearchService(
     /// <summary>Remove least-recently-accessed entries if the cache exceeds the configured limit.</summary>
     private async Task TrimCacheAsync(CancellationToken ct)
     {
+        using var trimLock = await cache.AcquireTrimLockAsync(ct);
+
         var limit = await settingsService.GetIntSettingAsync(SettingsMap.EmbeddingQueryCacheLimit);
         if (limit <= 0) limit = 2000;
 
@@ -354,7 +394,17 @@ public class RecipeVectorSearchService(
         if (toDelete.Count > 0)
         {
             db.SearchEmbeddings.RemoveRange(toDelete);
-            await db.SaveChangesAsync(ct);
+            try
+            {
+                await db.SaveChangesAsync(ct);
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                foreach (var entry in toDelete)
+                {
+                    db.Entry(entry).State = EntityState.Detached;
+                }
+            }
         }
     }
 
