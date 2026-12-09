@@ -1,16 +1,16 @@
+using System.Globalization;
 using System.Security.Claims;
+using System.Security.Cryptography;
 using Aiursoft.HowToCookViewer.Configuration;
 using Aiursoft.HowToCookViewer.Models.AgentViewModels;
 using Aiursoft.HowToCookViewer.Services;
 using Aiursoft.HowToCookViewer.Services.Agents;
 using Aiursoft.WebTools.Attributes;
-using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.HowToCookViewer.Controllers;
 
-[Authorize]
 [LimitPerMin]
 public sealed class AgentController(
     GlobalSettingsService settings,
@@ -18,29 +18,41 @@ public sealed class AgentController(
     RecipeConversationService conversations,
     IStringLocalizer<AgentController> localizer) : Controller
 {
+    public const string AnonymousOwnerCookieName = "HowToCookViewer.AnonAgent";
+
     public static bool IsAgentConfigured(string? endpoint, string? agentModel) =>
         Uri.TryCreate(endpoint, UriKind.Absolute, out var uri) &&
         uri.Scheme is "https" or "http" &&
         !string.IsNullOrWhiteSpace(agentModel);
 
     [HttpGet]
-    public async Task<IActionResult> Index() => this.StackView(await CreateModelAsync());
+    public async Task<IActionResult> Index()
+    {
+        if (!await CanAccessAgentAsync()) return Challenge();
+        return this.StackView(await CreateModelAsync());
+    }
 
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Index([Bind(nameof(IndexViewModel.Question))] IndexViewModel input,
         CancellationToken cancellationToken)
     {
+        if (!await CanAccessAgentAsync()) return Challenge();
         var model = await CreateModelAsync();
         model.Question = input.Question;
         if (string.IsNullOrWhiteSpace(input.Question) && ModelState.IsValid)
             ModelState.AddModelError(nameof(input.Question), localizer["Please enter a question."]);
         if (!ModelState.IsValid || !model.Configured) return this.StackView(model);
-        var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
-        if (string.IsNullOrWhiteSpace(userId)) return Challenge();
+        var actor = ResolveActor(createAnonymousCookieIfMissing: true);
+        if (actor?.Owner is null) return Challenge();
         try
         {
-            var result = await answers.AnswerAsync(userId, input.Question.Trim(), cancellationToken);
+            var result = await answers.AnswerAsync(
+                actor.Owner,
+                input.Question.Trim(),
+                cancellationToken,
+                actor.IsAnonymous,
+                actor.RateLimitKey);
             switch (result.Status)
             {
                 case RecipeAnswerStatus.Completed:
@@ -51,10 +63,21 @@ public sealed class AgentController(
                     model.StatusMessage = localizer["The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips."];
                     break;
                 case RecipeAnswerStatus.RateLimited:
-                    model.StatusMessage = localizer["Too many questions. Please wait a minute before trying again."];
+                    model.StatusMessage = actor.IsAnonymous
+                        ? string.Format(
+                            localizer["Anonymous visitors can ask up to 4 questions every 15 minutes. Try again in {0} min, or sign in for higher limits."].Value,
+                            FormatRetryMinutes(result.RetryAfter))
+                        : localizer["Too many questions. Please wait a minute before trying again."];
+                    break;
+                case RecipeAnswerStatus.AnonymousGlobalRateLimited:
+                    model.StatusMessage = string.Format(
+                        localizer["Guest assistant usage is temporarily at capacity. Try again in {0} min, or sign in to continue immediately."].Value,
+                        FormatRetryMinutes(result.RetryAfter));
                     break;
                 case RecipeAnswerStatus.Busy:
-                    model.StatusMessage = localizer["The assistant is busy or you already have a question in progress. Please try again shortly."];
+                    model.StatusMessage = actor.IsAnonymous
+                        ? localizer["The assistant is busy right now. Please try again shortly, or sign in for priority access."]
+                        : localizer["The assistant is busy or you already have a question in progress. Please try again shortly."];
                     break;
                 default:
                     model.StatusMessage = localizer["The assistant could not complete this request. Please try again later."];
@@ -74,42 +97,84 @@ public sealed class AgentController(
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> SendMessage([FromBody] SendMessageRequest input, CancellationToken cancellationToken)
     {
+        if (!await CanAccessAgentAsync()) return Challenge();
         if (!ModelState.IsValid || string.IsNullOrWhiteSpace(input.Message) || input.Message.Length > 2000)
             return ConversationJson(new { ErrorMessage = localizer["Please enter a question of at most 2000 characters."].Value }, 400);
         if (!(await CreateModelAsync()).Configured)
             return ConversationJson(new { ErrorMessage = localizer["The assistant is not configured."].Value }, 400);
-        var owner = User.FindFirstValue(ClaimTypes.NameIdentifier);
-        if (string.IsNullOrWhiteSpace(owner)) return Challenge();
+        var actor = ResolveActor(createAnonymousCookieIfMissing: true);
+        if (actor?.Owner is null) return Challenge();
+
         var result = await conversations.SendAsync(
-            owner,
+            actor.Owner,
             input.Message,
             input.ConversationId,
-            System.Globalization.CultureInfo.CurrentCulture.Name,
+            CultureInfo.CurrentCulture.Name,
             Request.PathBase.Value ?? string.Empty,
             cancellationToken,
-            input.CurrentDocumentPath);
+            input.CurrentDocumentPath,
+            actor.IsAnonymous,
+            actor.RateLimitKey);
         if (result.Error == "NotFound") return NotFound();
         if (result.Error is not null)
+        {
+            int? retryAfterSeconds = null;
+            if (result.RetryAfter is { } retryAfter)
+            {
+                retryAfterSeconds = Math.Max(1, (int)Math.Ceiling(retryAfter.TotalSeconds));
+                Response.Headers.RetryAfter = retryAfterSeconds.Value.ToString(CultureInfo.InvariantCulture);
+            }
+
+            var isRateOrBusy = result.Error is "Busy" or "RateLimited" or "AnonymousRateLimited" or "AnonymousGlobalRateLimited";
+            var errorMessage = result.Error switch
+            {
+                "AnonymousRateLimited" => string.Format(
+                    localizer["Anonymous visitors can ask up to 4 questions every 15 minutes. Try again in {0} min, or sign in for higher limits."].Value,
+                    FormatRetryMinutes(result.RetryAfter)),
+                "AnonymousGlobalRateLimited" => string.Format(
+                    localizer["Guest assistant usage is temporarily at capacity. Try again in {0} min, or sign in to continue immediately."].Value,
+                    FormatRetryMinutes(result.RetryAfter)),
+                "RateLimited" => localizer["Too many questions. Please wait a minute before trying again."].Value,
+                "Busy" when actor.IsAnonymous => localizer["The assistant is busy right now. Please try again shortly, or sign in for priority access."].Value,
+                "Busy" => localizer["The assistant is busy or you already have a question in progress. Please try again shortly."].Value,
+                _ => localizer["The request could not be started. Wait a moment or start a new conversation."].Value
+            };
+
             return ConversationJson(
-                new { ErrorMessage = localizer["The request could not be started. Wait a moment or start a new conversation."].Value },
-                result.Error is "Busy" or "RateLimited" ? 429 : 400);
+                new
+                {
+                    ErrorMessage = errorMessage,
+                    Code = result.Error,
+                    RetryAfterSeconds = retryAfterSeconds,
+                    SignInSuggested = actor.IsAnonymous && isRateOrBusy
+                },
+                isRateOrBusy ? 429 : 400);
+        }
+
         return ConversationJson(new { result.ConversationId });
     }
 
     [HttpGet]
     [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
-    public IActionResult Conversations()
+    public async Task<IActionResult> Conversations()
     {
-        var owner = User.FindFirstValue(ClaimTypes.NameIdentifier);
-        if (string.IsNullOrWhiteSpace(owner)) return Challenge();
-        return ConversationJson(new { Conversations = conversations.ListConversations(owner) });
+        if (!await CanAccessAgentAsync()) return Challenge();
+        var actor = ResolveActor(createAnonymousCookieIfMissing: false);
+        if (actor is null) return Challenge();
+        if (string.IsNullOrWhiteSpace(actor.Owner))
+            return ConversationJson(new { Conversations = Array.Empty<ConversationSummary>() });
+        return ConversationJson(new { Conversations = conversations.ListConversations(actor.Owner) });
     }
 
     [HttpGet]
     [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
-    public IActionResult Status(Guid conversationId)
+    public async Task<IActionResult> Status(Guid conversationId)
     {
-        var result = conversations.Status(User.FindFirstValue(ClaimTypes.NameIdentifier) ?? string.Empty, conversationId);
+        if (!await CanAccessAgentAsync()) return Challenge();
+        var actor = ResolveActor(createAnonymousCookieIfMissing: false);
+        if (actor is null) return Challenge();
+        if (string.IsNullOrWhiteSpace(actor.Owner)) return NotFound();
+        var result = conversations.Status(actor.Owner, conversationId);
         if (result is null) return NotFound();
         return ConversationJson(result with
         {
@@ -124,19 +189,93 @@ public sealed class AgentController(
 
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public IActionResult Cancel(Guid conversationId) =>
-        conversations.Cancel(User.FindFirstValue(ClaimTypes.NameIdentifier) ?? string.Empty, conversationId)
-            ? ConversationJson(new { success = true }) : NotFound();
+    public async Task<IActionResult> Cancel(Guid conversationId)
+    {
+        if (!await CanAccessAgentAsync()) return Challenge();
+        var actor = ResolveActor(createAnonymousCookieIfMissing: false);
+        if (actor is null) return Challenge();
+        if (string.IsNullOrWhiteSpace(actor.Owner)) return NotFound();
+        return conversations.Cancel(actor.Owner, conversationId)
+            ? ConversationJson(new { success = true })
+            : NotFound();
+    }
 
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public IActionResult Delete(Guid conversationId)
+    public async Task<IActionResult> Delete(Guid conversationId)
     {
-        var owner = User.FindFirstValue(ClaimTypes.NameIdentifier);
-        if (string.IsNullOrWhiteSpace(owner)) return Challenge();
-        var deleted = conversations.Delete(owner, conversationId);
+        if (!await CanAccessAgentAsync()) return Challenge();
+        var actor = ResolveActor(createAnonymousCookieIfMissing: false);
+        if (actor is null) return Challenge();
+        if (string.IsNullOrWhiteSpace(actor.Owner))
+            return ConversationJson(new { Deleted = false });
+        var deleted = conversations.Delete(actor.Owner, conversationId);
         return ConversationJson(new { Deleted = deleted });
     }
+
+    private async Task<bool> CanAccessAgentAsync()
+    {
+        if (User.Identity?.IsAuthenticated == true)
+            return true;
+        return await settings.GetBoolSettingAsync(SettingsMap.AllowAnonymousAgent);
+    }
+
+    private AgentActor? ResolveActor(bool createAnonymousCookieIfMissing)
+    {
+        if (User.Identity?.IsAuthenticated == true)
+        {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            return string.IsNullOrWhiteSpace(userId)
+                ? null
+                : new AgentActor(userId, userId, IsAnonymous: false);
+        }
+
+        var rateLimitKey = $"ip:{GetClientIp(HttpContext)}";
+        var existingToken = Request.Cookies[AnonymousOwnerCookieName];
+        if (IsValidAnonymousToken(existingToken))
+        {
+            return new AgentActor($"anon:{existingToken}", rateLimitKey, IsAnonymous: true);
+        }
+
+        if (!createAnonymousCookieIfMissing)
+        {
+            return new AgentActor(null, rateLimitKey, IsAnonymous: true);
+        }
+
+        var freshToken = RandomNumberGenerator.GetHexString(32, lowercase: true);
+        Response.Cookies.Append(AnonymousOwnerCookieName, freshToken, new CookieOptions
+        {
+            HttpOnly = true,
+            IsEssential = true,
+            SameSite = SameSiteMode.Lax,
+            Secure = Request.IsHttps,
+            MaxAge = TimeSpan.FromDays(1)
+        });
+        return new AgentActor($"anon:{freshToken}", rateLimitKey, IsAnonymous: true);
+    }
+
+    private static bool IsValidAnonymousToken(string? value)
+    {
+        if (value is not { Length: 32 }) return false;
+        foreach (var ch in value)
+        {
+            if (ch is not ((>= '0' and <= '9') or (>= 'a' and <= 'f')))
+                return false;
+        }
+        return true;
+    }
+
+    private static string GetClientIp(HttpContext context)
+    {
+        // Use only the address already validated by ForwardedHeadersMiddleware, never raw request headers.
+        var address = context.Connection.RemoteIpAddress;
+        return address?.IsIPv4MappedToIPv6 == true
+            ? address.MapToIPv4().ToString()
+            : address?.ToString() ?? "unknown";
+    }
+
+    private static int FormatRetryMinutes(TimeSpan? retryAfter) =>
+        Math.Max(1, (int)Math.Ceiling((retryAfter ?? TimeSpan.FromMinutes(1)).TotalMinutes));
 
     private static JsonResult ConversationJson(object value, int statusCode = 200) => new(value,
         new Newtonsoft.Json.JsonSerializerSettings
@@ -155,4 +294,6 @@ public sealed class AgentController(
             Configured = IsAgentConfigured(endpoint, agentModel)
         };
     }
+
+    private sealed record AgentActor(string? Owner, string RateLimitKey, bool IsAnonymous);
 }
