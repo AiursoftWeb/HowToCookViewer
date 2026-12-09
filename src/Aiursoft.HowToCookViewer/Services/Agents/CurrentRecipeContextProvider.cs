@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text;
 using System.Text.RegularExpressions;
 using Aiursoft.HowToCookViewer.Configuration;
@@ -208,11 +209,11 @@ public sealed class CurrentRecipeContextProvider(
         }
         if (context.Difficulty.HasValue)
         {
-            builder.Append("Difficulty: ").Append(context.Difficulty.Value).AppendLine(" stars");
+            builder.Append("Difficulty: ").Append(context.Difficulty.Value.ToString(CultureInfo.InvariantCulture)).AppendLine(" stars");
         }
         if (context.Calories.HasValue)
         {
-            builder.Append("Estimated Calories: ").Append(Math.Round(context.Calories.Value)).AppendLine(" kcal");
+            builder.Append("Estimated Calories: ").Append(Math.Round(context.Calories.Value).ToString(CultureInfo.InvariantCulture)).AppendLine(" kcal");
         }
 
         var safeRepoUrl = SanitizeHttpUrl(context.RepositoryUrl, 240);

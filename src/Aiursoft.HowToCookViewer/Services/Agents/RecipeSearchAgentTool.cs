@@ -310,16 +310,16 @@ public sealed class RecipeSearchAgentTool(
         sb.Append("# ").AppendLine(name);
         if (recipe.Difficulty > 0)
         {
-            sb.Append("Difficulty: ").Append(recipe.Difficulty).Append(" stars");
+            sb.Append("Difficulty: ").Append(recipe.Difficulty.ToString(CultureInfo.InvariantCulture)).Append(" stars");
             if (recipe.Calories.HasValue)
             {
-                sb.Append(" | Estimated Calories: ").Append(Math.Round(recipe.Calories.Value)).Append(" kcal");
+                sb.Append(" | Estimated Calories: ").Append(Math.Round(recipe.Calories.Value).ToString(CultureInfo.InvariantCulture)).Append(" kcal");
             }
             sb.AppendLine();
         }
         else if (recipe.Calories.HasValue)
         {
-            sb.Append("Estimated Calories: ").Append(Math.Round(recipe.Calories.Value)).AppendLine(" kcal");
+            sb.Append("Estimated Calories: ").Append(Math.Round(recipe.Calories.Value).ToString(CultureInfo.InvariantCulture)).AppendLine(" kcal");
         }
 
         if (!string.IsNullOrWhiteSpace(description))
