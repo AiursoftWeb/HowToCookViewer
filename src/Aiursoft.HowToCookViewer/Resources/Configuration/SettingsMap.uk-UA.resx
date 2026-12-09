@@ -27,11 +27,17 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Псевдонімне число для тестування.</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>Дозволити анонімного агента</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Дозволити користувачеві змінювати прізвисько</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Дозволити користувачам змінювати свій прізвисько на сторінці керування профілем.</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>Дозволити відвідувачам, які не ввійшли в систему, користуватися Асистентом рецептів із суворішими обмеженнями частоти (не більше 4 запитів на 15 хвилин на IP-адресу та загальний анонімний ліміт на весь сайт).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL домашньої сторінки бренду</value>
@@ -126,11 +132,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>Кінцевий пункт інтерфейсу чату OpenAI</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>Необов&apos;язкові додаткові вказівки щодо стилю для Асистента рецептів. Не може переопреділити правила закріплення або цитування.</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Логотип проекту</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Назва проекту</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>API-токен агента рецептів</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>Користувацька інструкція агента рецептів</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>Кінцева точка агента рецептів</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>Модель агента рецептів</value>
   </data>
   <data name="Show Voxihost Ad" xml:space="preserve">
     <value>Показувати рекламу Voxihost</value>
@@ -156,6 +177,9 @@
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>Ендпоінт Ollama API, що використовується спеціально для вбудовування (векторного пошуку). Якщо порожній, використовується загальний ендпоінт Ollama API.</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>Відкритий сумісний з OpenAI кінцевий пункт для завершення чату, призначений для інтерактивного помічника з рецептами. Наприклад, https://ollama.example.com/v1/chat/completions. Не стосується перекладу або вбудовування.</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>Адреса API завершення чату, сумісного з OpenAI, для перекладу рецептів, наприклад, https://ollama.example.com/api/chat/completions</value>
   </data>
@@ -171,6 +195,9 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>Токен носія для автентифікації з кінцевою точкою чату OpenAI, наприклад, sk-abc123... або 5a0fbdefa19f.... Залиште порожнім, якщо кінцева точка не вимагає автентифікації.</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>Bearer-токен для автентифікації з Recipe Agent Endpoint. Залиште порожнім, якщо кінцева точка не потребує автентифікації.</value>
+  </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
     <value>Токен Bearer для автентифікації з точкою входу Ollama для вбудовування. Заповнюється значенням Ollama API Token, коли порожній.</value>
   </data>
@@ -182,6 +209,9 @@
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>Назва моделі вбудовування, наприклад, bge-m3:latest. Має бути доступна в екземплярі Ollama для вбудовування. Використовується лише для пошуку за векторами, а не для перекладу.</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>Назва швидкої інтерактивної LLM-моделі, яка використовується Асистентом рецептів, наприклад, aiursoft-instruct:latest. Має бути доступною за адресою Recipe Agent Endpoint, вказаним вище.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Логотип проекту, який відображається в навбарі та футері. Підтримується jpg, png, svg.</value>

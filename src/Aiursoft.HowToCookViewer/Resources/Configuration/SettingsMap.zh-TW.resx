@@ -27,11 +27,17 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>測試用的虛擬數字。</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>允許匿名代理</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>允許使用者修改暱稱</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>允許使用者在個人檔案管理頁面中調整其暱稱。</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>允許未登入的訪客使用食譜助手，但適用更嚴格的使用頻率限制（每個 IP 每 15 分鐘最多 4 個問題，並受全站匿名配額限制）。</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>品牌首頁網址</value>
@@ -126,11 +132,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>OpenAI 對話端點</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>選用的補充風格指引，適用於 Recipe Assistant。無法覆寫接地或引用規則。</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>專案標誌</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>專案名稱</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>食譜代理 API 金鑰</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>食譜代理自訂指示</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>食譜代理端點</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>食譜代理模型</value>
   </data>
   <data name="Show Voxihost Ad" xml:space="preserve">
     <value>顯示 Voxihost 廣告</value>
@@ -156,6 +177,9 @@
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>專門用於嵌入（向量搜尋）的 Ollama API 端點。若為空，則回退至 Ollama API 端點。</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>專用於互動式食譜助理的 OpenAI 相容聊天補全端點。例如：https://ollama.example.com/v1/chat/completions。與翻譯或嵌入無關。</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>用於食譜翻譯的 OpenAI 相容聊天完成端點，例如 https://ollama.example.com/api/chat/completions</value>
   </data>
@@ -171,6 +195,9 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>用於向 OpenAI 聊天端點進行驗證的 Bearer Token，例如 sk-abc123... 或 5a0fbdefa19f.... 若該端點無需驗證，請留空。</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>用於 Recipe Agent Endpoint 驗證的 Bearer Token。若端點不需要驗證，請留空。</value>
+  </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
     <value>用於與嵌入 Ollama 端點進行身份驗證的載入權杖。當為空時，會回退至 Ollama API 權杖。</value>
   </data>
@@ -182,6 +209,9 @@
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>嵌入模型名稱，例如 bge-m3:latest。必須在「嵌入 Ollama 實例」中可用。僅用於向量搜尋，不用於翻譯。</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>食譜助手所使用的快速互動式 LLM 模型名稱，例如 aiursoft-instruct:latest。必須可在上方的食譜代理端點使用。</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>專案的標誌顯示於導覽列與頁尾。支援 jpg、png、svg 格式。</value>

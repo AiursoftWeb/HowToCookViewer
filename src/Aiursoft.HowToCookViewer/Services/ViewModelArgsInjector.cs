@@ -153,6 +153,7 @@ public class ViewModelArgsInjector(
         _ = localizer["Similar Recipes"];
     
         _ = localizer["Delete Account"];
+        _ = localizer["Cooking Assistant"];
     }
 
     public void InjectSimple(

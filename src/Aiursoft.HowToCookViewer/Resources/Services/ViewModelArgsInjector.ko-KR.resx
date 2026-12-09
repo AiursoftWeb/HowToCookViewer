@@ -90,6 +90,9 @@
   <data name="Condiments" xml:space="preserve">
     <value>양념류</value>
   </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>요리 도우미</value>
+  </data>
   <data name="Cooking Tips" xml:space="preserve">
     <value>요리 팁</value>
   </data>

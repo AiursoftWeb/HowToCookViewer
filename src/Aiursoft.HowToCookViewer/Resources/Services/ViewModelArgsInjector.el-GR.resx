@@ -90,6 +90,9 @@
   <data name="Condiments" xml:space="preserve">
     <value>Καρυκεύματα</value>
   </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Βοηθός Μαγειρικής</value>
+  </data>
   <data name="Cooking Tips" xml:space="preserve">
     <value>Συμβουλές μαγειρικής</value>
   </data>

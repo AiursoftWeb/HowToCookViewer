@@ -21,11 +21,17 @@
       <data name=" The link to the brand&apos;s home page." xml:space="preserve">
     <value>Poveznica na početnu stranicu brenda.</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>Dozvoli anonimnog agenta</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Dozvoli korisniku prilagodbu nadimka</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Dozvolite korisnicima da prilagode svoje nadimke na stranici za upravljanje profilom.</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>Dozvolite posjetiteljima koji nisu prijavljeni da koriste Recipe Assistant s strožim ograničenjima učestalosti (najviše 4 pitanja po 15 minuta po IP adresi i s proračunom za anonimne korisnike na razini cijele web stranice).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL početne stranice brenda</value>
@@ -93,11 +99,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>OpenAI Chat Endpoint</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>Opcionalna dodatna uputa o stilu za Asistenta za recepte. Ne može nadjačati pravila utemeljenosti ili citiranja.</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logotip projekta</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Naziv projekta</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>API žeton za Recept Agenta</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>Prilagođena uputa za receptni agent</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>Točka pristupa agenta za recepte</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>Model receptura agenta</value>
   </data>
   <data name="Show Vultr Promotion" xml:space="preserve">
     <value>Prikaži Vultr promociju</value>
@@ -114,6 +135,9 @@
   <data name="The Ollama API base URL used specifically for generating recipe and query embeddings (vector search). Only the host is used — /api/embed is appended automatically. Falls back to OpenAI Chat Endpoint when empty. E.g. https://ollama.example.com" xml:space="preserve">
     <value>Osnovna URL Ollama API-ja koja se koristi isključivo za generiranje ugrađenih (embedding) predstava recepata i upita (vektorsko pretraživanje). Koristi se samo domaćin — /api/embed se dodaje automatski. Ako je prazno, koristi se OpenAI Chat Endpoint. Primjer: https://ollama.example.com</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>OpenAI-kompatibilna točka za dovršavanje razgovora namijenjena interaktivnom pomoćniku za recepte. Npr. https://ollama.example.com/v1/chat/completions. Nije povezano s prijevodom ili ugrađivanjem.</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint used for recipe translation, ingredient extraction, and other LLM tasks. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to embedding/vector search." xml:space="preserve">
     <value>OpenAI-kompatibilna točka za chat completions koja se koristi za prijevod recepata, izdvajanje sastojaka i druge LLM zadatke. Primjer: https://ollama.example.com/v1/chat/completions. Nije povezano s embedding/vector pretragom.</value>
   </data>
@@ -123,11 +147,17 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>Bearer token za autenticiranje s OpenAI Chat Endpointom, npr. sk-abc123... ili 5a0fbdefa19f.... Ostavite prazno ako endpoint ne zahtijeva autenticiranje.</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>Bearer token za autenticiranje s Recipe Agent Endpointom. Ostavite prazno ako endpoint ne zahtijeva autenticiranje.</value>
+  </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
     <value>Naziv brend prikazan u podnožju.</value>
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>Naziv modela za ugrađivanje, npr. bge-m3:latest. Mora biti dostupan na Embedding Ollama Instanci. Koristi se samo za vektorsko pretraživanje, a ne za prijevod.</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>Naziv brzog interaktivnog LLM modela koji koristi Pomoćnik za recepte, npr. aiursoft-instruct:latest. Mora biti dostupan na Gornjoj točki pristupa agenta za recepte.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Logo projekta prikazan u navigacijskoj traci i podnožju. Podržava jpg, png, svg.</value>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>Activité de l&apos;agent</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Réponse</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>Posez une question sur les recettes indexées, les ingrédients ou les astuces culinaires. Les réponses incluent des références aux recettes ; vérifiez les détails dans les recettes originales.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>Interroger les recettes</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>Assistant</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>Connexion interrompue. Nouvelle tentative…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Assistant culinaire</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Mode invité : jusqu&apos;à 4 questions toutes les 15 minutes.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>Recettes correspondantes</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Nouvelle conversation</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>Appuyez sur Entrée pour envoyer et sur Maj+Entrée pour un retour à la ligne.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>Requête</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>Prêt pour une question de suivi.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>Recherche de recettes terminée</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>La recherche de recettes n’a pas pu être terminée</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>La recherche de recettes est en attente d&apos;approbation</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>Recherche des recettes et astuces indexées</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>Recherche de recettes et préparation de la réponse…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Se connecter</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Sources</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Arrêter</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Arrêt du tour en cours…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>L&apos;assistant n&apos;est pas configuré. Un administrateur doit configurer le point de terminaison de l&apos;agent de recettes et le modèle de l&apos;agent de recettes.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>La conversation a expiré ou n&apos;est plus accessible. Commencez une nouvelle conversation.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>La requête a échoué. Veuillez réessayer.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>Le tour a été annulé.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>Appel d&apos;outil</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>Afficher l&apos;activité de l&apos;agent</value>
+  </data>
+
+</root>

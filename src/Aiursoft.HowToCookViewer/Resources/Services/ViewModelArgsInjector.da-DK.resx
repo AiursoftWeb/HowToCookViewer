@@ -90,6 +90,9 @@
   <data name="Condiments" xml:space="preserve">
     <value>Krydderier</value>
   </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Madningsassistent</value>
+  </data>
   <data name="Cooking Tips" xml:space="preserve">
     <value>Madlavningstips</value>
   </data>

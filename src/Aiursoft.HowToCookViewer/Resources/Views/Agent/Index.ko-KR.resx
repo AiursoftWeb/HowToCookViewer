@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>에이전트 활동</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>답변</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>인덱싱된 레시피, 재료, 또는 조리 팁에 대해 질문을 하세요. 답변에는 레시피 참조가 포함되며, 세부 사항은 원본 레시피에서 확인하세요.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>레시피에 질문하기</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>어시스턴트</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>연결이 끊겼습니다. 다시 시도 중…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>요리 도우미</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>게스트 모드: 15분당 최대 4개의 질문을 할 수 있습니다.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>일치하는 레시피</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>새 대화</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>Enter를 눌러 전송하고, Shift+Enter를 눌러 줄바꿈을 합니다.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>쿼리</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>질문</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>추가 질문을 준비할 수 있습니다.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>레시피 검색 완료</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>레시피 검색을 완료할 수 없습니다.</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>레시피 검색 승인 대기 중</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>인덱싱된 레시피와 팁 검색 중</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>레시피를 검색하고 답변을 준비하는 중…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>로그인</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>출처</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>중지</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>현재 턴을 중지하는 중…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>어시스턴트가 구성되지 않았습니다. 관리자가 레시피 에이전드 엔드포인트와 레시피 에이전드 모델을 구성해야 합니다.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>대화 만료 또는 접근이 더 이상 불가능합니다. 새로운 대화를 시작하세요.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>요청에 실패했습니다. 다시 시도해 주세요.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>요청이 취소되었습니다.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>도구 호출</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>에이전트 활동 보기</value>
+  </data>
+
+</root>

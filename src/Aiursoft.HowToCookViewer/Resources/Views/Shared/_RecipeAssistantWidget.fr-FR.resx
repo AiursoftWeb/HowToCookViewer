@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Analyzing your question…" xml:space="preserve">
+    <value>Analyse de votre question…</value>
+  </data>
+  <data name="Ask Cooking Assistant" xml:space="preserve">
+    <value>Demander à l&apos;assistant cuisine</value>
+  </data>
+  <data name="Ask a question about recipes or cooking" xml:space="preserve">
+    <value>Posez une question sur les recettes ou la cuisine</value>
+  </data>
+  <data name="Ask about any recipe, ingredient, or cooking tip…" xml:space="preserve">
+    <value>Posez une question sur une recette, un ingrédient ou un conseil culinaire…</value>
+  </data>
+  <data name="Ask about this recipe or any dish…" xml:space="preserve">
+    <value>Posez une question sur cette recette ou tout autre plat…</value>
+  </data>
+  <data name="Broadening search across recipes…" xml:space="preserve">
+    <value>Élargissement de la recherche parmi les recettes…</value>
+  </data>
+  <data name="Connection interrupted. Reconnecting…" xml:space="preserve">
+    <value>Connexion interrompue. Reconnexion…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Assistant de cuisine</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Actuel</value>
+  </data>
+  <data name="Find similar dishes I can cook" xml:space="preserve">
+    <value>Trouver des plats similaires que je peux cuisiner</value>
+  </data>
+  <data name="Generating…" xml:space="preserve">
+    <value>Génération…</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Mode invité : 4 questions maximum toutes les 15 minutes.</value>
+  </data>
+  <data name="Hi! Ask me anything about cooking." xml:space="preserve">
+    <value>Salut ! Posez-moi toutes vos questions sur la cuisine.</value>
+  </data>
+  <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
+    <value>Je sais quelle recette vous consultez et je peux rechercher les ingrédients, les étapes et les conseils de cuisine sur HowToCook avec des références vérifiées.</value>
+  </data>
+  <data name="I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer." xml:space="preserve">
+    <value>Je recherche dans les recettes, ingrédients et astuces de cuisine indexés et j&apos;ajoute des références cliquables aux recettes dans chaque réponse.</value>
+  </data>
+  <data name="Minimize assistant" xml:space="preserve">
+    <value>Réduire l&apos;assistant</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Nouvelle conversation</value>
+  </data>
+  <data name="No direct match for this query" xml:space="preserve">
+    <value>Aucune correspondance directe pour cette requête</value>
+  </data>
+  <data name="No recent conversations yet." xml:space="preserve">
+    <value>Aucune conversation récente pour le moment.</value>
+  </data>
+  <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
+    <value>Lecture des recettes correspondantes et rédaction de la réponse…</value>
+  </data>
+  <data name="Recent conversations" xml:space="preserve">
+    <value>Conversations récentes</value>
+  </data>
+  <data name="Recipe &amp; cooking companion" xml:space="preserve">
+    <value>Recettes et compagnon de cuisine</value>
+  </data>
+  <data name="Recommend an easy beginner-friendly dinner recipe" xml:space="preserve">
+    <value>Recommander une recette de dîner facile pour débutants</value>
+  </data>
+  <data name="Remove conversation" xml:space="preserve">
+    <value>Supprimer la conversation</value>
+  </data>
+  <data name="Reviewed recipes" xml:space="preserve">
+    <value>Recettes consultées</value>
+  </data>
+  <data name="Search query" xml:space="preserve">
+    <value>Requête de recherche</value>
+  </data>
+  <data name="Searched recipes" xml:space="preserve">
+    <value>Recettes consultées</value>
+  </data>
+  <data name="Searching recipes and cooking tips…" xml:space="preserve">
+    <value>Recherche de recettes et d’astuces culinaires…</value>
+  </data>
+  <data name="Send question" xml:space="preserve">
+    <value>Envoyer la question</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Se connecter</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Sources</value>
+  </data>
+  <data name="Stop generating" xml:space="preserve">
+    <value>Arrêter la génération</value>
+  </data>
+  <data name="Stopped generating." xml:space="preserve">
+    <value>Génération arrêtée.</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Arrêt de la génération en cours…</value>
+  </data>
+  <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
+    <value>Résumez les ingrédients principaux et les étapes de cette recette</value>
+  </data>
+  <data name="The request could not be completed. Please try again." xml:space="preserve">
+    <value>La requête n&apos;a pas pu être terminée. Veuillez réessayer.</value>
+  </data>
+  <data name="This conversation expired. Start a new conversation to continue." xml:space="preserve">
+    <value>Cette conversation a expiré. Commencez une nouvelle conversation pour continuer.</value>
+  </data>
+  <data name="Understanding your question with this recipe…" xml:space="preserve">
+    <value>Analyse de votre question concernant cette recette…</value>
+  </data>
+  <data name="Up to 2 recent chats" xml:space="preserve">
+    <value>Jusqu&apos;à 2 discussions récentes</value>
+  </data>
+  <data name="Up to 5 recent chats" xml:space="preserve">
+    <value>Jusqu&apos;à 5 discussions récentes</value>
+  </data>
+  <data name="What can I cook with tomatoes and eggs?" xml:space="preserve">
+    <value>Que puis-je cuisiner avec des tomates et des œufs ?</value>
+  </data>
+  <data name="What tips or common mistakes should I watch out for in this dish?" xml:space="preserve">
+    <value>Quels conseils ou erreurs courantes dois-je surveiller pour ce plat ?</value>
+  </data>
+  <data name="turns" xml:space="preserve">
+    <value>tours</value>
+  </data>
+
+</root>

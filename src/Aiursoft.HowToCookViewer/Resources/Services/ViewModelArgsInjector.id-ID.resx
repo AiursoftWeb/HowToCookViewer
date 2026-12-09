@@ -90,6 +90,9 @@
   <data name="Condiments" xml:space="preserve">
     <value>Bumbu</value>
   </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Asisten Memasak</value>
+  </data>
   <data name="Cooking Tips" xml:space="preserve">
     <value>Tips Memasak</value>
   </data>

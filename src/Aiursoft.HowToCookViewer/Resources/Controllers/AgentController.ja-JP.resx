@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Anonymous visitors can ask up to 4 questions every 15 minutes. Try again in {0} min, or sign in for higher limits." xml:space="preserve">
+    <value>匿名の訪問者は15分間に最大4つの質問を行うことができます。{0}分後に再試行するか、より高い制限を受けるためにサインインしてください。</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>料理アシスタント</value>
+  </data>
+  <data name="Guest assistant usage is temporarily at capacity. Try again in {0} min, or sign in to continue immediately." xml:space="preserve">
+    <value>ゲストアシスタントの利用が現在、一時的に上限に達しています。{0}分後に再試行するか、サインインしてすぐにご利用ください。</value>
+  </data>
+  <data name="Please enter a question of at most 2000 characters." xml:space="preserve">
+    <value>2000文字以内の質問を入力してください。</value>
+  </data>
+  <data name="Please enter a question." xml:space="preserve">
+    <value>質問を入力してください。</value>
+  </data>
+  <data name="The assistant could not complete this request. Please try again later." xml:space="preserve">
+    <value>アシスタントはこのリクエストを完了できませんでした。しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="The assistant could not complete this turn. Please try again or start a new conversation." xml:space="preserve">
+    <value>アシスタントはこのターンを完了できませんでした。もう一度お試しください。または、新しい会話を開始してください。</value>
+  </data>
+  <data name="The assistant is busy or you already have a question in progress. Please try again shortly." xml:space="preserve">
+    <value>アシスタントが忙しいか、進行中の質問が既にあります。しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="The assistant is busy right now. Please try again shortly, or sign in for priority access." xml:space="preserve">
+    <value>アシスタントは現在、処理が混み合っています。しばらくしてから再度お試しください。または、サインインして優先アクセスをご利用ください。</value>
+  </data>
+  <data name="The assistant is not configured." xml:space="preserve">
+    <value>アシスタントが設定されていません。</value>
+  </data>
+  <data name="The assistant reached its step limit before completing this answer. Send a follow-up message to continue from the current conversation." xml:space="preserve">
+    <value>アシスタントは、この回答を完了する前にステップ数の上限に達しました。現在の会話から続行するには、フォローアップメッセージを送信してください。</value>
+  </data>
+  <data name="The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips." xml:space="preserve">
+    <value>インデックスに登録されたレシピや料理のコツでは、この質問に答える十分な根拠が見つかりませんでした。利用可能な料理、材料、または料理のコツについて質問してみてください。</value>
+  </data>
+  <data name="The request could not be started. Wait a moment or start a new conversation." xml:space="preserve">
+    <value>リクエストを開始できませんでした。しばらくお待ちいただくか、新しい会話を開始してください。</value>
+  </data>
+  <data name="Too many questions. Please wait a minute before trying again." xml:space="preserve">
+    <value>質問が多すぎます。1分ほど待ってから、もう一度お試しください。</value>
+  </data>
+
+</root>
