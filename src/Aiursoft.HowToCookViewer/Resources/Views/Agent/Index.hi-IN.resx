@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>एजेंट गतिविधि</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>उत्तर</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>सूचीबद्ध व्यंजनों, सामग्रियों या पकाने की टिप्स के बारे में प्रश्न पूछें। उत्तरों में व्यंजन संदर्भ शामिल हैं; मूल व्यंजनों में विवरण की पुष्टि करें।</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>रेसिपी से पूछें</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>सहायक</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>कनेक्शन विच्छिन्न। पुनः प्रयास जारी है…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>रसोई सहायक</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>अतिथि मोड: हर 15 मिनट में अधिकतम 4 प्रश्न।</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>मिलाने वाले रेसिपी</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>नई बातचीत</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>भेजने के लिए Enter दबाएं और नई पंक्ति के लिए Shift+Enter दबाएं।</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>प्रश्न</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>प्रश्न</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>अगले प्रश्न के लिए तैयार।</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>रेसिपी खोज पूर्ण हुई</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>रेसिपी खोज पूरी नहीं हो सकी</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>रेसिपी खोज अनुमोदन के लिए प्रतीक्षा कर रही है</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>सूचीबद्ध रेसिपी और टिप्स खोज रहे हैं</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>रेसिपी खोजी और उत्तर तैयार किया जा रहा है…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>साइन इन करें</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>स्रोत</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>रोकें</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>वर्तमान चाल रोक रहे हैं…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>सहायक कॉन्फ़िगर नहीं किया गया है। एक एडमिनिस्ट्रेटर को Recipe Agent Endpoint और Recipe Agent Model को कॉन्फ़िगर करना होगा।</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>संवाद समाप्त हो गया है या अब उपलब्ध नहीं है। एक नया संवाद शुरू करें।</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>अनुरोध विफल रहा। कृपया पुनः प्रयास करें।</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>चाल रद्द कर दी गई।</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>टूल कॉल</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>एजेंट गतिविधि देखें</value>
+  </data>
+
+</root>

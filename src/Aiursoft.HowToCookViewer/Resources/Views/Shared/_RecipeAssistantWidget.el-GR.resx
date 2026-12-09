@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Analyzing your question…" xml:space="preserve">
+    <value>Ανάλυση της ερώτησής σας…</value>
+  </data>
+  <data name="Ask Cooking Assistant" xml:space="preserve">
+    <value>Ρώτησε τον Βοηθό Μαγειρικής</value>
+  </data>
+  <data name="Ask a question about recipes or cooking" xml:space="preserve">
+    <value>Ρωτήστε μια ερώτηση σχετικά με συνταγές ή μαγειρική</value>
+  </data>
+  <data name="Ask about any recipe, ingredient, or cooking tip…" xml:space="preserve">
+    <value>Ρωτήστε για οποιαδήποτε συνταγή, υλικό ή συμβουλή μαγειρικής…</value>
+  </data>
+  <data name="Ask about this recipe or any dish…" xml:space="preserve">
+    <value>Ρωτήστε για αυτή τη συνταγή ή οποιοδήποτε πιάτο…</value>
+  </data>
+  <data name="Broadening search across recipes…" xml:space="preserve">
+    <value>Εύρυνση αναζήτησης σε συνταγές…</value>
+  </data>
+  <data name="Connection interrupted. Reconnecting…" xml:space="preserve">
+    <value>Η σύνδεση διακόπηκε. Επανασύνδεση…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Βοηθός Μαγειρικής</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Τρέχον</value>
+  </data>
+  <data name="Find similar dishes I can cook" xml:space="preserve">
+    <value>Βρες παρόμοια πιάτα που μπορώ να μαγειρέψω</value>
+  </data>
+  <data name="Generating…" xml:space="preserve">
+    <value>Δημιουργία…</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Λειτουργία επισκέπτη: έως 4 ερωτήσεις κάθε 15 λεπτά.</value>
+  </data>
+  <data name="Hi! Ask me anything about cooking." xml:space="preserve">
+    <value>Γεια σου! Ρώτα με οτιδήποτε για μαγειρική.</value>
+  </data>
+  <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
+    <value>Ξέρω ποια συνταγή görüntülüyorsunuz και μπορώ να αναζητήσω υλικά, βήματα και συμβουλές μαγειρέματος σε όλο το HowToCook με επαληθευμένες αναφορές.</value>
+  </data>
+  <data name="I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer." xml:space="preserve">
+    <value>Αναζητώ σε εγχειριδια συνταγών, υλικά και συμβουλές μαγειρικής και προσθέτω κλικάρσιμες αναφορές σε συνταγές σε κάθε απάντηση.</value>
+  </data>
+  <data name="Minimize assistant" xml:space="preserve">
+    <value>Ελαχιστοποίηση βοηθού</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Νέα συζήτηση</value>
+  </data>
+  <data name="No direct match for this query" xml:space="preserve">
+    <value>Καμία άμεση αντιστοίχιση για αυτό το ερώτημα</value>
+  </data>
+  <data name="No recent conversations yet." xml:space="preserve">
+    <value>Δεν υπάρχουν πρόσφατες συνομιλίες ακόμα.</value>
+  </data>
+  <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
+    <value>Ανάγνωση ταιριασμένων συνταγών και σύνταξη απάντησης…</value>
+  </data>
+  <data name="Recent conversations" xml:space="preserve">
+    <value>Πρόσφατες συζητήσεις</value>
+  </data>
+  <data name="Recipe &amp; cooking companion" xml:space="preserve">
+    <value>Συνταγές &amp; σύμμαχος μαγειρικής</value>
+  </data>
+  <data name="Recommend an easy beginner-friendly dinner recipe" xml:space="preserve">
+    <value>Προτείνε μια εύκολη συνταγή βραδινού γεύματος για αρχάριους</value>
+  </data>
+  <data name="Remove conversation" xml:space="preserve">
+    <value>Αφαίρεση συνομιλίας</value>
+  </data>
+  <data name="Reviewed recipes" xml:space="preserve">
+    <value>Συνταγές που εξετάστηκαν</value>
+  </data>
+  <data name="Search query" xml:space="preserve">
+    <value>Ερώτημα αναζήτησης</value>
+  </data>
+  <data name="Searched recipes" xml:space="preserve">
+    <value>Αναζήτηθηκαν συνταγές</value>
+  </data>
+  <data name="Searching recipes and cooking tips…" xml:space="preserve">
+    <value>Αναζήτηση συνταγών και συμβουλών μαγειρικής…</value>
+  </data>
+  <data name="Send question" xml:space="preserve">
+    <value>Αποστολή ερωτήματος</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Σύνδεση</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Πηγές</value>
+  </data>
+  <data name="Stop generating" xml:space="preserve">
+    <value>Διακοπή παραγωγής</value>
+  </data>
+  <data name="Stopped generating." xml:space="preserve">
+    <value>Η δημιουργία διακόπηκε.</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Διακοπή της τρέχουσας απάντησης…</value>
+  </data>
+  <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
+    <value>Συνοψίστε τα βασικά συστατικά και τα βήματα αυτής της συνταγής</value>
+  </data>
+  <data name="The request could not be completed. Please try again." xml:space="preserve">
+    <value>Η αίτηση δεν ολοκληρώθηκε. Παρακαλώ προσπαθήστε ξανά.</value>
+  </data>
+  <data name="This conversation expired. Start a new conversation to continue." xml:space="preserve">
+    <value>Αυτή η συνομιλία έληξε. Ξεκινήστε μια νέα συνομιλία για να συνεχίσετε.</value>
+  </data>
+  <data name="Understanding your question with this recipe…" xml:space="preserve">
+    <value>Κατανοώ την ερώτησή σας με αυτή τη συνταγή…</value>
+  </data>
+  <data name="Up to 2 recent chats" xml:space="preserve">
+    <value>Έως 2 πρόσφατες συνομιλίες</value>
+  </data>
+  <data name="Up to 5 recent chats" xml:space="preserve">
+    <value>Έως 5 πρόσφατες συζητήσεις</value>
+  </data>
+  <data name="What can I cook with tomatoes and eggs?" xml:space="preserve">
+    <value>Τι μπορώ να μαγειρέψω με ντομάτες και αυγά;</value>
+  </data>
+  <data name="What tips or common mistakes should I watch out for in this dish?" xml:space="preserve">
+    <value>Ποια συμβουλές ή συνηθισμένα λάθη πρέπει να προσέξω σε αυτό το πιάτο;</value>
+  </data>
+  <data name="turns" xml:space="preserve">
+    <value>στροφές</value>
+  </data>
+
+</root>

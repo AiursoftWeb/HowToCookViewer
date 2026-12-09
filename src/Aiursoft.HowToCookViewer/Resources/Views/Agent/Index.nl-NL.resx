@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>Agentactiviteit</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Antwoord</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>Stel een vraag over de geïndexeerde recepten, ingrediënten of kooktips. Antwoorden bevatten referenties naar recepten; controleer de details in de oorspronkelijke recepten.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>Vraag de recepten</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>Assistent</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>Verbinding verbroken. Opnieuw proberen…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Kookhulp</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Gastmodus: maximaal 4 vragen per 15 minuten.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>Overeenkomende recepten</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Nieuw gesprek</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>Druk op Enter om te verzenden en op Shift+Enter voor een nieuwe regel.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>Query</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Vraag</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>Klaar voor een opvolgvraag.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>Receptzoekopdracht voltooid</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>Het zoeken naar recepten kon niet worden voltooid</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>Receptzoeking wacht op goedkeuring</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>Zoeken in geïndexeerde recepten en tips</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>Recepten zoeken en antwoord voorbereiden…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Inloggen</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Bronnen</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stoppen</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Huidige beurt wordt gestopt…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>De assistent is niet geconfigureerd. Een beheerder moet het Recipe Agent Endpoint en het Recipe Agent Model configureren.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>Het gesprek is verlopen of niet langer toegankelijk. Start een nieuw gesprek.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>De aanvraag is mislukt. Probeer het opnieuw.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>De beurt is geannuleerd.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>Tool call</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>Agentactiviteit weergeven</value>
+  </data>
+
+</root>
