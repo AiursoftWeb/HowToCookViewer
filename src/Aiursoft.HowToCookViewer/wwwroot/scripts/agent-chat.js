@@ -369,15 +369,26 @@
             saveState();
         }
 
-        function setStatusBanner(text) {
+        function setStatusBanner(text, showSignIn = false) {
             if (!statusEl) return;
+            statusEl.replaceChildren();
             if (!text) {
                 statusEl.hidden = true;
-                statusEl.textContent = '';
-            } else {
-                statusEl.textContent = text;
-                statusEl.hidden = false;
+                return;
             }
+            statusEl.append(document.createTextNode(text));
+            if (showSignIn) {
+                const loginHref = resolveSameOriginUrl(form.dataset.loginUrl);
+                if (loginHref) {
+                    statusEl.append(document.createTextNode(' '));
+                    const link = document.createElement('a');
+                    link.className = 'doc-assistant-status-link';
+                    link.href = loginHref;
+                    link.textContent = form.dataset.signInLabel || 'Sign in';
+                    statusEl.append(link);
+                }
+            }
+            statusEl.hidden = false;
         }
 
         function setBusy(nextBusy, cancelling = false) {
@@ -856,7 +867,7 @@
                     input.value = question;
                     autoResizeTextarea();
                     setBusy(false);
-                    setStatusBanner(result.ErrorMessage || form.dataset.error);
+                    setStatusBanner(result.ErrorMessage || form.dataset.error, result.SignInSuggested === true);
                     return;
                 }
 
@@ -1014,8 +1025,20 @@
             stop.disabled = !value || !id;
         }
 
-        function setStatus(message) {
-            status.textContent = message || '';
+        function setStatus(message, showSignIn = false) {
+            status.replaceChildren();
+            if (!message) return;
+            status.append(document.createTextNode(message));
+            if (showSignIn) {
+                const loginHref = resolveSameOriginUrl(form.dataset.loginUrl);
+                if (loginHref) {
+                    status.append(document.createTextNode(' '));
+                    const link = document.createElement('a');
+                    link.href = loginHref;
+                    link.textContent = form.dataset.signInLabel || 'Sign in';
+                    status.append(link);
+                }
+            }
         }
 
         function createActivity(events, open) {
@@ -1177,7 +1200,7 @@
                 if (response.redirected) throw new Error('authentication');
                 const result = await response.json();
                 if (!response.ok) {
-                    setStatus(result.ErrorMessage || form.dataset.error);
+                    setStatus(result.ErrorMessage || form.dataset.error, result.SignInSuggested === true);
                     setBusy(false);
                     return;
                 }

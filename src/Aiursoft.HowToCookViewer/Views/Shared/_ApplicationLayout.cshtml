@@ -10,11 +10,16 @@
     var isStandaloneAgentPage = string.Equals(currentController, "Agent", StringComparison.OrdinalIgnoreCase);
     var showFloatingAssistant = false;
 
-    if (!isStandaloneAgentPage && User.Identity?.IsAuthenticated == true)
+    if (!isStandaloneAgentPage)
     {
-        var agentEndpoint = await GlobalSettings.GetSettingValueAsync(SettingsMap.OpenAiAgentInstance);
-        var agentModel = await GlobalSettings.GetSettingValueAsync(SettingsMap.OpenAiAgentModel);
-        showFloatingAssistant = AgentController.IsAgentConfigured(agentEndpoint, agentModel);
+        var canUseAssistant = User.Identity?.IsAuthenticated == true ||
+            await GlobalSettings.GetBoolSettingAsync(SettingsMap.AllowAnonymousAgent);
+        if (canUseAssistant)
+        {
+            var agentEndpoint = await GlobalSettings.GetSettingValueAsync(SettingsMap.OpenAiAgentInstance);
+            var agentModel = await GlobalSettings.GetSettingValueAsync(SettingsMap.OpenAiAgentModel);
+            showFloatingAssistant = AgentController.IsAgentConfigured(agentEndpoint, agentModel);
+        }
     }
 
     string? currentPageKey = null;

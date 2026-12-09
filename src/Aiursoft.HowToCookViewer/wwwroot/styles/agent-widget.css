@@ -1069,6 +1069,33 @@ html[data-bs-theme="dark"] .doc-assistant-root {
     flex-shrink: 0;
 }
 
+.doc-assistant-guest-note {
+    font-size: 0.75rem;
+    color: var(--da-text-muted);
+    background: var(--da-surface-subtle);
+    border: 1px solid var(--da-border);
+    border-radius: 999px;
+    padding: 5px 11px;
+    margin: 0 auto 12px;
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    line-height: 1.35;
+}
+
+.doc-assistant-status-link {
+    color: var(--da-accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.doc-assistant-status-link:hover {
+    color: var(--da-accent-hover);
+}
+
 .doc-assistant-composer {
     padding: 10px 12px 12px;
     border-top: 1px solid var(--da-border);

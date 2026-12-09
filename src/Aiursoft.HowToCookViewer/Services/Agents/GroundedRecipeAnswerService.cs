@@ -7,13 +7,14 @@ using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.HowToCookViewer.Services.Agents;
 
-public enum RecipeAnswerStatus { Completed, InsufficientEvidence, RateLimited, Busy, ModelFailure, MaxIterations }
+public enum RecipeAnswerStatus { Completed, InsufficientEvidence, RateLimited, AnonymousGlobalRateLimited, Busy, ModelFailure, MaxIterations }
 
 public sealed record GroundedRecipeAnswer(
     string Answer,
     IReadOnlyList<RecipeCitation> Citations,
     bool HasSufficientEvidence,
-    RecipeAnswerStatus Status = RecipeAnswerStatus.Completed);
+    RecipeAnswerStatus Status = RecipeAnswerStatus.Completed,
+    TimeSpan? RetryAfter = null);
 
 public sealed record RecipeTurnContext(
     IReadOnlyList<RecipeCitation> PriorCitations,
@@ -90,21 +91,30 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
     public async Task<GroundedRecipeAnswer> AnswerAsync(
         string userKey,
         string question,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default,
+        bool isAnonymous = false,
+        string? rateLimitKey = null)
     {
         cancellationToken.ThrowIfCancellationRequested();
         if (string.IsNullOrWhiteSpace(question) || question.Length > 2000)
             throw new ArgumentException("Question must contain 1 to 2000 characters.", nameof(question));
 
-        var admission = await limiter.AcquireAsync(userKey, cancellationToken);
+        var admission = await limiter.AcquireAsync(userKey, rateLimitKey ?? userKey, isAnonymous, cancellationToken);
         using var lease = admission.Lease;
         if (lease is null)
         {
+            var status = admission.Status switch
+            {
+                AgentLimitStatus.RateLimited => RecipeAnswerStatus.RateLimited,
+                AgentLimitStatus.AnonymousGlobalRateLimited => RecipeAnswerStatus.AnonymousGlobalRateLimited,
+                _ => RecipeAnswerStatus.Busy
+            };
             return new GroundedRecipeAnswer(
                 string.Empty,
                 [],
                 false,
-                admission.Status == AgentLimitStatus.RateLimited ? RecipeAnswerStatus.RateLimited : RecipeAnswerStatus.Busy);
+                status,
+                admission.RetryAfter);
         }
 
         return (await ExecuteTurnAsync(

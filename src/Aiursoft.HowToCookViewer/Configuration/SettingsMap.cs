@@ -19,6 +19,7 @@ public class SettingsMap
     public const string OpenAiAgentModel = "OpenAiAgentModel";
     public const string OpenAiAgentApiToken = "OpenAiAgentApiToken";
     public const string OpenAiAgentCustomInstruction = "OpenAiAgentCustomInstruction";
+    public const string AllowAnonymousAgent = "AllowAnonymousAgent";
     public const string EmbeddingOllamaInstance = "EmbeddingOllamaInstance";
     public const string EmbeddingModel = "EmbeddingModel";
     public const string EmbeddingApiToken = "EmbeddingApiToken";
@@ -161,6 +162,14 @@ public class SettingsMap
             Description = Localizer["Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules."],
             Type = SettingType.Text,
             DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = AllowAnonymousAgent,
+            Name = Localizer["Allow Anonymous Agent"],
+            Description = Localizer["Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)."],
+            Type = SettingType.Bool,
+            DefaultValue = "True"
         },
         new GlobalSettingDefinition
         {

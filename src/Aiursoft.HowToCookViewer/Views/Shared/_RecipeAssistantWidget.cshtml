@@ -2,6 +2,9 @@
     var currentPageKey = ViewData["AssistantCurrentPageKey"] as string;
     var currentPageTitle = ViewData["AssistantCurrentPageTitle"] as string;
     var hasCurrentPage = !string.IsNullOrWhiteSpace(currentPageKey) && !string.IsNullOrWhiteSpace(currentPageTitle);
+    var isAuthenticated = User.Identity?.IsAuthenticated == true;
+    var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}";
+    var loginUrl = Url.Action("Login", "Account", new { returnUrl });
 }
 
 <div id="doc-assistant-widget"
@@ -97,7 +100,16 @@
              hidden>
             <div class="doc-assistant-history-head">
                 <span>@Localizer["Recent conversations"]</span>
-                <span class="doc-assistant-history-hint">@Localizer["Up to 5 recent chats"]</span>
+                <span class="doc-assistant-history-hint">
+                    @if (isAuthenticated)
+                    {
+                        @Localizer["Up to 5 recent chats"]
+                    }
+                    else
+                    {
+                        @Localizer["Up to 2 recent chats"]
+                    }
+                </span>
             </div>
             <div id="doc-assistant-history-list" class="doc-assistant-history-list"></div>
             <div id="doc-assistant-history-empty" class="doc-assistant-history-empty">
@@ -124,6 +136,16 @@
                         @Localizer["I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer."]
                     }
                 </p>
+                @if (!isAuthenticated)
+                {
+                    <p class="doc-assistant-guest-note">
+                        @Localizer["Guest mode: up to 4 questions every 15 minutes."]
+                        @if (!string.IsNullOrEmpty(loginUrl))
+                        {
+                            <a href="@loginUrl" class="doc-assistant-status-link">@Localizer["Sign in"]</a>
+                        }
+                    </p>
+                }
                 <div class="doc-assistant-starters">
                     @if (hasCurrentPage)
                     {
@@ -165,6 +187,8 @@
               data-cancel="@Url.Action("Cancel", "Agent")"
               data-conversations="@Url.Action("Conversations", "Agent")"
               data-delete="@Url.Action("Delete", "Agent")"
+              data-login-url="@(isAuthenticated ? string.Empty : loginUrl ?? string.Empty)"
+              data-sign-in-label="@Localizer["Sign in"]"
               data-history-current="@Localizer["Current"]"
               data-history-thinking="@Localizer["Generating…"]"
               data-history-delete="@Localizer["Remove conversation"]"
