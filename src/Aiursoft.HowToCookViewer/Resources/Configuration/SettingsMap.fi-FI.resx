@@ -27,11 +27,17 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Väliaikainen luku testaamista varten.</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>Salli anonyymi agentti</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Salli käyttäjän muokata nimimerkkiä</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Salli käyttäjien muuttaa nimimerkkiään profiilin hallintasivulla.</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>Salli vierailijoille, jotka eivät ole kirjautuneet sisään, käyttää Recipe Assistantia tiukemmissa nopeusrajoituksissa (enintään 4 kysymystä 15 minuutissa IP-osoitetta kohti ja koko sivuston anonyymi budjetti).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>Brändin kotisivun URL</value>
@@ -126,11 +132,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>OpenAI-keskustelupäätepiste</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>Valinnainen täydentävä tyyliohjeistus Reseptiavustajalle. Ei voi ohittaa ankkurointi- tai viittausmääriä.</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Projektin logo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projektin nimi</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>Reseptiagentin API-avain</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>Reseptiagentin mukautettu ohje</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>Reseptiagentin päätepiste</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>Reseptiagentin malli</value>
   </data>
   <data name="Show Voxihost Ad" xml:space="preserve">
     <value>Näytä Voxihost-mainos</value>
@@ -156,6 +177,9 @@
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>Ollama API -päätepiste, jota käytetään nimenomaan upottamiseen (vektorihaku). Tyhjänä käytetään oletuksena Ollama API -päätepistettä.</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>OpenAI-yhteensopiva chat completions -päätepiste, joka on tarkoitettu interaktiiviselle reseptiavustajalle. Esim. https://ollama.example.com/v1/chat/completions. Ei liity käännöksiin tai upotuksiin.</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>Avain OpenAI-yhteensopivaksi reseptien kääntämiseen, esim. https://ollama.example.com/api/chat/completions</value>
   </data>
@@ -171,6 +195,9 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>Bearer-tokenin todentautumiseen OpenAI Chat Endpointin kanssa, esim. sk-abc123... tai 5a0fbdefa19f.... Jätä tyhjäksi, jos päätepiste ei vaadi todentamista.</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>Bearer-avain Recipe Agent -päätepisteen todennustaan. Jätä tyhjäksi, jos päätepiste ei vaadi todennusta.</value>
+  </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
     <value>Kantatokeni Ollama-embedding-päätepisteen todentamiseen. Käyttää oletuksena Ollama API -tokenia, jos tyhjä.</value>
   </data>
@@ -182,6 +209,9 @@
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>Sulautusmallin nimi, esim. bge-m3:latest. Oltava saatavilla sulautusollama-instanssissa. Käytetään vain vektorihakuun, ei käännökseen.</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>Nopea interaktiivinen LLM-mallin nimi, jota Reseptiavustaja käyttää, esim. aiursoft-instruct:latest. Mallin on oltava käytettävissä yllä olevassa Reseptiagentin päätepisteessä.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Projektin logo näytetään navigointipalkissa ja alatunnisteessa. Tuki jpg, png, svg.</value>

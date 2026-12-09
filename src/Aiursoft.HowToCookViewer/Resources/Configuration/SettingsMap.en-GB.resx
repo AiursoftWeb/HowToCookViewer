@@ -27,11 +27,17 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>A dummy number for testing.</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>Allow Anonymous Agent</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Allow User Adjust Nickname</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Allow users to adjust their nickname in the profile management page.</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>Brand Home URL</value>
@@ -126,11 +132,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>OpenAI Chat Endpoint</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules.</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Project Logo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Project Name</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>Recipe Agent API Token</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>Recipe Agent Custom Instruction</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>Recipe Agent Endpoint</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>Recipe Agent Model</value>
   </data>
   <data name="Show Voxihost Ad" xml:space="preserve">
     <value>Show Voxihost Ad</value>
@@ -156,6 +177,9 @@
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty.</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding.</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions</value>
   </data>
@@ -171,6 +195,9 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication.</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication.</value>
+  </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
     <value>The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty.</value>
   </data>
@@ -182,6 +209,9 @@
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation.</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>The logo of the project displayed in the navbar and footer. Support jpg, png, svg.</value>

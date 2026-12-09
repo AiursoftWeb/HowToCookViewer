@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Anonymous visitors can ask up to 4 questions every 15 minutes. Try again in {0} min, or sign in for higher limits." xml:space="preserve">
+    <value>Les visiteurs anonymes peuvent poser jusqu&apos;à 4 questions toutes les 15 minutes. Réessayez dans {0} min, ou connectez-vous pour des limites plus élevées.</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Assistant de cuisine</value>
+  </data>
+  <data name="Guest assistant usage is temporarily at capacity. Try again in {0} min, or sign in to continue immediately." xml:space="preserve">
+    <value>L&apos;utilisation de l&apos;assistant invité est temporairement à capacité maximale. Réessayez dans {0} min, ou connectez-vous pour continuer immédiatement.</value>
+  </data>
+  <data name="Please enter a question of at most 2000 characters." xml:space="preserve">
+    <value>Veuillez saisir une question d&apos;au plus 2000 caractères.</value>
+  </data>
+  <data name="Please enter a question." xml:space="preserve">
+    <value>Veuillez saisir une question.</value>
+  </data>
+  <data name="The assistant could not complete this request. Please try again later." xml:space="preserve">
+    <value>L&apos;assistant n&apos;a pas pu terminer cette demande. Veuillez réessayer plus tard.</value>
+  </data>
+  <data name="The assistant could not complete this turn. Please try again or start a new conversation." xml:space="preserve">
+    <value>L&apos;assistant n&apos;a pas pu terminer ce tour. Veuillez réessayer ou démarrer une nouvelle conversation.</value>
+  </data>
+  <data name="The assistant is busy or you already have a question in progress. Please try again shortly." xml:space="preserve">
+    <value>L&apos;assistant est occupé ou vous avez déjà une question en cours. Veuillez réessayer dans un instant.</value>
+  </data>
+  <data name="The assistant is busy right now. Please try again shortly, or sign in for priority access." xml:space="preserve">
+    <value>L&apos;assistant est occupé en ce moment. Veuillez réessayer dans un instant ou vous connecter pour un accès prioritaire.</value>
+  </data>
+  <data name="The assistant is not configured." xml:space="preserve">
+    <value>L&apos;assistant n&apos;est pas configuré.</value>
+  </data>
+  <data name="The assistant reached its step limit before completing this answer. Send a follow-up message to continue from the current conversation." xml:space="preserve">
+    <value>L&apos;assistant a atteint sa limite d&apos;étapes avant de terminer cette réponse. Envoyez un message de suivi pour continuer à partir de la conversation actuelle.</value>
+  </data>
+  <data name="The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips." xml:space="preserve">
+    <value>Les recettes et astuces culinaires indexées ne fournissent pas suffisamment d&apos;éléments pour répondre à cette question. Veuillez essayer de poser des questions sur les plats, ingrédients ou astuces culinaires disponibles.</value>
+  </data>
+  <data name="The request could not be started. Wait a moment or start a new conversation." xml:space="preserve">
+    <value>La requête n’a pas pu être démarrée. Veuillez patienter un instant ou démarrer une nouvelle conversation.</value>
+  </data>
+  <data name="Too many questions. Please wait a minute before trying again." xml:space="preserve">
+    <value>Trop de questions. Veuillez attendre une minute avant de réessayer.</value>
+  </data>
+
+</root>

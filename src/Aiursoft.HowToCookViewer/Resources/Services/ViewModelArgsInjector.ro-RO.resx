@@ -90,6 +90,9 @@
   <data name="Condiments" xml:space="preserve">
     <value>Condimente</value>
   </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Asistent de gătit</value>
+  </data>
   <data name="Cooking Tips" xml:space="preserve">
     <value>Sfaturi de gătit</value>
   </data>

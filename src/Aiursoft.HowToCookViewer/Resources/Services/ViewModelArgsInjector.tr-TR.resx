@@ -90,6 +90,9 @@
   <data name="Condiments" xml:space="preserve">
     <value>Baharatlar</value>
   </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Yemek Asistanı</value>
+  </data>
   <data name="Cooking Tips" xml:space="preserve">
     <value>Yemek Pişirme İpuçları</value>
   </data>

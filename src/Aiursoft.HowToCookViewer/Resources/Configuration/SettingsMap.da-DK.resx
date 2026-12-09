@@ -27,11 +27,17 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Et dummytal til test.</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>Tillad anonym agent</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Tillad bruger at ændre apelation</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Tillad brugere at justere deres nickname på siden til at administrere profil.</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>Tillad besøgende, der ikke er logget ind, at bruge Recipe Assistant med strengere hastighedsbegrænsninger (op til 4 spørgsmål pr. 15 minutter pr. IP og et anonymt budget for hele webstedet).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>Brand Home URL</value>
@@ -126,11 +132,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>OpenAI Chat-endepunkt</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>Valgfri supplerende stilretningslinjer til Recipe Assistant. Kan ikke overskrive regler for grundlag og citation.</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Projekttast</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projektnavn</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>Recipe Agent API Token</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>Brugerdefineret instruktion til opskriftsagent</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>Opskriftagent-endpoint</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>Opskriftsagentmodel</value>
   </data>
   <data name="Show Voxihost Ad" xml:space="preserve">
     <value>Vis Voxihost-annonce</value>
@@ -156,6 +177,9 @@
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>Ollama API-endepunktet, der bruges specifikt til indlejring (vektorsøgning). Fallback til Ollama API-endepunkt, når det er tomt.</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>Den OpenAI-kompatible chat completions-endpoint, der er dedikeret til den interaktive Opskriftsassistent. F.eks. https://ollama.example.com/v1/chat/completions. Urelateret til oversættelse eller indlejring.</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>Endpointet til OpenAI-kompatible chat-afslutninger til opskriftsoversættelse, f.eks. https://ollama.example.com/api/chat/completions</value>
   </data>
@@ -171,6 +195,9 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>Bearer-tokenen til autentificering af OpenAI Chat Endpoint, f.eks. sk-abc123... eller 5a0fbdefa19f.... Efterlad tom, hvis endpointet ikke kræver autentificering.</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>Bærertokenet til godkendelse ved Recipe Agent Endpoint. Lad stå tomt, hvis endepunktet ikke kræver godkendelse.</value>
+  </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
     <value>Bearer-tokenen til autentificering med Ollama-endepunktet til indlejring. Fallback til Ollama API-token, når den er tom.</value>
   </data>
@@ -182,6 +209,9 @@
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>Navnet på indlejringmodellen, f.eks. bge-m3:latest. Skal være tilgængelig på Embedding Ollama Instance. Bruges kun til vektorsøgning, ikke til oversættelse.</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>Det hurtige interaktive LLM-modelnavn, der bruges af Recipe Assistant, f.eks. aiursoft-instruct:latest. Skal være tilgængeligt på Recipe Agent Endpoint ovenfor.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Det projektlogo, der vises i navigationen og foden. Støtter jpg, png, svg.</value>

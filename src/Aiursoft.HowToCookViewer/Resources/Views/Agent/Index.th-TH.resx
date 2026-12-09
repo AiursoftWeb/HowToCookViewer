@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>กิจกรรมของเอเจนต์</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>คำตอบ</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>ตั้งคำถามเกี่ยวกับสูตรอาหาร วัตถุดิบ หรือเคล็ดลับการปรุงอาหารที่จัดทำดัชนีไว้ คำตอบจะรวมถึงการอ้างอิงสูตรอาหาร ตรวจสอบรายละเอียดในสูตรอาหารต้นฉบับ</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>ถามสูตรอาหาร</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>ผู้ช่วย</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>การเชื่อมต่อถูกตัดขาด กำลังลองใหม่…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>ผู้ช่วยทำอาหาร</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>โหมดผู้เยี่ยมชม: ถามได้สูงสุด 4 คำถามทุก 15 นาที</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>สูตรอาหารที่ตรงกัน</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>บทสนทนาใหม่</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>กด Enter เพื่อส่ง และ Shift+Enter เพื่อขึ้นบรรทัดใหม่</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>Query</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>คำถาม</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>พร้อมสำหรับคำถามเพิ่มเติมแล้ว</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>การค้นหาคำสั่งเสร็จสมบูรณ์</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>การค้นหาคำสั่งทำอาหารไม่เสร็จสมบูรณ์</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>การค้นหาสูตรอาหารกำลังรอการอนุมัติ</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>กำลังค้นหาสูตรอาหารและเคล็ดลับที่จัดทำดัชนีแล้ว</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>กำลังค้นหาสูตรอาหารและเตรียมคำตอบ…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>เข้าสู่ระบบ</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>แหล่งที่มา</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>หยุด</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>กำลังหยุดการตอบปัจจุบัน…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>ผู้ช่วยยังไม่ได้ตั้งค่า ผู้ดูแลระบบต้องตั้งค่า Recipe Agent Endpoint และ Recipe Agent Model</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>การสนทนานี้หมดอายุหรือไม่สามารถเข้าถึงได้อีกต่อไป เริ่มการสนทนาใหม่</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>คำขอไม่สำเร็จ กรุณาลองใหม่</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>การดำเนินการถูกยกเลิกแล้ว</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>การเรียกใช้เครื่องมือ</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>ดูกิจกรรมของเอเจนต์</value>
+  </data>
+
+</root>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Anonymous visitors can ask up to 4 questions every 15 minutes. Try again in {0} min, or sign in for higher limits." xml:space="preserve">
+    <value>비로그인 방문자는 15분당 최대 4개의 질문을 할 수 있습니다. {0}분 후 다시 시도하거나, 더 높은 한도를 위해 로그인하세요.</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>요리 어시스턴트</value>
+  </data>
+  <data name="Guest assistant usage is temporarily at capacity. Try again in {0} min, or sign in to continue immediately." xml:space="preserve">
+    <value>게스트 어시스턴트 사용량이 일시적으로 한도에 도달했습니다. {0}분 후에 다시 시도하거나, 즉시 계속하려면 로그인하세요.</value>
+  </data>
+  <data name="Please enter a question of at most 2000 characters." xml:space="preserve">
+    <value>최대 2000자 이내의 질문을 입력해 주세요.</value>
+  </data>
+  <data name="Please enter a question." xml:space="preserve">
+    <value>질문을 입력해 주세요.</value>
+  </data>
+  <data name="The assistant could not complete this request. Please try again later." xml:space="preserve">
+    <value>어시스턴트가 이 요청을 완료하지 못했습니다. 나중에 다시 시도해 주세요.</value>
+  </data>
+  <data name="The assistant could not complete this turn. Please try again or start a new conversation." xml:space="preserve">
+    <value>어시스턴트가 이 턴을 완료하지 못했습니다. 다시 시도하거나 새로운 대화를 시작해 주세요.</value>
+  </data>
+  <data name="The assistant is busy or you already have a question in progress. Please try again shortly." xml:space="preserve">
+    <value>어시스턴트가 바쁘거나 이미 진행 중인 질문이 있습니다. 잠시 후 다시 시도해 주세요.</value>
+  </data>
+  <data name="The assistant is busy right now. Please try again shortly, or sign in for priority access." xml:space="preserve">
+    <value>현재 어시스턴트가 바쁘습니다. 잠시 후 다시 시도하거나, 우선 접속을 위해 로그인하세요.</value>
+  </data>
+  <data name="The assistant is not configured." xml:space="preserve">
+    <value>어시스턴트가 구성되지 않았습니다.</value>
+  </data>
+  <data name="The assistant reached its step limit before completing this answer. Send a follow-up message to continue from the current conversation." xml:space="preserve">
+    <value>어시스턴트가 이 답변을 완료하기 전에 단계 한도에 도달했습니다. 현재 대화에서 계속하려면 후속 메시지를 보내세요.</value>
+  </data>
+  <data name="The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips." xml:space="preserve">
+    <value>인덱싱된 레시피와 요리 팁으로는 이 질문에 대한 충분한 근거를 제공하지 못합니다. 이용 가능한 요리, 재료, 또는 요리 팁에 대해 질문해 보시기 바랍니다.</value>
+  </data>
+  <data name="The request could not be started. Wait a moment or start a new conversation." xml:space="preserve">
+    <value>요청을 시작할 수 없습니다. 잠시 기다리거나 새 대화를 시작하세요.</value>
+  </data>
+  <data name="Too many questions. Please wait a minute before trying again." xml:space="preserve">
+    <value>질문이 너무 많습니다. 1분 정도 기다린 후 다시 시도해 주세요.</value>
+  </data>
+
+</root>

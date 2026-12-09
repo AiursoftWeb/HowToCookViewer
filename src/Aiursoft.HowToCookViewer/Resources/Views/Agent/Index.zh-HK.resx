@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>代理活動</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>答案</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>就已索引嘅食譜、食材或者烹飪技巧提問。答案會包括食譜參考；請喺原本食譜中核實詳情。</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>向食譜查詢</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>助理</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>連線中斷。正在重試…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>烹飪助手</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>訪客模式：每15分鐘最多可提問4次。</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>符合嘅食譜</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>新對話</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>按 Enter 傳送，Shift+Enter 換行。</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>查詢</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>問題</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>可以提出後續問題。</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>食譜搜尋已完成</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>食譜搜尋未能完成</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>食譜搜尋正在等待批准</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>搜尋已索引嘅食譜同貼士</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>正在搜尋食譜並準備回答…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>登入</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>來源</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>正在停止目前回合…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>助理尚未設定。管理員必須設定 Recipe Agent Endpoint 及 Recipe Agent Model。</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>對話已過期或無法再存取。請開始新的對話。</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>請求失敗，請再試一次。</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>該回合已取消。</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>工具呼叫</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>檢視代理活動</value>
+  </data>
+
+</root>

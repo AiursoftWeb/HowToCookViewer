@@ -27,11 +27,17 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Sebuah angka contoh untuk pengujian.</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>Izinkan Agen Anonim</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Izinkan Pengguna Mengatur Nama Panggilan</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Izinkan pengguna menyesuaikan nama panggilan mereka di halaman pengelolaan profil.</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>Izinkan pengunjung yang belum masuk untuk menggunakan Recipe Assistant dengan batasan laju yang lebih ketat (maksimal 4 pertanyaan per 15 menit per IP dan anggaran anonim situs).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL Halaman Utama Merek</value>
@@ -126,11 +132,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>Titik Akhir Obrolan OpenAI</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>Panduan gaya tambahan opsional untuk Recipe Assistant. Tidak dapat menimpa aturan grounding atau sitasi.</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logo Proyek</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Nama Proyek</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>Token API Agen Resep</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>Instruksi Kustom Agen Resep</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>Endpoint Agen Resep</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>Model Agen Resep</value>
   </data>
   <data name="Show Voxihost Ad" xml:space="preserve">
     <value>Tampilkan Iklan Voxihost</value>
@@ -156,6 +177,9 @@
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>Endpoint API Ollama yang digunakan secara khusus untuk embedding (pencarian vektor). Akan kembali ke Endpoint API Ollama jika kosong.</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>Endpoint penyelesaian chat yang kompatibel dengan OpenAI yang didedikasikan untuk Asisten Resep interaktif. Contoh: https://ollama.example.com/v1/chat/completions. Tidak berkaitan dengan terjemahan atau embedding.</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>Titik akhir penyelesaian obrolan yang kompatibel dengan OpenAI untuk terjemahan resep, mis. https://ollama.example.com/api/chat/completions</value>
   </data>
@@ -171,6 +195,9 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>Token bearer untuk autentikasi dengan Endpoint Chat OpenAI, mis. sk-abc123... atau 5a0fbdefa19f.... Kosongkan jika endpoint tidak memerlukan autentikasi.</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>Token bearer untuk autentikasi dengan Recipe Agent Endpoint. Kosongkan jika endpoint tidak memerlukan autentikasi.</value>
+  </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
     <value>Token bearer untuk autentikasi dengan endpoint Ollama embedding. Menggunakan kembali Token API Ollama saat kosong.</value>
   </data>
@@ -182,6 +209,9 @@
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>Nama model embedding, mis. bge-m3:latest. Harus tersedia di Instance Ollama Embedding. Hanya digunakan untuk pencarian vektor, bukan untuk terjemahan.</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>Nama model LLM interaktif cepat yang digunakan oleh Asisten Resep, mis. aiursoft-instruct:latest. Harus tersedia di Endpoint Agen Resep di atas.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Logo proyek yang ditampilkan di navbar dan footer. Mendukung jpg, png, svg.</value>

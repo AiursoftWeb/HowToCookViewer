@@ -27,11 +27,17 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Ένας εικονικός αριθμός για δοκιμές.</value>
   </data>
+  <data name="Allow Anonymous Agent" xml:space="preserve">
+    <value>Επιτρέπει Αноνύμο Agent</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Επιτρέψτε στον Χρήστη να Τροποποιήσει το Παρασκήνιο Όνομα</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Επιτρέψτε στους χρήστες να τροποποιήσουν το ψευδώνυμό τους στη σελίδα διαχείρισης προφίλ.</value>
+  </data>
+  <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
+    <value>Επιτρέψτε σε επισκέπτες που δεν έχουν συνδεθεί να χρησιμοποιούν τον Βοηθό Συνταγών με αυστηρότερα όρια ρυθμού (έως 4 ερωτήσεις ανά 15 λεπτά ανά IP και ένα συνολικό ανώνυμο όριο για τον ιστότοπο).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL αρχικής σελίδας εμπορικού σήματος</value>
@@ -126,11 +132,26 @@
   <data name="OpenAI Chat Endpoint" xml:space="preserve">
     <value>Τερματικό σημείο συνομιλίας OpenAI</value>
   </data>
+  <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
+    <value>Προαιρετικές συμπληρωματικές οδηγίες ύφους για τον Βοηθό Συνταγών. Δεν μπορεί να καταργήσει τους κανόνες αλληλεπίδρασης ή παραπομπής.</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Λογότυπο Έργου</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Όνομα Έργου</value>
+  </data>
+  <data name="Recipe Agent API Token" xml:space="preserve">
+    <value>Διακριτικό API του Recipe Agent</value>
+  </data>
+  <data name="Recipe Agent Custom Instruction" xml:space="preserve">
+    <value>Προσαρμοσμένη Οδηγία για τον Πράκτορα Συνταγών</value>
+  </data>
+  <data name="Recipe Agent Endpoint" xml:space="preserve">
+    <value>Σημείο πρόσβασης Πράκτορα Συνταγών</value>
+  </data>
+  <data name="Recipe Agent Model" xml:space="preserve">
+    <value>Μοντέλο Recipe Agent</value>
   </data>
   <data name="Show Voxihost Ad" xml:space="preserve">
     <value>Προβολή διαφήμισης Voxihost</value>
@@ -156,6 +177,9 @@
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>Το endpoint API του Ollama που χρησιμοποιείται συγκεκριμένα για ενσωμάτωση (αναζήτηση διανυσμάτων). Επιστρέφει στο Endpoint API του Ollama όταν είναι κενό.</value>
   </data>
+  <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
+    <value>Το συμβατό με OpenAI τελικό σημείο συμπληρώσεων συνομιλίας που είναι αφιερωμένο στον διαδραστικό Βοηθό Συνταγών. Π.χ. https://ollama.example.com/v1/chat/completions. Δεν σχετίζεται με τη μετάφραση ή την ενσωμάτωση.</value>
+  </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>Το σημείο τερματισμού ολοκλήρωσης συνομιλιών συμβατό με OpenAI για μετάφραση συνταγών, π.χ. https://ollama.example.com/api/chat/completions</value>
   </data>
@@ -171,6 +195,9 @@
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>Το token bearer για την αυθεντικοποίηση με το OpenAI Chat Endpoint, π.χ. sk-abc123... ή 5a0fbdefa19f.... Αφήστε το κενό εάν το endpoint δεν απαιτεί αυθεντικοποίηση.</value>
   </data>
+  <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
+    <value>Το bearer token για την επαλήθευση ταυτότητας με το Recipe Agent Endpoint. Αφήστε το κενό αν το endpoint δεν απαιτεί επαλήθευση ταυτότητας.</value>
+  </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
     <value>Το token bearer για την αυθεντικοποίηση με το endpoint Ollama για embedding. Επιστρέφει στο Ollama API Token όταν είναι κενό.</value>
   </data>
@@ -182,6 +209,9 @@
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>Το όνομα του μοντέλου ενσωμάτωσης, π.χ. bge-m3:latest. Πρέπει να είναι διαθέσιμο στην Εγκατάσταση Ollama Ενσωμάτωσης. Χρησιμοποιείται μόνο για αναζήτηση διανυσμάτων, όχι για μετάφραση.</value>
+  </data>
+  <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
+    <value>Το όνομα του γρήγορου διαδραστικού μοντέλου LLM που χρησιμοποιείται από τον Βοηθό Συνταγών, π.χ. aiursoft-instruct:latest. Πρέπει να είναι διαθέσιμο στο Recipe Agent Endpoint παραπάνω.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον ποδοσκαλο. Υποστήριξη jpg, png, svg.</value>

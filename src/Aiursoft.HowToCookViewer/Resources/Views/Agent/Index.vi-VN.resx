@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>Hoạt động của trợ lý</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Câu trả lời</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>Hãy đặt câu hỏi về các công thức nấu ăn, nguyên liệu hoặc mẹo nấu ăn đã được lập chỉ mục. Các câu trả lời bao gồm tham chiếu công thức; hãy kiểm tra chi tiết trong các công thức gốc.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>Hỏi công thức</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>Trợ lý</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>Mất kết nối. Đang thử lại…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Trợ lý Nấu ăn</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Chế độ khách: tối đa 4 câu hỏi mỗi 15 phút.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>Công thức phù hợp</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Cuộc trò chuyện mới</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>Nhấn Enter để gửi và Shift+Enter để xuống dòng.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>Truy vấn</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Câu hỏi</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>Sẵn sàng cho câu hỏi tiếp theo.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>Tìm kiếm công thức đã hoàn tất</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>Không thể hoàn tất tìm kiếm công thức</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>Tìm kiếm công thức đang chờ phê duyệt</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>Đang tìm kiếm công thức và mẹo đã lập chỉ mục</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>Đang tìm công thức và chuẩn bị câu trả lời…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Nguồn tham khảo</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Đang dừng lượt hiện tại…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>Trợ lý chưa được cấu hình. Quản trị viên phải cấu hình Điểm cuối Agent Công thức và Mô hình Agent Công thức.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>Cuộc trò chuyện đã hết hạn hoặc không còn khả truy cập. Hãy bắt đầu một cuộc trò chuyện mới.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>Yêu cầu đã thất bại. Vui lòng thử lại.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>Lượt đã bị hủy bỏ.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>Gọi công cụ</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>Xem hoạt động của tác nhân</value>
+  </data>
+
+</root>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>Активность агента</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Ответ</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>Задайте вопрос об индексированных рецептах, ингредиентах или кулинарных советах. Ответы содержат ссылки на рецепты; проверяйте детали в исходных рецептах.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>Спросить у рецептов</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>Ассистент</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>Соединение прервано. Повторная попытка…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Помощник по готовке</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Гостевой режим: не более 4 вопросов каждые 15 минут.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>Найденные рецепты</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Новый диалог</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>Нажмите Enter для отправки и Shift+Enter для новой строки.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>Запрос</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Вопрос</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>Готово к следующему вопросу.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>Поиск рецептов завершён</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>Поиск рецептов не удалось завершить</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>Поиск рецептов ожидает одобрения</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>Поиск по индексированным рецептам и советам</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>Поиск рецептов и подготовка ответа…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Источники</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Остановить</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Остановка текущего хода…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>Помощник не настроен. Администратору необходимо настроить конечную точку агента рецептов и модель агента рецептов.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>Разговор истёк или больше недоступен. Начните новый разговор.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>Запрос не удался. Пожалуйста, повторите попытку.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>Ход был отменён.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>Вызов инструмента</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>Просмотр активности агента</value>
+  </data>
+
+</root>
