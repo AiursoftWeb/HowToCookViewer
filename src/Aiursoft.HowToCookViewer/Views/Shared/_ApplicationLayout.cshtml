@@ -1,0 +1,68 @@
+@using Aiursoft.HowToCookViewer.Configuration
+@using Aiursoft.HowToCookViewer.Controllers
+@using Aiursoft.HowToCookViewer.Services
+@inject GlobalSettingsService GlobalSettings
+@{
+    // ReSharper disable once Razor.LayoutNotResolved
+    Layout = "~/Layout/UiStackLayout.cshtml";
+
+    var currentController = ViewContext.RouteData.Values["controller"]?.ToString();
+    var isStandaloneAgentPage = string.Equals(currentController, "Agent", StringComparison.OrdinalIgnoreCase);
+    var showFloatingAssistant = false;
+
+    if (!isStandaloneAgentPage && User.Identity?.IsAuthenticated == true)
+    {
+        var agentEndpoint = await GlobalSettings.GetSettingValueAsync(SettingsMap.OpenAiAgentInstance);
+        var agentModel = await GlobalSettings.GetSettingValueAsync(SettingsMap.OpenAiAgentModel);
+        showFloatingAssistant = AgentController.IsAgentConfigured(agentEndpoint, agentModel);
+    }
+
+    string? currentPageKey = null;
+    string? currentPageTitle = null;
+    if (showFloatingAssistant)
+    {
+        switch (ViewContext.ViewData.Model)
+        {
+            case Aiursoft.HowToCookViewer.Models.RecipesViewModels.DetailViewModel recipeDetail:
+                currentPageKey = $"recipe:{recipeDetail.Recipe.Id}";
+                currentPageTitle = !string.IsNullOrWhiteSpace(recipeDetail.LocalizedRecipe?.LocalizedName)
+                    ? recipeDetail.LocalizedRecipe.LocalizedName
+                    : recipeDetail.Recipe.Name;
+                break;
+            case Aiursoft.HowToCookViewer.Models.TipsViewModels.DetailViewModel tipDetail:
+                currentPageKey = $"tip:{tipDetail.Tip.Id}";
+                currentPageTitle = !string.IsNullOrWhiteSpace(tipDetail.DisplayTitle)
+                    ? tipDetail.DisplayTitle
+                    : tipDetail.Tip.Title;
+                break;
+        }
+    }
+}
+@* ReSharper disable once Razor.LayoutNotResolved *@
+@section head {
+    @await RenderSectionAsync("head", required: false)
+}
+@* ReSharper disable once Razor.LayoutNotResolved *@
+@section styles {
+    @await RenderSectionAsync("styles", required: false)
+    @if (showFloatingAssistant)
+    {
+        <link rel="stylesheet" href="~/styles/agent-widget.css" asp-append-version="true" />
+    }
+}
+@RenderBody()
+@if (showFloatingAssistant)
+{
+    ViewData["AssistantCurrentPageKey"] = currentPageKey;
+    ViewData["AssistantCurrentPageTitle"] = currentPageTitle;
+    <partial name="_RecipeAssistantWidget" />
+}
+@* ReSharper disable once Razor.LayoutNotResolved *@
+@section scripts {
+    @if (showFloatingAssistant)
+    {
+        <script src="~/node_modules/@@aiursoft/uistack-markdown-ui/dist/index.global.js" asp-append-version="true" defer></script>
+        <script src="~/scripts/agent-chat.js" asp-append-version="true" defer></script>
+    }
+    @await RenderSectionAsync("scripts", required: false)
+}

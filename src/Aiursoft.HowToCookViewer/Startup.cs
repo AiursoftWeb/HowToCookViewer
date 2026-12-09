@@ -1,3 +1,5 @@
+using Aiursoft.AgentKit;
+using Aiursoft.AgentKit.AgentRunner;
 using Aiursoft.CSTools.Tools;
 using Aiursoft.Canon.TaskQueue;
 using Aiursoft.Canon.BackgroundJobs;
@@ -12,6 +14,7 @@ using Aiursoft.WebTools.Abstractions.Models;
 using Aiursoft.HowToCookViewer.InMemory;
 using Aiursoft.HowToCookViewer.MySql;
 using Aiursoft.HowToCookViewer.Services;
+using Aiursoft.HowToCookViewer.Services.Agents;
 using Aiursoft.HowToCookViewer.Services.Authentication;
 using Aiursoft.HowToCookViewer.Services.BackgroundJobs;
 using Aiursoft.HowToCookViewer.Sqlite;
@@ -58,6 +61,7 @@ public class Startup : IWebStartup
         // Services
         services.AddMemoryCache();
         services.AddHttpClient();
+        services.AddHttpClient("HowToCookAgentModel", client => client.Timeout = TimeSpan.FromSeconds(60));
         services.AddAssemblyDependencies(typeof(Startup).Assembly);
         services.AddSingleton<NavigationState<Startup>>();
         services.AddHttpContextAccessor();
@@ -69,6 +73,18 @@ public class Startup : IWebStartup
         services.AddSingleton<SearchConcurrencyLimiter>();
         services.AddScoped<SearchRequestFilter>();
         services.AddScoped<RecipeVectorSearchService>();
+        services.AddScoped<OpenAiCompatibleAgentModelClient>();
+        services.AddScoped<IAgentModelClient>(sp => sp.GetRequiredService<OpenAiCompatibleAgentModelClient>());
+        services.AddScoped<IAgentRunner>(sp => AgentRunnerFactory.CreateBounded(sp.GetRequiredService<IAgentModelClient>()));
+        services.AddScoped<RecipeSearchAgentTool>();
+        services.AddScoped<IRecipeAgentToolCatalog, RecipeAgentToolCatalog>();
+        services.AddSingleton(TimeProvider.System);
+        services.AddSingleton<AgentRequestLimiter>();
+        services.AddSingleton<IRecipeConversationQueue, RecipeConversationQueue>();
+        services.AddSingleton<RecipeConversationService>();
+        services.AddScoped<CurrentRecipeContextProvider>();
+        services.AddScoped<GroundedRecipeAnswerService>();
+        services.AddScoped<IRecipeTurnExecutor>(sp => sp.GetRequiredService<GroundedRecipeAnswerService>());
         services.AddScoped<IRecipeTranslationService, RecipeTranslationService>();
         services.AddGitRunner();
 

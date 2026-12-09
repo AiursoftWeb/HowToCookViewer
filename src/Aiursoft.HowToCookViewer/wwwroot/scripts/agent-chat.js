@@ -1,0 +1,1246 @@
+(() => {
+    'use strict';
+
+    const STORAGE_KEY = 'howtocookviewer.floatingAssistant.v1';
+
+    function resolveSameOriginUrl(rawUrl) {
+        if (!rawUrl || typeof rawUrl !== 'string') return null;
+        try {
+            const parsed = new URL(rawUrl, window.location.origin);
+            if (parsed.origin !== window.location.origin) return null;
+            if (!['http:', 'https:'].includes(parsed.protocol)) return null;
+            return parsed.href;
+        } catch {
+            return null;
+        }
+    }
+
+    function filterCuratedEvents(events) {
+        return (events || []).filter(event =>
+            event &&
+            event.IsMeta !== true &&
+            ['ToolCall', 'ToolExecution'].includes(event.Kind) &&
+            ['Proposed', 'Started', 'Succeeded', 'Failed', 'Deferred'].includes(event.Status)
+        ).slice(0, 20);
+    }
+
+    function renderMarkdownSafe(target, markdownText) {
+        try {
+            const renderFn = window.AiursoftMarkdownUi?.renderMarkdown;
+            if (typeof renderFn !== 'function') throw new Error('Markdown renderer unavailable');
+            target.innerHTML = renderFn(markdownText || '');
+        } catch {
+            target.style.whiteSpace = 'pre-wrap';
+            target.textContent = markdownText || '';
+        }
+    }
+
+    function upgradeInlineCitations(container, citations) {
+        const verified = new Map();
+        for (const citation of citations || []) {
+            const href = resolveSameOriginUrl(citation?.Url);
+            if (citation?.Label && href) {
+                verified.set(citation.Label, {
+                    href,
+                    title: citation.Title || citation.Label,
+                    shortLabel: citation.Label.replace(/^\[|\]$/g, '')
+                });
+            }
+        }
+        if (verified.size === 0) return;
+
+        const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, {
+            acceptNode(node) {
+                const parent = node.parentElement;
+                if (!parent) return NodeFilter.FILTER_REJECT;
+                if (parent.closest('pre, code, a')) return NodeFilter.FILTER_REJECT;
+                return /\[R\d+\]/.test(node.nodeValue || '')
+                    ? NodeFilter.FILTER_ACCEPT
+                    : NodeFilter.FILTER_SKIP;
+            }
+        });
+
+        const textNodes = [];
+        let current;
+        while ((current = walker.nextNode())) {
+            textNodes.push(current);
+        }
+
+        const tokenPattern = /(\[R\d+\])/g;
+        for (const textNode of textNodes) {
+            const parts = (textNode.nodeValue || '').split(tokenPattern);
+            if (parts.length <= 1) continue;
+            const fragment = document.createDocumentFragment();
+            let replaced = false;
+            for (const part of parts) {
+                const entry = verified.get(part);
+                if (entry) {
+                    const badge = document.createElement('a');
+                    badge.className = 'doc-inline-citation';
+                    badge.href = entry.href;
+                    badge.title = entry.title;
+                    badge.textContent = entry.shortLabel;
+                    fragment.append(badge);
+                    replaced = true;
+                } else if (part) {
+                    fragment.append(document.createTextNode(part));
+                }
+            }
+            if (replaced && textNode.parentNode) {
+                textNode.parentNode.replaceChild(fragment, textNode);
+            }
+        }
+    }
+
+    /* ======================================================================
+       1. Floating Bottom-Right Reading Assistant (#doc-assistant-widget)
+       ====================================================================== */
+    function initFloatingWidget(root) {
+        const panel = document.getElementById('doc-assistant-panel');
+        const backdrop = document.getElementById('doc-assistant-backdrop');
+        const toggleBtn = document.getElementById('doc-assistant-toggle');
+        const minimizeBtn = document.getElementById('doc-assistant-minimize');
+        const resetBtn = document.getElementById('doc-assistant-new');
+        const historyBtn = document.getElementById('doc-assistant-history-btn');
+        const historyBadge = document.getElementById('doc-assistant-history-badge');
+        const historyPopover = document.getElementById('doc-assistant-history-popover');
+        const historyListEl = document.getElementById('doc-assistant-history-list');
+        const historyEmptyEl = document.getElementById('doc-assistant-history-empty');
+        const viewport = document.getElementById('doc-assistant-viewport');
+        const welcome = document.getElementById('doc-assistant-welcome');
+        const messagesEl = document.getElementById('doc-assistant-chat');
+        const liveEl = document.getElementById('doc-assistant-live');
+        const statusEl = document.getElementById('doc-assistant-status');
+        const form = document.getElementById('doc-assistant-form');
+        const input = document.getElementById('doc-assistant-input');
+        const sendBtn = document.getElementById('doc-assistant-send');
+        const stopBtn = document.getElementById('doc-assistant-cancel');
+
+        if (!panel || !toggleBtn || !form || !input || !sendBtn || !stopBtn || !messagesEl || !liveEl || !viewport) {
+            return;
+        }
+
+        const tokenInput = form.querySelector('input[name="__RequestVerificationToken"]');
+        const csrfToken = tokenInput ? tokenInput.value : '';
+        const headers = { 'Content-Type': 'application/json', RequestVerificationToken: csrfToken };
+        const currentDocPath = (root.dataset.currentDocPath || '').trim();
+        const hasCurrentDoc = currentDocPath.length > 0;
+
+        let conversationId = null;
+        let isOpen = false;
+        let historyOpen = false;
+        let recentConversations = [];
+        let busy = false;
+        let isCancelling = false;
+        let generation = 0;
+        let version = -1;
+        let timer = null;
+        let delay = 550;
+
+        function loadSavedState() {
+            try {
+                const raw = window.sessionStorage.getItem(STORAGE_KEY);
+                if (!raw) return { conversationId: null, isOpen: false };
+                const parsed = JSON.parse(raw);
+                return {
+                    conversationId: typeof parsed?.conversationId === 'string' && parsed.conversationId.length > 0
+                        ? parsed.conversationId
+                        : null,
+                    isOpen: parsed?.isOpen === true
+                };
+            } catch {
+                return { conversationId: null, isOpen: false };
+            }
+        }
+
+        function saveState() {
+            try {
+                window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify({
+                    conversationId,
+                    isOpen
+                }));
+            } catch {
+                // Ignore storage quota / privacy mode errors.
+            }
+        }
+
+        function autoResizeTextarea() {
+            input.style.height = 'auto';
+            input.style.height = `${Math.min(input.scrollHeight, 108)}px`;
+            updateSendDisabled();
+        }
+
+        function updateSendDisabled() {
+            sendBtn.disabled = busy || input.value.trim().length === 0;
+        }
+
+        function updateHistoryBadge() {
+            if (!historyBadge) return;
+            const count = recentConversations.length;
+            const shouldShow = count > 1 || (count === 1 && !conversationId);
+            historyBadge.hidden = !shouldShow;
+            historyBadge.textContent = shouldShow ? String(count) : '';
+        }
+
+        function createTrashIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const path = document.createElementNS(ns, 'path');
+            path.setAttribute('d', 'M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5');
+            path.setAttribute('stroke', 'currentColor');
+            path.setAttribute('stroke-width', '1.6');
+            path.setAttribute('stroke-linecap', 'round');
+            svg.append(path);
+            return svg;
+        }
+
+        function renderHistoryList() {
+            if (!historyListEl || !historyEmptyEl) return;
+            historyListEl.replaceChildren();
+            updateHistoryBadge();
+
+            if (recentConversations.length === 0) {
+                historyEmptyEl.hidden = false;
+                historyListEl.hidden = true;
+                return;
+            }
+
+            historyEmptyEl.hidden = true;
+            historyListEl.hidden = false;
+
+            for (const item of recentConversations) {
+                const itemId = String(item.ConversationId || '');
+                if (!itemId) continue;
+
+                const isCurrent = conversationId && itemId.toLowerCase() === conversationId.toLowerCase();
+                const row = document.createElement('div');
+                row.className = `doc-assistant-history-item${isCurrent ? ' is-current' : ''}`;
+                row.dataset.conversationId = itemId;
+
+                const selectBtn = document.createElement('button');
+                selectBtn.type = 'button';
+                selectBtn.className = 'doc-assistant-history-select';
+
+                const titleEl = document.createElement('div');
+                titleEl.className = 'doc-assistant-history-title';
+                titleEl.textContent = item.Title || 'Conversation';
+
+                const metaEl = document.createElement('div');
+                metaEl.className = 'doc-assistant-history-meta';
+
+                if (isCurrent) {
+                    const currentPill = document.createElement('span');
+                    currentPill.className = 'doc-assistant-history-pill';
+                    currentPill.textContent = form.dataset.historyCurrent || 'Current';
+                    metaEl.append(currentPill);
+                } else if (item.Active) {
+                    const activePill = document.createElement('span');
+                    activePill.className = 'doc-assistant-history-pill';
+                    activePill.textContent = form.dataset.historyThinking || 'Generating…';
+                    metaEl.append(activePill);
+                }
+
+                const turnsSpan = document.createElement('span');
+                const turnsCount = Math.max(1, Number(item.TurnCount) || 1);
+                turnsSpan.textContent = `${turnsCount} ${form.dataset.turnsLabel || 'turns'}`;
+                metaEl.append(turnsSpan);
+
+                selectBtn.append(titleEl, metaEl);
+                selectBtn.addEventListener('click', () => {
+                    void switchToConversation(itemId);
+                });
+
+                const deleteBtn = document.createElement('button');
+                deleteBtn.type = 'button';
+                deleteBtn.className = 'doc-assistant-history-delete';
+                deleteBtn.title = form.dataset.historyDelete || 'Remove conversation';
+                deleteBtn.setAttribute('aria-label', form.dataset.historyDelete || 'Remove conversation');
+                deleteBtn.append(createTrashIconSvg());
+                deleteBtn.addEventListener('click', event => {
+                    event.stopPropagation();
+                    void deleteConversation(itemId);
+                });
+
+                row.append(selectBtn, deleteBtn);
+                historyListEl.append(row);
+            }
+        }
+
+        async function refreshConversations() {
+            if (!form.dataset.conversations) return;
+            try {
+                const response = await window.fetch(form.dataset.conversations, { cache: 'no-store' });
+                if (!response.ok || response.redirected) return;
+                const payload = await response.json();
+                recentConversations = Array.isArray(payload?.Conversations) ? payload.Conversations : [];
+                renderHistoryList();
+            } catch {
+                // Non-critical UI refresh; ignore transient errors.
+            }
+        }
+
+        function setHistoryOpen(nextOpen) {
+            if (!historyPopover || !historyBtn) return;
+            historyOpen = Boolean(nextOpen);
+            historyPopover.hidden = !historyOpen;
+            historyBtn.classList.toggle('is-active', historyOpen);
+            historyBtn.setAttribute('aria-expanded', historyOpen ? 'true' : 'false');
+            if (historyOpen) {
+                renderHistoryList();
+                void refreshConversations();
+            }
+        }
+
+        async function switchToConversation(targetId) {
+            setHistoryOpen(false);
+            if (!targetId) return;
+            if (conversationId && targetId.toLowerCase() === conversationId.toLowerCase() && messagesEl.children.length > 0) {
+                input.focus();
+                return;
+            }
+
+            const currentGeneration = ++generation;
+            window.clearTimeout(timer);
+            conversationId = targetId;
+            version = -1;
+            saveState();
+            messagesEl.replaceChildren();
+            setStatusBanner('');
+            setBusy(false);
+            renderHistoryList();
+            await poll(currentGeneration, false);
+            input.focus();
+        }
+
+        async function deleteConversation(targetId) {
+            if (!targetId || !form.dataset.delete) return;
+            try {
+                const response = await window.fetch(
+                    `${form.dataset.delete}?conversationId=${encodeURIComponent(targetId)}`,
+                    { method: 'POST', headers }
+                );
+                if (!response.ok || response.redirected) return;
+
+                if (conversationId && targetId.toLowerCase() === conversationId.toLowerCase()) {
+                    generation++;
+                    window.clearTimeout(timer);
+                    conversationId = null;
+                    version = -1;
+                    saveState();
+                    messagesEl.replaceChildren();
+                    setStatusBanner('');
+                    setBusy(false);
+                    syncWelcomeVisibility();
+                }
+
+                await refreshConversations();
+            } catch {
+                // Ignore transient errors.
+            }
+        }
+
+        function setOpen(nextOpen, options = {}) {
+            isOpen = Boolean(nextOpen);
+            if (!isOpen) {
+                setHistoryOpen(false);
+            }
+            if (options.instant) {
+                root.classList.add('no-animate');
+            }
+            root.classList.toggle('is-open', isOpen);
+            toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            panel.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+
+            if (isOpen) {
+                root.classList.remove('has-unread');
+                void refreshConversations();
+                if (!options.skipFocus && window.matchMedia('(min-width: 768px)').matches) {
+                    window.setTimeout(() => input.focus(), options.instant ? 0 : 140);
+                }
+                scrollToBottom(true);
+            }
+            if (options.instant) {
+                window.requestAnimationFrame(() => {
+                    window.requestAnimationFrame(() => root.classList.remove('no-animate'));
+                });
+            }
+            saveState();
+        }
+
+        function setStatusBanner(text) {
+            if (!statusEl) return;
+            if (!text) {
+                statusEl.hidden = true;
+                statusEl.textContent = '';
+            } else {
+                statusEl.textContent = text;
+                statusEl.hidden = false;
+            }
+        }
+
+        function setBusy(nextBusy, cancelling = false) {
+            busy = nextBusy;
+            isCancelling = nextBusy && cancelling;
+            root.classList.toggle('is-busy', busy);
+            sendBtn.hidden = busy;
+            stopBtn.hidden = !busy;
+            stopBtn.disabled = !busy || !conversationId || isCancelling;
+            updateSendDisabled();
+            if (!busy) {
+                liveEl.hidden = true;
+                liveEl.dataset.liveSig = '';
+                liveEl.replaceChildren();
+            }
+            syncWelcomeVisibility();
+        }
+
+        function syncWelcomeVisibility() {
+            if (!welcome) return;
+            const hasMessages = messagesEl.children.length > 0;
+            welcome.hidden = hasMessages || busy;
+        }
+
+        function isNearBottom() {
+            return viewport.scrollHeight - viewport.scrollTop - viewport.clientHeight < 88;
+        }
+
+        function scrollToBottom(force = false) {
+            if (!force && !isNearBottom()) return;
+            viewport.scrollTop = viewport.scrollHeight;
+        }
+
+        function createSearchIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const circle = document.createElementNS(ns, 'circle');
+            circle.setAttribute('cx', '7.2');
+            circle.setAttribute('cy', '7.2');
+            circle.setAttribute('r', '4.6');
+            circle.setAttribute('stroke', 'currentColor');
+            circle.setAttribute('stroke-width', '1.5');
+            const path = document.createElementNS(ns, 'path');
+            path.setAttribute('d', 'M10.7 10.7L13.8 13.8');
+            path.setAttribute('stroke', 'currentColor');
+            path.setAttribute('stroke-width', '1.5');
+            path.setAttribute('stroke-linecap', 'round');
+            svg.append(circle, path);
+            return svg;
+        }
+
+        function createBookIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const path = document.createElementNS(ns, 'path');
+            path.setAttribute('d', 'M2.5 3.5C4.2 2.9 6.1 3.1 8 4.2C9.9 3.1 11.8 2.9 13.5 3.5V12.5C11.8 11.9 9.9 12.1 8 13.2C6.1 12.1 4.2 11.9 2.5 12.5V3.5Z');
+            path.setAttribute('stroke', 'currentColor');
+            path.setAttribute('stroke-width', '1.4');
+            path.setAttribute('stroke-linejoin', 'round');
+            const spine = document.createElementNS(ns, 'path');
+            spine.setAttribute('d', 'M8 4.2V13.2');
+            spine.setAttribute('stroke', 'currentColor');
+            spine.setAttribute('stroke-width', '1.3');
+            svg.append(path, spine);
+            return svg;
+        }
+
+        function buildCompletedTrail(events) {
+            const accepted = filterCuratedEvents(events);
+            if (accepted.length === 0) return null;
+
+            const queries = [];
+            const seenDocs = new Map();
+            for (const ev of accepted) {
+                if (ev.Kind === 'ToolCall' && typeof ev.Arguments?.query === 'string') {
+                    queries.push(ev.Arguments.query);
+                } else if (ev.Kind === 'ToolExecution' && ev.Status === 'Succeeded') {
+                    for (const cit of ev.Citations || []) {
+                        if (cit?.Label && !seenDocs.has(cit.Label)) {
+                            seenDocs.set(cit.Label, cit);
+                        }
+                    }
+                }
+            }
+
+            if (queries.length === 0 && seenDocs.size === 0) return null;
+
+            const details = document.createElement('details');
+            details.className = 'doc-trail-details';
+
+            const summary = document.createElement('summary');
+            summary.className = 'doc-trail-summary';
+            summary.append(createBookIconSvg());
+
+            const summaryLabel = document.createElement('span');
+            summaryLabel.textContent = seenDocs.size > 0
+                ? `${form.dataset.trailReviewed} (${seenDocs.size})`
+                : `${form.dataset.trailSearched} (${queries.length})`;
+            summary.append(summaryLabel);
+
+            const ns = 'http://www.w3.org/2000/svg';
+            const chevron = document.createElementNS(ns, 'svg');
+            chevron.setAttribute('viewBox', '0 0 16 16');
+            chevron.setAttribute('fill', 'none');
+            chevron.setAttribute('class', 'doc-trail-chevron');
+            const chevPath = document.createElementNS(ns, 'path');
+            chevPath.setAttribute('d', 'M4.5 6.2L8 9.7L11.5 6.2');
+            chevPath.setAttribute('stroke', 'currentColor');
+            chevPath.setAttribute('stroke-width', '1.5');
+            chevPath.setAttribute('stroke-linecap', 'round');
+            chevPath.setAttribute('stroke-linejoin', 'round');
+            chevron.append(chevPath);
+            summary.append(chevron);
+
+            details.append(summary);
+
+            const body = document.createElement('div');
+            body.className = 'doc-trail-body';
+
+            for (const q of queries) {
+                const pill = document.createElement('div');
+                pill.className = 'doc-live-query-pill';
+                pill.append(createSearchIconSvg());
+                const qText = document.createElement('span');
+                qText.className = 'doc-live-query-text';
+                qText.textContent = `${form.dataset.trailQuery}: "${q}"`;
+                pill.append(qText);
+                body.append(pill);
+            }
+
+            if (seenDocs.size > 0) {
+                const docsWrap = document.createElement('div');
+                docsWrap.className = 'doc-live-docs-grid';
+                for (const cit of seenDocs.values()) {
+                    const href = resolveSameOriginUrl(cit.Url);
+                    const row = document.createElement(href ? 'a' : 'div');
+                    row.className = 'doc-source-chip';
+                    if (href) row.href = href;
+                    const badge = document.createElement('span');
+                    badge.className = 'doc-source-badge';
+                    badge.textContent = cit.Label;
+                    const title = document.createElement('span');
+                    title.className = 'doc-source-title';
+                    title.textContent = cit.Title || cit.Label;
+                    row.append(badge, title);
+                    docsWrap.append(row);
+                }
+                body.append(docsWrap);
+            } else {
+                const emptyNote = document.createElement('div');
+                emptyNote.className = 'text-muted';
+                emptyNote.textContent = form.dataset.trailNoMatch || '';
+                body.append(emptyNote);
+            }
+
+            details.append(body);
+            return details;
+        }
+
+        function createMessageElement(message, isOptimistic = false) {
+            const wrapper = document.createElement('article');
+            const isAssistant = message.Role === 'assistant';
+            wrapper.className = `doc-msg ${isAssistant ? 'doc-msg-assistant' : 'doc-msg-user'}`;
+            if (isOptimistic) {
+                wrapper.dataset.optimistic = 'true';
+            }
+
+            const bubble = document.createElement('div');
+            bubble.className = 'doc-msg-bubble';
+
+            if (isAssistant) {
+                const trail = buildCompletedTrail(message.ProcessEvents);
+                if (trail) {
+                    bubble.append(trail);
+                }
+
+                const contentEl = document.createElement('div');
+                contentEl.className = 'markdown-content doc-assistant-markdown';
+                renderMarkdownSafe(contentEl, message.Content || '');
+                upgradeInlineCitations(contentEl, message.Citations);
+                bubble.append(contentEl);
+
+                const validCitations = [];
+                for (const citation of message.Citations || []) {
+                    const href = resolveSameOriginUrl(citation?.Url);
+                    if (href && citation?.Label) {
+                        validCitations.push({ label: citation.Label, title: citation.Title || citation.Label, href });
+                    }
+                }
+
+                if (validCitations.length > 0) {
+                    const sourcesRow = document.createElement('div');
+                    sourcesRow.className = 'doc-assistant-sources';
+                    sourcesRow.setAttribute('aria-label', form.dataset.sourcesLabel || 'Sources');
+                    for (const cit of validCitations) {
+                        const chip = document.createElement('a');
+                        chip.className = 'doc-source-chip';
+                        chip.href = cit.href;
+                        chip.title = cit.title;
+                        const badge = document.createElement('span');
+                        badge.className = 'doc-source-badge';
+                        badge.textContent = cit.label;
+                        const title = document.createElement('span');
+                        title.className = 'doc-source-title';
+                        title.textContent = cit.title;
+                        chip.append(badge, title);
+                        sourcesRow.append(chip);
+                    }
+                    bubble.append(sourcesRow);
+                }
+            } else {
+                bubble.textContent = message.Content || '';
+            }
+
+            wrapper.append(bubble);
+            return wrapper;
+        }
+
+        function messageSignature(msg) {
+            const citSig = (msg.Citations || []).map(c => `${c.Label}:${c.Url}`).join('|');
+            const evCount = (msg.ProcessEvents || []).length;
+            return `${msg.Role}::${evCount}::${citSig}::${msg.Content || ''}`;
+        }
+
+        function syncMessages(serverMessages) {
+            const stickToBottom = isNearBottom();
+            const list = serverMessages || [];
+
+            for (const optimistic of messagesEl.querySelectorAll('[data-optimistic="true"]')) {
+                optimistic.remove();
+            }
+
+            while (messagesEl.children.length > list.length) {
+                messagesEl.lastElementChild.remove();
+            }
+
+            for (let i = 0; i < list.length; i++) {
+                const msg = list[i];
+                const sig = messageSignature(msg);
+                const existing = messagesEl.children[i];
+                if (existing && existing.dataset.msgSig === sig) {
+                    continue;
+                }
+                const built = createMessageElement(msg, false);
+                built.dataset.msgSig = sig;
+                if (existing) {
+                    messagesEl.replaceChild(built, existing);
+                } else {
+                    messagesEl.append(built);
+                }
+            }
+
+            syncWelcomeVisibility();
+            if (stickToBottom) {
+                scrollToBottom(true);
+            }
+        }
+
+        function renderLiveStage(activeEvents) {
+            if (!busy) {
+                liveEl.hidden = true;
+                return;
+            }
+
+            const accepted = filterCuratedEvents(activeEvents);
+            const sig = `${isCancelling ? 'cancel' : 'run'}::` +
+                accepted.map(e => `${e.Sequence || 0}:${e.Kind}:${e.Status}:${e.ResultCount ?? ''}`).join(',');
+
+            if (!liveEl.hidden && liveEl.dataset.liveSig === sig) {
+                return;
+            }
+
+            const stickToBottom = isNearBottom();
+            liveEl.dataset.liveSig = sig;
+            liveEl.hidden = false;
+            liveEl.replaceChildren();
+
+            let headlineText = hasCurrentDoc
+                ? form.dataset.thinkingContext
+                : form.dataset.thinkingGeneral;
+
+            if (isCancelling) {
+                headlineText = form.dataset.cancelling;
+            } else if (accepted.length > 0) {
+                const latest = accepted[accepted.length - 1];
+                if (latest.Kind === 'ToolCall' || latest.Status === 'Started') {
+                    headlineText = form.dataset.searching;
+                } else if (latest.Kind === 'ToolExecution' && latest.Status === 'Succeeded') {
+                    headlineText = (latest.ResultCount || 0) > 0
+                        ? form.dataset.readingDocs
+                        : form.dataset.broadening;
+                }
+            }
+
+            const header = document.createElement('div');
+            header.className = 'doc-live-header';
+
+            const pulseIcon = document.createElement('span');
+            pulseIcon.className = 'doc-live-pulse-icon';
+            pulseIcon.append(accepted.some(e => e.Status === 'Succeeded' && (e.ResultCount || 0) > 0)
+                ? createBookIconSvg()
+                : createSearchIconSvg());
+
+            const headline = document.createElement('span');
+            headline.className = 'doc-live-headline';
+            headline.textContent = headlineText || '';
+
+            header.append(pulseIcon, headline);
+            liveEl.append(header);
+
+            const progress = document.createElement('div');
+            progress.className = 'doc-live-progress';
+            liveEl.append(progress);
+
+            if (accepted.length > 0) {
+                const stream = document.createElement('div');
+                stream.className = 'doc-live-stream';
+
+                const queries = [];
+                const liveDocs = [];
+                const seenDocLabels = new Set();
+
+                for (const ev of accepted) {
+                    if (ev.Kind === 'ToolCall' && typeof ev.Arguments?.query === 'string') {
+                        queries.push(ev.Arguments.query);
+                    } else if (ev.Kind === 'ToolExecution' && ev.Status === 'Succeeded') {
+                        for (const cit of ev.Citations || []) {
+                            if (cit?.Label && !seenDocLabels.has(cit.Label)) {
+                                seenDocLabels.add(cit.Label);
+                                liveDocs.push(cit);
+                            }
+                        }
+                    }
+                }
+
+                for (const q of queries) {
+                    const qPill = document.createElement('div');
+                    qPill.className = 'doc-live-query-pill';
+                    qPill.append(createSearchIconSvg());
+                    const qSpan = document.createElement('span');
+                    qSpan.className = 'doc-live-query-text';
+                    qSpan.textContent = q;
+                    qPill.append(qSpan);
+                    stream.append(qPill);
+                }
+
+                if (liveDocs.length > 0) {
+                    const docsGrid = document.createElement('div');
+                    docsGrid.className = 'doc-live-docs-grid';
+                    liveDocs.forEach((cit, idx) => {
+                        const href = resolveSameOriginUrl(cit.Url);
+                        const card = document.createElement(href ? 'a' : 'div');
+                        card.className = 'doc-live-doc-card';
+                        card.style.animationDelay = `${Math.min(idx * 65, 260)}ms`;
+                        if (href) card.href = href;
+                        const badge = document.createElement('span');
+                        badge.className = 'doc-source-badge';
+                        badge.textContent = cit.Label;
+                        const title = document.createElement('span');
+                        title.className = 'doc-source-title';
+                        title.textContent = cit.Title || cit.Label;
+                        card.append(badge, title);
+                        docsGrid.append(card);
+                    });
+                    stream.append(docsGrid);
+                }
+
+                liveEl.append(stream);
+            }
+
+            if (stickToBottom) {
+                scrollToBottom(true);
+            }
+        }
+
+        function schedule(currentGeneration) {
+            window.clearTimeout(timer);
+            timer = window.setTimeout(() => poll(currentGeneration), delay);
+        }
+
+        async function poll(currentGeneration, isInitialHydration = false) {
+            if (currentGeneration !== generation || !conversationId) return;
+            try {
+                const response = await window.fetch(
+                    `${form.dataset.status}?conversationId=${encodeURIComponent(conversationId)}`,
+                    { cache: 'no-store' }
+                );
+                if (currentGeneration !== generation) return;
+
+                if ([401, 403, 404].includes(response.status) || response.redirected) {
+                    conversationId = null;
+                    version = -1;
+                    saveState();
+                    setBusy(false);
+                    void refreshConversations();
+                    if (!isInitialHydration) {
+                        setStatusBanner(form.dataset.lost);
+                    }
+                    return;
+                }
+
+                if (!response.ok) throw new Error('status');
+                const state = await response.json();
+                if (currentGeneration !== generation || state.Version < version) return;
+
+                const wasBusy = busy;
+                version = state.Version;
+                syncMessages(state.Messages);
+
+                if (state.State === 'Thinking' || state.State === 'Cancelling') {
+                    setStatusBanner('');
+                    setBusy(true, state.State === 'Cancelling');
+                    renderLiveStage(state.ActiveProcessEvents);
+                    delay = 900;
+                    schedule(currentGeneration);
+                    return;
+                }
+
+                setBusy(false);
+                void refreshConversations();
+                if (state.State === 'Error') {
+                    setStatusBanner(state.ErrorMessage || form.dataset.error);
+                } else if (state.State === 'Cancelled') {
+                    setStatusBanner(form.dataset.cancelled);
+                } else {
+                    setStatusBanner('');
+                    if (wasBusy && !isOpen) {
+                        root.classList.add('has-unread');
+                    }
+                }
+            } catch {
+                if (currentGeneration === generation && busy) {
+                    setStatusBanner(form.dataset.retrying);
+                    delay = Math.min(delay * 2, 10000);
+                    schedule(currentGeneration);
+                }
+            }
+        }
+
+        async function submitQuestion(rawQuestion) {
+            const question = (rawQuestion || '').trim();
+            if (busy || question.length === 0 || question.length > 2000) return;
+
+            setHistoryOpen(false);
+            const currentGeneration = ++generation;
+            setStatusBanner('');
+
+            const optimisticEl = createMessageElement({ Role: 'user', Content: question }, true);
+            messagesEl.append(optimisticEl);
+            input.value = '';
+            autoResizeTextarea();
+            setBusy(true, false);
+            renderLiveStage([]);
+            scrollToBottom(true);
+
+            try {
+                const response = await window.fetch(form.dataset.send, {
+                    method: 'POST',
+                    headers,
+                    body: JSON.stringify({
+                        Message: question,
+                        ConversationId: conversationId,
+                        CurrentDocumentPath: hasCurrentDoc ? currentDocPath : null
+                    })
+                });
+                if (currentGeneration !== generation) return;
+                if (response.redirected) throw new Error('authentication');
+
+                const result = await response.json();
+                if (!response.ok) {
+                    optimisticEl.remove();
+                    input.value = question;
+                    autoResizeTextarea();
+                    setBusy(false);
+                    setStatusBanner(result.ErrorMessage || form.dataset.error);
+                    return;
+                }
+
+                conversationId = result.ConversationId;
+                saveState();
+                void refreshConversations();
+                stopBtn.disabled = false;
+                delay = 450;
+                await poll(currentGeneration, false);
+            } catch {
+                if (currentGeneration === generation) {
+                    optimisticEl.remove();
+                    input.value = question;
+                    autoResizeTextarea();
+                    setBusy(false);
+                    setStatusBanner(form.dataset.error);
+                }
+            }
+        }
+
+        toggleBtn.addEventListener('click', () => setOpen(!isOpen));
+        minimizeBtn?.addEventListener('click', () => setOpen(false));
+        backdrop?.addEventListener('click', () => setOpen(false));
+
+        historyBtn?.addEventListener('click', event => {
+            event.stopPropagation();
+            setHistoryOpen(!historyOpen);
+        });
+
+        document.addEventListener('click', event => {
+            if (!historyOpen || !historyPopover || !historyBtn) return;
+            const target = event.target;
+            if (target instanceof Node && !historyPopover.contains(target) && !historyBtn.contains(target)) {
+                setHistoryOpen(false);
+            }
+        });
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && isOpen) {
+                if (historyOpen) {
+                    setHistoryOpen(false);
+                    historyBtn?.focus();
+                    return;
+                }
+                setOpen(false);
+                toggleBtn.focus();
+            }
+        });
+
+        input.addEventListener('input', autoResizeTextarea);
+        input.addEventListener('keydown', event => {
+            if (event.key === 'Enter' && !event.shiftKey) {
+                event.preventDefault();
+                if (!busy && input.value.trim().length > 0) {
+                    void submitQuestion(input.value);
+                }
+            }
+        });
+
+        form.addEventListener('submit', event => {
+            event.preventDefault();
+            void submitQuestion(input.value);
+        });
+
+        for (const chip of root.querySelectorAll('[data-starter-prompt]')) {
+            chip.addEventListener('click', () => {
+                const prompt = chip.getAttribute('data-starter-prompt') || '';
+                if (prompt) {
+                    void submitQuestion(prompt);
+                }
+            });
+        }
+
+        stopBtn.addEventListener('click', async () => {
+            if (!conversationId || !busy || isCancelling) return;
+            setBusy(true, true);
+            renderLiveStage([]);
+            const currentGeneration = generation;
+            try {
+                const response = await window.fetch(
+                    `${form.dataset.cancel}?conversationId=${encodeURIComponent(conversationId)}`,
+                    { method: 'POST', headers }
+                );
+                if (currentGeneration !== generation) return;
+                if (!response.ok || response.redirected) throw new Error('cancel');
+                delay = 400;
+                schedule(currentGeneration);
+            } catch {
+                if (currentGeneration === generation) {
+                    setBusy(true, false);
+                    setStatusBanner(form.dataset.error);
+                }
+            }
+        });
+
+        resetBtn?.addEventListener('click', () => {
+            setHistoryOpen(false);
+            if (busy && conversationId) {
+                stopBtn.click();
+            }
+            generation++;
+            window.clearTimeout(timer);
+            conversationId = null;
+            version = -1;
+            saveState();
+            messagesEl.replaceChildren();
+            setStatusBanner('');
+            setBusy(false);
+            input.value = '';
+            autoResizeTextarea();
+            syncWelcomeVisibility();
+            updateHistoryBadge();
+            void refreshConversations();
+            input.focus();
+        });
+
+        // Initial cross-page mount hydration & mid-generation automatic resume
+        updateSendDisabled();
+        const saved = loadSavedState();
+        if (saved.isOpen) {
+            setOpen(true, { instant: true, skipFocus: true });
+        }
+        if (saved.conversationId) {
+            conversationId = saved.conversationId;
+            const currentGeneration = ++generation;
+            void poll(currentGeneration, true);
+        }
+    }
+
+    /* ======================================================================
+       2. Standalone /Agent Fallback Page (#agent-form)
+       ====================================================================== */
+    function initStandaloneFallback(form) {
+        const input = form.querySelector('textarea');
+        const send = document.getElementById('agent-send');
+        const stop = document.getElementById('agent-cancel');
+        const reset = document.getElementById('agent-new');
+        const output = document.getElementById('agent-chat');
+        const status = document.getElementById('agent-status');
+        if (!input || !send || !stop || !reset || !output || !status) return;
+
+        const configured = !send.disabled;
+        const token = form.querySelector('input[name="__RequestVerificationToken"]')?.value || '';
+        const headers = { 'Content-Type': 'application/json', RequestVerificationToken: token };
+        let id = null;
+        let generation = 0;
+        let version = -1;
+        let timer = null;
+        let delay = 1000;
+        let busy = false;
+
+        function setBusy(value) {
+            busy = value;
+            send.disabled = value || !configured;
+            stop.disabled = !value || !id;
+        }
+
+        function setStatus(message) {
+            status.textContent = message || '';
+        }
+
+        function createActivity(events, open) {
+            const accepted = filterCuratedEvents(events);
+            if (accepted.length === 0) return null;
+
+            const details = document.createElement('details');
+            details.className = 'mt-3 small text-muted';
+            details.open = open;
+            const summary = document.createElement('summary');
+            summary.textContent = open
+                ? `${form.dataset.activityLive} (${accepted.length})`
+                : `${form.dataset.activitySummary} (${accepted.length})`;
+            details.append(summary);
+            const list = document.createElement('ol');
+            list.className = 'mb-0 mt-2 ps-3';
+
+            for (const event of accepted) {
+                const item = document.createElement('li');
+                if (event.Kind === 'ToolCall') {
+                    item.textContent = `${form.dataset.activityToolCall}: ${event.ToolName || ''}`;
+                    if (event.Arguments && typeof event.Arguments.query === 'string') {
+                        const parameters = document.createElement('div');
+                        parameters.className = 'mb-0 mt-1 text-break';
+                        parameters.textContent = `${form.dataset.activityQuery}: ${event.Arguments.query}`;
+                        item.append(parameters);
+                    }
+                } else if (event.Status === 'Started') {
+                    item.textContent = form.dataset.activityToolStarted;
+                } else if (event.Status === 'Succeeded') {
+                    item.textContent = form.dataset.activityToolSucceeded;
+                    if (Number.isInteger(event.ResultCount)) {
+                        const countLine = document.createElement('div');
+                        countLine.textContent = `${form.dataset.activityResultCount}: ${event.ResultCount}`;
+                        item.append(countLine);
+                    }
+                    for (const citation of event.Citations || []) {
+                        const source = document.createElement('div');
+                        source.textContent = `${citation.Label || ''} ${citation.Title || ''}`.trim();
+                        item.append(source);
+                    }
+                } else if (event.Status === 'Deferred') {
+                    item.textContent = form.dataset.activityToolDeferred;
+                } else {
+                    item.textContent = form.dataset.activityToolFailed;
+                }
+                list.append(item);
+            }
+
+            details.append(list);
+            return details;
+        }
+
+        function render(messages, activeEvents) {
+            output.replaceChildren();
+            for (const message of messages || []) {
+                const block = document.createElement('section');
+                block.className = 'border rounded p-3 mb-3 text-break';
+                const content = document.createElement('div');
+                if (message.Role === 'assistant') {
+                    content.className = 'markdown-content';
+                    renderMarkdownSafe(content, message.Content || '');
+                } else {
+                    content.style.whiteSpace = 'pre-wrap';
+                    content.textContent = message.Content;
+                    block.className += ' bg-body-tertiary';
+                }
+                block.append(content);
+
+                for (const citation of message.Citations || []) {
+                    const href = resolveSameOriginUrl(citation.Url);
+                    if (!href) continue;
+                    const item = document.createElement('div');
+                    const link = document.createElement('a');
+                    link.href = href;
+                    link.textContent = `${citation.Label} ${citation.Title}`;
+                    item.append(link);
+                    block.append(item);
+                }
+
+                const activity = createActivity(message.ProcessEvents, false);
+                if (activity) block.append(activity);
+                output.append(block);
+            }
+
+            const active = createActivity(activeEvents, true);
+            if (active) {
+                const block = document.createElement('section');
+                block.className = 'border rounded p-3 mb-3 text-break bg-body-tertiary';
+                block.append(active);
+                output.append(block);
+            }
+        }
+
+        function schedule(currentGeneration) {
+            window.clearTimeout(timer);
+            timer = window.setTimeout(() => poll(currentGeneration), delay);
+        }
+
+        async function poll(currentGeneration) {
+            if (currentGeneration !== generation || !id) return;
+            try {
+                const response = await window.fetch(`${form.dataset.status}?conversationId=${encodeURIComponent(id)}`, { cache: 'no-store' });
+                if (currentGeneration !== generation) return;
+                if ([401, 403, 404].includes(response.status) || response.redirected) {
+                    setStatus(form.dataset.lost);
+                    setBusy(false);
+                    return;
+                }
+                if (!response.ok) throw new Error('status');
+                const state = await response.json();
+                if (currentGeneration !== generation || state.Version < version) return;
+                if (state.Version >= version) {
+                    version = state.Version;
+                    render(state.Messages, state.ActiveProcessEvents);
+                    setStatus(state.ErrorMessage || ({
+                        Thinking: form.dataset.thinking,
+                        Cancelling: form.dataset.cancelling,
+                        Cancelled: form.dataset.cancelled,
+                        Completed: form.dataset.completed
+                    })[state.State] || form.dataset.error);
+                }
+                if (['Completed', 'Error', 'Cancelled'].includes(state.State)) {
+                    setBusy(false);
+                    return;
+                }
+                delay = 1500;
+                schedule(currentGeneration);
+            } catch {
+                if (currentGeneration === generation) {
+                    setStatus(form.dataset.retrying);
+                    delay = Math.min(delay * 2, 15000);
+                    schedule(currentGeneration);
+                }
+            }
+        }
+
+        input.addEventListener('keydown', event => {
+            if (event.key === 'Enter' && !event.shiftKey) {
+                event.preventDefault();
+                form.requestSubmit();
+            }
+        });
+
+        form.addEventListener('submit', async event => {
+            event.preventDefault();
+            if (busy || !form.reportValidity()) return;
+            const currentGeneration = ++generation;
+            setBusy(true);
+            setStatus(form.dataset.thinking);
+            reset.disabled = true;
+            try {
+                const response = await window.fetch(form.dataset.send, {
+                    method: 'POST',
+                    headers,
+                    body: JSON.stringify({ Message: input.value, ConversationId: id })
+                });
+                if (currentGeneration !== generation) return;
+                if (response.redirected) throw new Error('authentication');
+                const result = await response.json();
+                if (!response.ok) {
+                    setStatus(result.ErrorMessage || form.dataset.error);
+                    setBusy(false);
+                    return;
+                }
+                id = result.ConversationId;
+                input.value = '';
+                stop.disabled = false;
+                delay = 1000;
+                await poll(currentGeneration);
+            } catch {
+                if (currentGeneration === generation) {
+                    setStatus(form.dataset.error);
+                    setBusy(false);
+                }
+            } finally {
+                reset.disabled = false;
+            }
+        });
+
+        stop.addEventListener('click', async () => {
+            if (!id || !busy) return;
+            stop.disabled = true;
+            const currentGeneration = generation;
+            try {
+                const response = await window.fetch(`${form.dataset.cancel}?conversationId=${encodeURIComponent(id)}`, {
+                    method: 'POST',
+                    headers
+                });
+                if (currentGeneration !== generation) return;
+                if (!response.ok || response.redirected) throw new Error('cancel');
+                setStatus(form.dataset.cancelling);
+                schedule(currentGeneration);
+            } catch {
+                if (currentGeneration === generation) {
+                    setStatus(form.dataset.error);
+                    stop.disabled = false;
+                }
+            }
+        });
+
+        reset.addEventListener('click', () => {
+            if (busy) {
+                stop.click();
+                return;
+            }
+            generation++;
+            window.clearTimeout(timer);
+            id = null;
+            version = -1;
+            output.replaceChildren();
+            setStatus('');
+            input.value = '';
+            setBusy(false);
+            input.focus();
+        });
+    }
+
+    const floatingRoot = document.getElementById('doc-assistant-widget');
+    if (floatingRoot) {
+        initFloatingWidget(floatingRoot);
+    }
+
+    const standaloneForm = document.getElementById('agent-form');
+    if (standaloneForm) {
+        initStandaloneFallback(standaloneForm);
+    }
+})();

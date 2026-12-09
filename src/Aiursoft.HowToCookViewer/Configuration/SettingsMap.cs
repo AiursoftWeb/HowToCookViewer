@@ -15,6 +15,10 @@ public class SettingsMap
     public const string OpenAiInstance = "OpenAiInstance";
     public const string OpenAiLocalizationModel = "OpenAiLocalizationModel";
     public const string OpenAiApiToken = "OpenAiApiToken";
+    public const string OpenAiAgentInstance = "OpenAiAgentInstance";
+    public const string OpenAiAgentModel = "OpenAiAgentModel";
+    public const string OpenAiAgentApiToken = "OpenAiAgentApiToken";
+    public const string OpenAiAgentCustomInstruction = "OpenAiAgentCustomInstruction";
     public const string EmbeddingOllamaInstance = "EmbeddingOllamaInstance";
     public const string EmbeddingModel = "EmbeddingModel";
     public const string EmbeddingApiToken = "EmbeddingApiToken";
@@ -123,6 +127,38 @@ public class SettingsMap
             Key = OpenAiApiToken,
             Name = Localizer["OpenAI API Token"],
             Description = Localizer["The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication."],
+            Type = SettingType.Text,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = OpenAiAgentInstance,
+            Name = Localizer["Recipe Agent Endpoint"],
+            Description = Localizer["The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding."],
+            Type = SettingType.Text,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = OpenAiAgentModel,
+            Name = Localizer["Recipe Agent Model"],
+            Description = Localizer["The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above."],
+            Type = SettingType.Text,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = OpenAiAgentApiToken,
+            Name = Localizer["Recipe Agent API Token"],
+            Description = Localizer["The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication."],
+            Type = SettingType.Secret,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = OpenAiAgentCustomInstruction,
+            Name = Localizer["Recipe Agent Custom Instruction"],
+            Description = Localizer["Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules."],
             Type = SettingType.Text,
             DefaultValue = ""
         },
