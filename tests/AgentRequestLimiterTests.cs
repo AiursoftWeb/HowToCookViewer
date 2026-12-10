@@ -1,3 +1,5 @@
+using System.Net;
+using Aiursoft.HowToCookViewer.Controllers;
 using Aiursoft.HowToCookViewer.Services.Agents;
 
 namespace Aiursoft.HowToCookViewer.Tests;
@@ -50,12 +52,12 @@ public class AgentRequestLimiterTests
     }
 
     [TestMethod]
-    public async Task EnforcesPerMinuteRateLimitAndResetsAfterWindow()
+    public async Task EnforcesAuthenticatedTwentyPerFifteenMinutesAndResetsAfterWindow()
     {
         var clock = new FakeTimeProvider(new DateTimeOffset(2026, 12, 9, 12, 0, 0, TimeSpan.Zero));
         var limiter = new AgentRequestLimiter(clock);
 
-        for (var i = 0; i < 3; i++)
+        for (var i = 0; i < 20; i++)
         {
             var acquired = await limiter.AcquireAsync("u1");
             Assert.AreEqual(AgentLimitStatus.Acquired, acquired.Status);
@@ -64,11 +66,37 @@ public class AgentRequestLimiterTests
 
         var limited = await limiter.AcquireAsync("u1");
         Assert.AreEqual(AgentLimitStatus.RateLimited, limited.Status);
+        Assert.IsNull(limited.Lease);
+        Assert.IsNotNull(limited.RetryAfter);
+        Assert.IsTrue(limited.RetryAfter > TimeSpan.FromMinutes(14));
 
-        clock.Advance(TimeSpan.FromSeconds(61));
+        // Still blocked at 14 minutes.
+        clock.Advance(TimeSpan.FromMinutes(14));
+        var stillLimited = await limiter.AcquireAsync("u1");
+        Assert.AreEqual(AgentLimitStatus.RateLimited, stillLimited.Status);
+
+        // Resets after 15 minutes.
+        clock.Advance(TimeSpan.FromMinutes(1) + TimeSpan.FromSeconds(1));
         var afterWindow = await limiter.AcquireAsync("u1");
         Assert.AreEqual(AgentLimitStatus.Acquired, afterWindow.Status);
         afterWindow.Lease!.Dispose();
+    }
+
+    [TestMethod]
+    public void NormalizesIpv6ToSlash64AndPreservesIpv4AndLoopback()
+    {
+        Assert.AreEqual("unknown", AgentController.NormalizeIpForRateLimit(null));
+        Assert.AreEqual("203.0.113.10", AgentController.NormalizeIpForRateLimit(IPAddress.Parse("203.0.113.10")));
+        Assert.AreEqual("203.0.113.10", AgentController.NormalizeIpForRateLimit(IPAddress.Parse("::ffff:203.0.113.10")));
+        Assert.AreEqual("::1", AgentController.NormalizeIpForRateLimit(IPAddress.IPv6Loopback));
+
+        var key1 = AgentController.NormalizeIpForRateLimit(IPAddress.Parse("2001:db8:abcd:12::1"));
+        var key2 = AgentController.NormalizeIpForRateLimit(IPAddress.Parse("2001:db8:abcd:12:ffff:eeee:dddd:cccc"));
+        var otherSubnet = AgentController.NormalizeIpForRateLimit(IPAddress.Parse("2001:db8:abcd:13::1"));
+
+        Assert.AreEqual("2001:db8:abcd:12::/64", key1);
+        Assert.AreEqual(key1, key2);
+        Assert.AreNotEqual(key1, otherSubnet);
     }
 
     [TestMethod]

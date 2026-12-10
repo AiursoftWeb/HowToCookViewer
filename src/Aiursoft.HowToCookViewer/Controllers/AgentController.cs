@@ -1,4 +1,6 @@
 using System.Globalization;
+using System.Net;
+using System.Net.Sockets;
 using System.Security.Claims;
 using System.Security.Cryptography;
 using Aiursoft.HowToCookViewer.Configuration;
@@ -67,7 +69,9 @@ public sealed class AgentController(
                         ? string.Format(
                             localizer["Anonymous visitors can ask up to 4 questions every 15 minutes. Try again in {0} min, or sign in for higher limits."].Value,
                             FormatRetryMinutes(result.RetryAfter))
-                        : localizer["Too many questions. Please wait a minute before trying again."];
+                        : string.Format(
+                            localizer["You can ask up to 20 questions every 15 minutes. Try again in {0} min."].Value,
+                            FormatRetryMinutes(result.RetryAfter));
                     break;
                 case RecipeAnswerStatus.AnonymousGlobalRateLimited:
                     model.StatusMessage = string.Format(
@@ -134,7 +138,9 @@ public sealed class AgentController(
                 "AnonymousGlobalRateLimited" => string.Format(
                     localizer["Guest assistant usage is temporarily at capacity. Try again in {0} min, or sign in to continue immediately."].Value,
                     FormatRetryMinutes(result.RetryAfter)),
-                "RateLimited" => localizer["Too many questions. Please wait a minute before trying again."].Value,
+                "RateLimited" => string.Format(
+                    localizer["You can ask up to 20 questions every 15 minutes. Try again in {0} min."].Value,
+                    FormatRetryMinutes(result.RetryAfter)),
                 "Busy" when actor.IsAnonymous => localizer["The assistant is busy right now. Please try again shortly, or sign in for priority access."].Value,
                 "Busy" => localizer["The assistant is busy or you already have a question in progress. Please try again shortly."].Value,
                 _ => localizer["The request could not be started. Wait a moment or start a new conversation."].Value
@@ -265,13 +271,66 @@ public sealed class AgentController(
         return true;
     }
 
-    private static string GetClientIp(HttpContext context)
-    {
+    private static string GetClientIp(HttpContext context) =>
         // Use only the address already validated by ForwardedHeadersMiddleware, never raw request headers.
-        var address = context.Connection.RemoteIpAddress;
-        return address?.IsIPv4MappedToIPv6 == true
-            ? address.MapToIPv4().ToString()
-            : address?.ToString() ?? "unknown";
+        NormalizeIpForRateLimit(context.Connection.RemoteIpAddress);
+
+    public static string NormalizeIpForRateLimit(IPAddress? address, int ipv6PrefixLength = 64)
+    {
+        if (ipv6PrefixLength is < 1 or > 128)
+        {
+            throw new ArgumentOutOfRangeException(
+                nameof(ipv6PrefixLength),
+                ipv6PrefixLength,
+                "IPv6 prefix length must be between 1 and 128.");
+        }
+
+        if (address is null)
+        {
+            return "unknown";
+        }
+
+        if (address.IsIPv4MappedToIPv6)
+        {
+            return address.MapToIPv4().ToString();
+        }
+
+        if (address.AddressFamily != AddressFamily.InterNetworkV6)
+        {
+            return address.ToString();
+        }
+
+        if (IPAddress.IsLoopback(address))
+        {
+            return IPAddress.IPv6Loopback.ToString();
+        }
+
+        Span<byte> bytes = stackalloc byte[16];
+        if (!address.TryWriteBytes(bytes, out var written) || written != 16)
+        {
+            return address.ToString();
+        }
+
+        if (ipv6PrefixLength == 128)
+        {
+            return new IPAddress(bytes).ToString();
+        }
+
+        var fullBytes = ipv6PrefixLength / 8;
+        var remainingBits = ipv6PrefixLength % 8;
+        if (remainingBits > 0)
+        {
+            var mask = (byte)(0xFF << (8 - remainingBits));
+            bytes[fullBytes] = (byte)(bytes[fullBytes] & mask);
+            fullBytes++;
+        }
+
+        for (var i = fullBytes; i < bytes.Length; i++)
+        {
+            bytes[i] = 0;
+        }
+
+        return $"{new IPAddress(bytes)}/{ipv6PrefixLength}";
     }
 
     private static int FormatRetryMinutes(TimeSpan? retryAfter) =>
