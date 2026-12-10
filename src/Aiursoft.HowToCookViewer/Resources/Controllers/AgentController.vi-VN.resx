@@ -60,5 +60,8 @@
   <data name="Too many questions. Please wait a minute before trying again." xml:space="preserve">
     <value>Quá nhiều câu hỏi. Vui lòng đợi một phút trước khi thử lại.</value>
   </data>
+  <data name="You can ask up to 20 questions every 15 minutes. Try again in {0} min." xml:space="preserve">
+    <value>Bạn có thể đặt tối đa 20 câu hỏi mỗi 15 phút. Vui lòng thử lại sau {0} phút.</value>
+  </data>
 
 </root>
