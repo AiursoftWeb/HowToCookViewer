@@ -11,11 +11,11 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Aiursoft.AgentKit.AgentRunner" Version="10.0.1" />
-    <PackageReference Include="Aiursoft.ClickhouseLoggerProvider" Version="10.0.30" />
-    <PackageReference Include="Aiursoft.DbTools.Switchable" Version="10.0.32" />
-    <PackageReference Include="Aiursoft.Dotlang.AspNetTranslate" Version="10.0.108" />
-    <PackageReference Include="Aiursoft.GitRunner" Version="10.0.48" />
-    <PackageReference Include="Aiursoft.Scanner" Version="10.0.16" />
+    <PackageReference Include="Aiursoft.ClickhouseLoggerProvider" Version="10.0.31" />
+    <PackageReference Include="Aiursoft.DbTools.Switchable" Version="10.0.33" />
+    <PackageReference Include="Aiursoft.Dotlang.AspNetTranslate" Version="10.0.109" />
+    <PackageReference Include="Aiursoft.GitRunner" Version="10.0.50" />
+    <PackageReference Include="Aiursoft.Scanner" Version="10.0.17" />
     <PackageReference Include="Aiursoft.UiStack" Version="10.1.6" />
     <PackageReference Include="HtmlSanitizer" Version="11.0.26" />
     <PackageReference Include="Markdig" Version="1.6.0" />
@@ -30,7 +30,7 @@
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Aiursoft.HowToCookViewer.Tests"></InternalsVisibleTo>
-    <PackageReference Include="Aiursoft.Canon.ScheduledTasks" Version="10.0.21" />
+    <PackageReference Include="Aiursoft.Canon.ScheduledTasks" Version="10.0.22" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Aiursoft.HowToCookViewer.InMemory\Aiursoft.HowToCookViewer.InMemory.csproj" />
