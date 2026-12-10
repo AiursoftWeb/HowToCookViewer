@@ -60,5 +60,8 @@
   <data name="Too many questions. Please wait a minute before trying again." xml:space="preserve">
     <value>Prea multe întrebări. Vă rugăm să așteptați un minut înainte de a încerca din nou.</value>
   </data>
+  <data name="You can ask up to 20 questions every 15 minutes. Try again in {0} min." xml:space="preserve">
+    <value>Puteți pune până la 20 de întrebări la fiecare 15 de minute. Încercați din nou în {0} min.</value>
+  </data>
 
 </root>
