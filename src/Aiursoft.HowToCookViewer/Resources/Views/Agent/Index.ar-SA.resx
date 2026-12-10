@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>نشاط الوكيل</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>إجابة</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>اطرح سؤالاً حول الوصفات أو المكونات أو نصائح الطبخ المدرجة. تتضمن الإجابات مراجع للوصفات؛ تحقق من التفاصيل في الوصفات الأصلية.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>اسأل الوصفات</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>المساعد</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>انقطع الاتصال. جارٍ إعادة المحاولة…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>المساعد في الطبخ</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>وضع الضيف: حتى 4 أسئلة كل 15 دقيقة.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>الوصفات المطابقة</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>محادثة جديدة</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>اضغط Enter للإرسال و Shift+Enter لسطر جديد.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>استعلام</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>السؤال</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>جاهز لسؤال متابعة.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>اكتملت عملية البحث في الوصفات</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>تعذر إكمال البحث عن الوصفات</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>انتظار الموافقة على بحث الوصفات</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>جارٍ البحث في الوصفات والنصائح الفهرسة</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>جارٍ البحث في الوصفات وإعداد إجابة…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>تسجيل الدخول</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>المصادر</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>إيقاف</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>جارٍ إيقاف الدور الحالي…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>لم يتم تكوين المساعد. يجب على المسؤول تكوين نقطة نهاية وكيل الوصفات ونموذج وكيل الوصفات.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>انتهت صلاحية المحادثة أو لم تعد متاحة. ابدأ محادثة جديدة.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>فشل الطلب. يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>تم إلغاء الجولة.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>استدعاء أداة</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>عرض نشاط الوكيل</value>
+  </data>
+
+</root>

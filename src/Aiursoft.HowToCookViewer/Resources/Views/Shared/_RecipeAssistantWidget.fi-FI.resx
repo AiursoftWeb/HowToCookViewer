@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Analyzing your question…" xml:space="preserve">
+    <value>Analysoin kysymystäsi…</value>
+  </data>
+  <data name="Ask Cooking Assistant" xml:space="preserve">
+    <value>Kysy ruokailuavustajalta</value>
+  </data>
+  <data name="Ask a question about recipes or cooking" xml:space="preserve">
+    <value>Kysy resepteistä tai keittotaidosta</value>
+  </data>
+  <data name="Ask about any recipe, ingredient, or cooking tip…" xml:space="preserve">
+    <value>Kysy mistä tahansa reseptistä, raaka-aineesta tai keittovinkistä…</value>
+  </data>
+  <data name="Ask about this recipe or any dish…" xml:space="preserve">
+    <value>Kysy tästä reseptistä tai mistä tahansa ruoasta…</value>
+  </data>
+  <data name="Broadening search across recipes…" xml:space="preserve">
+    <value>Laajennetaan haku reseptien yli…</value>
+  </data>
+  <data name="Connection interrupted. Reconnecting…" xml:space="preserve">
+    <value>Yhteys katkesi. Yhdyskäytävä uudelleen…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Keittämisen avustaja</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="Find similar dishes I can cook" xml:space="preserve">
+    <value>Etsi samantyyppisiä ruokia, joita voin valmistaa</value>
+  </data>
+  <data name="Generating…" xml:space="preserve">
+    <value>Generoidaan…</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Vieraatila: enintään 4 kysymystä 15 minuutin välein.</value>
+  </data>
+  <data name="Hi! Ask me anything about cooking." xml:space="preserve">
+    <value>Hei! Kysy minulta mitä tahansa ruoanlaitosta.</value>
+  </data>
+  <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
+    <value>Tiedän, mitä reseptiä katsot, ja voin hakea ainesosia, ohjeita ja keittovinkkejä HowToCookista todennetuilla viitteillä.</value>
+  </data>
+  <data name="I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer." xml:space="preserve">
+    <value>Hakemani indexoiduista resepteistä, ainesosista ja keittovinkkeistä ja liitän jokaiseen vastaukseen napsautettavat reseptireferenssit.</value>
+  </data>
+  <data name="Minimize assistant" xml:space="preserve">
+    <value>Pienennä avustaja</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Uusi keskustelu</value>
+  </data>
+  <data name="No direct match for this query" xml:space="preserve">
+    <value>Ei suoraa osumaa tähän kyselyyn</value>
+  </data>
+  <data name="No recent conversations yet." xml:space="preserve">
+    <value>Ei vielä äskettäisiä keskusteluja.</value>
+  </data>
+  <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
+    <value>Luetaan vastaavat reseptit ja laaditaan vastausta…</value>
+  </data>
+  <data name="Recent conversations" xml:space="preserve">
+    <value>Viimeisimmät keskustelut</value>
+  </data>
+  <data name="Recipe &amp; cooking companion" xml:space="preserve">
+    <value>Resepti- ja ruoanvalmistusavustaja</value>
+  </data>
+  <data name="Recommend an easy beginner-friendly dinner recipe" xml:space="preserve">
+    <value>Suosittelen helppoa aloittelijaystävällistä iltaruuansalaattia</value>
+  </data>
+  <data name="Remove conversation" xml:space="preserve">
+    <value>Poista keskustelu</value>
+  </data>
+  <data name="Reviewed recipes" xml:space="preserve">
+    <value>Tarkastetut reseptit</value>
+  </data>
+  <data name="Search query" xml:space="preserve">
+    <value>Hakukysely</value>
+  </data>
+  <data name="Searched recipes" xml:space="preserve">
+    <value>Haettu reseptejä</value>
+  </data>
+  <data name="Searching recipes and cooking tips…" xml:space="preserve">
+    <value>Haetaan reseptejä ja keittovinkkejä…</value>
+  </data>
+  <data name="Send question" xml:space="preserve">
+    <value>Lähetä kysymys</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Kirjaudu</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Lähteet</value>
+  </data>
+  <data name="Stop generating" xml:space="preserve">
+    <value>Keskeytä generointi</value>
+  </data>
+  <data name="Stopped generating." xml:space="preserve">
+    <value>Generointi keskeytetty.</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Käynnin pysäytetään…</value>
+  </data>
+  <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
+    <value>Tiivistä tämän reseptin keskeiset raaka-aineet ja vaiheet</value>
+  </data>
+  <data name="The request could not be completed. Please try again." xml:space="preserve">
+    <value>Pyyntöä ei voitu suorittaa. Yritä uudelleen.</value>
+  </data>
+  <data name="This conversation expired. Start a new conversation to continue." xml:space="preserve">
+    <value>Tämä keskustelu on vanhentunut. Aloita uusi keskustelu jatkaaksesi.</value>
+  </data>
+  <data name="Understanding your question with this recipe…" xml:space="preserve">
+    <value>Ymmärrän kysymyksesi tätä reseptiä varten…</value>
+  </data>
+  <data name="Up to 2 recent chats" xml:space="preserve">
+    <value>Enintään 2 viimeisintä keskustelua</value>
+  </data>
+  <data name="Up to 5 recent chats" xml:space="preserve">
+    <value>Enintään 5 viimeisintä keskustelua</value>
+  </data>
+  <data name="What can I cook with tomatoes and eggs?" xml:space="preserve">
+    <value>Mitä voin valmistaa tomaateista ja munista?</value>
+  </data>
+  <data name="What tips or common mistakes should I watch out for in this dish?" xml:space="preserve">
+    <value>Mitkä vinkit tai yleiset virheet minun tulisi huomioida tässä ruoassa?</value>
+  </data>
+  <data name="turns" xml:space="preserve">
+    <value>vuorot</value>
+  </data>
+
+</root>

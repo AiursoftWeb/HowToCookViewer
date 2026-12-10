@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>Aktivitas agen</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Jawaban</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>Ajukan pertanyaan tentang resep, bahan, atau tips memasak yang telah diindeks. Jawaban mencakup referensi resep; periksa detail di resep aslinya.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>Tanyakan resep</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>Asisten</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>Koneksi terputus. Mencoba lagi…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Asisten Memasak</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Mode tamu: hingga 4 pertanyaan setiap 15 menit.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>Resep yang cocok</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Percakapan baru</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>Tekan Enter untuk mengirim dan Shift+Enter untuk baris baru.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>Kueri</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Pertanyaan</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>Siap untuk pertanyaan lanjutan.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>Pencarian resep selesai</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>Pencarian resep tidak dapat diselesaikan</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>Pencarian resep sedang menunggu persetujuan</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>Mencari resep dan tips terindeks</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>Mencari resep dan menyiapkan jawaban…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Sumber</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Berhenti</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Menghentikan giliran saat ini…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>Asisten belum dikonfigurasi. Administrator harus mengonfigurasi Endpoint Agen Resep dan Model Agen Resep.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>Percakapan kedaluwarsa atau tidak lagi dapat diakses. Mulai percakapan baru.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>Permintaan gagal. Silakan coba lagi.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>Giliran dibatalkan.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>Panggilan alat</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>Lihat aktivitas agen</value>
+  </data>
+
+</root>

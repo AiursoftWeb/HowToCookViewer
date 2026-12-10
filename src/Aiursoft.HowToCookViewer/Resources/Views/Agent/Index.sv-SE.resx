@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Agent activity" xml:space="preserve">
+    <value>Agentaktivitet</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Svar</value>
+  </data>
+  <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
+    <value>Ställ en fråga om de indexerade recepten, ingredienserna eller matlagningstippen. Svaren innehåller referenser till recept; verifiera detaljerna i de ursprungliga recepten.</value>
+  </data>
+  <data name="Ask the recipes" xml:space="preserve">
+    <value>Fråga recepten</value>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>Assistent</value>
+  </data>
+  <data name="Connection interrupted. Retrying…" xml:space="preserve">
+    <value>Anslutningen avbröts. Försöker igen…</value>
+  </data>
+  <data name="Cooking Assistant" xml:space="preserve">
+    <value>Matlagningsassistent</value>
+  </data>
+  <data name="Guest mode: up to 4 questions every 15 minutes." xml:space="preserve">
+    <value>Gästläge: upp till 4 frågor var 15:e minut.</value>
+  </data>
+  <data name="Matching recipes" xml:space="preserve">
+    <value>Matchande recept</value>
+  </data>
+  <data name="New conversation" xml:space="preserve">
+    <value>Ny konversation</value>
+  </data>
+  <data name="Press Enter to send and Shift+Enter for a new line." xml:space="preserve">
+    <value>Tryck Enter för att skicka och Shift+Enter för en ny rad.</value>
+  </data>
+  <data name="Query" xml:space="preserve">
+    <value>Fråga</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Fråga</value>
+  </data>
+  <data name="Ready for a follow-up question." xml:space="preserve">
+    <value>Klar för en uppföljande fråga.</value>
+  </data>
+  <data name="Recipe search completed" xml:space="preserve">
+    <value>Receptsökning slutförd</value>
+  </data>
+  <data name="Recipe search could not be completed" xml:space="preserve">
+    <value>Receptsökningen kunde inte slutföras</value>
+  </data>
+  <data name="Recipe search is waiting for approval" xml:space="preserve">
+    <value>Receptsökning väntar på godkännande</value>
+  </data>
+  <data name="Searching indexed recipes and tips" xml:space="preserve">
+    <value>Söker indexerade recept och tips</value>
+  </data>
+  <data name="Searching recipes and preparing an answer…" xml:space="preserve">
+    <value>Söker recept och förbereder ett svar…</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Logga in</value>
+  </data>
+  <data name="Sources" xml:space="preserve">
+    <value>Källor</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stoppa</value>
+  </data>
+  <data name="Stopping the current turn…" xml:space="preserve">
+    <value>Stoppar nuvarande omgång…</value>
+  </data>
+  <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
+    <value>Assistenten är inte konfigurerad. En administratör måste konfigurera Recipe Agent Endpoint och Recipe Agent Model.</value>
+  </data>
+  <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
+    <value>Konversationen har gått ut eller är inte längre tillgänglig. Starta en ny konversation.</value>
+  </data>
+  <data name="The request failed. Please try again." xml:space="preserve">
+    <value>Begäran misslyckades. Försök igen.</value>
+  </data>
+  <data name="The turn was cancelled." xml:space="preserve">
+    <value>Omgången avbröts.</value>
+  </data>
+  <data name="Tool call" xml:space="preserve">
+    <value>Verktygsanrop</value>
+  </data>
+  <data name="View agent activity" xml:space="preserve">
+    <value>Visa agentaktivitet</value>
+  </data>
+
+</root>
