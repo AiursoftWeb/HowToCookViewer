@@ -24,11 +24,64 @@
         ).slice(0, 20);
     }
 
+    function sanitizeRenderedAssistantHtml(fragment) {
+        for (const img of Array.from(fragment.querySelectorAll('img'))) {
+            img.removeAttribute('srcset');
+            img.removeAttribute('sizes');
+            img.removeAttribute('ping');
+            const safeSrc = resolveSameOriginUrl(img.getAttribute('src'));
+            if (!safeSrc) {
+                img.remove();
+            } else {
+                img.setAttribute('src', safeSrc);
+                img.setAttribute('referrerpolicy', 'no-referrer');
+                img.setAttribute('loading', 'lazy');
+            }
+        }
+
+        for (const source of Array.from(fragment.querySelectorAll('source'))) {
+            source.removeAttribute('srcset');
+            const safeSrc = resolveSameOriginUrl(source.getAttribute('src'));
+            if (!safeSrc) {
+                source.remove();
+            } else {
+                source.setAttribute('src', safeSrc);
+            }
+        }
+
+        for (const anchor of Array.from(fragment.querySelectorAll('a'))) {
+            const rawHref = anchor.getAttribute('href');
+            if (!rawHref) continue;
+            try {
+                const parsed = new URL(rawHref, window.location.origin);
+                if (!['http:', 'https:'].includes(parsed.protocol)) {
+                    anchor.removeAttribute('href');
+                    anchor.removeAttribute('target');
+                    anchor.removeAttribute('rel');
+                    continue;
+                }
+                if (parsed.origin !== window.location.origin) {
+                    anchor.setAttribute('href', parsed.href);
+                    anchor.setAttribute('target', '_blank');
+                    anchor.setAttribute('rel', 'noopener noreferrer nofollow');
+                }
+            } catch {
+                anchor.removeAttribute('href');
+                anchor.removeAttribute('target');
+                anchor.removeAttribute('rel');
+            }
+        }
+    }
+
     function renderMarkdownSafe(target, markdownText) {
         try {
             const renderFn = window.AiursoftMarkdownUi?.renderMarkdown;
             if (typeof renderFn !== 'function') throw new Error('Markdown renderer unavailable');
-            target.innerHTML = renderFn(markdownText || '');
+            const template = document.createElement('template');
+            template.innerHTML = renderFn(markdownText || '');
+            sanitizeRenderedAssistantHtml(template.content);
+            target.style.whiteSpace = '';
+            target.replaceChildren(template.content);
         } catch {
             target.style.whiteSpace = 'pre-wrap';
             target.textContent = markdownText || '';

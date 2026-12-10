@@ -15,16 +15,16 @@ public sealed record AgentLimitResult(
 
 /// <summary>
 /// Process-local concurrency and sliding-window rate limits for authenticated and anonymous visitors.
-/// Authenticated users: up to 3 starts per minute per user, sharing up to 4 global concurrent slots.
-/// Anonymous visitors: up to 4 starts per 15 minutes per IP, 40 starts per 15 minutes site-wide,
+/// Authenticated users: up to 20 starts per 15 minutes per user, sharing up to 4 global concurrent slots.
+/// Anonymous visitors: up to 4 starts per 15 minutes per IP/prefix, 40 starts per 15 minutes site-wide,
 /// and at most 2 of the 4 global concurrent slots so authenticated users retain reserved capacity.
 /// </summary>
 public sealed class AgentRequestLimiter(TimeProvider? timeProvider = null)
 {
     public const int MaxGlobalConcurrency = 4;
     public const int MaxAnonymousConcurrency = 2;
-    public const int AuthenticatedRateLimit = 3;
-    public static readonly TimeSpan AuthenticatedWindow = TimeSpan.FromMinutes(1);
+    public const int AuthenticatedRateLimit = 20;
+    public static readonly TimeSpan AuthenticatedWindow = TimeSpan.FromMinutes(15);
     public const int AnonymousPerIpRateLimit = 4;
     public const int AnonymousGlobalRateLimit = 40;
     public static readonly TimeSpan AnonymousWindow = TimeSpan.FromMinutes(15);

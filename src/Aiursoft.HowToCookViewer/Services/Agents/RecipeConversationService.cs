@@ -433,6 +433,10 @@ public sealed class RecipeConversationService : IDisposable
                                     conversation,
                                     turn.TurnCitations ?? turn.Answer.Citations);
                             }
+                            else if (turn.Answer.Status == RecipeAnswerStatus.InsufficientEvidence)
+                            {
+                                conversation.VerifiedCitations.Clear();
+                            }
 
                             foreach (var processEvent in turn.ProcessEvents ?? [])
                             {

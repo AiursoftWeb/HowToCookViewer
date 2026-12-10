@@ -45,7 +45,7 @@ public class SearchProtectionTests
         http.Connection.RemoteIpAddress = IPAddress.Loopback;
         var action = new ActionContext(http, new RouteData(), new ActionDescriptor());
         ResourceExecutingContext Context() => new(action, [], new List<IValueProviderFactory>());
-        using (limiter.TryAcquire(IPAddress.Loopback.MapToIPv6().ToString()))
+        using (limiter.TryAcquire(AgentController.NormalizeIpForRateLimit(IPAddress.Loopback)))
         {
             var rejected = Context();
             await filter.OnResourceExecutionAsync(rejected, () => throw new AssertFailedException("Rejected request executed work."));
@@ -53,8 +53,19 @@ public class SearchProtectionTests
         }
         await Assert.ThrowsExactlyAsync<InvalidOperationException>(() =>
             filter.OnResourceExecutionAsync(Context(), () => throw new InvalidOperationException("Action failed")));
-        using var lease = limiter.TryAcquire(IPAddress.Loopback.MapToIPv6().ToString());
+        using var lease = limiter.TryAcquire(AgentController.NormalizeIpForRateLimit(IPAddress.Loopback));
         Assert.IsNotNull(lease);
+
+        // Two IPv6 addresses in the same /64 share one per-client concurrency permit.
+        var ipv6Http = new DefaultHttpContext();
+        ipv6Http.Connection.RemoteIpAddress = IPAddress.Parse("2001:db8:abcd:12::2");
+        var ipv6Action = new ActionContext(ipv6Http, new RouteData(), new ActionDescriptor());
+        using (limiter.TryAcquire(AgentController.NormalizeIpForRateLimit(IPAddress.Parse("2001:db8:abcd:12::1"))))
+        {
+            var rejectedIpv6 = new ResourceExecutingContext(ipv6Action, [], new List<IValueProviderFactory>());
+            await filter.OnResourceExecutionAsync(rejectedIpv6, () => throw new AssertFailedException("Rejected IPv6 request executed work."));
+            Assert.AreEqual(429, ((ContentResult)rejectedIpv6.Result!).StatusCode);
+        }
     }
 
     [TestMethod]

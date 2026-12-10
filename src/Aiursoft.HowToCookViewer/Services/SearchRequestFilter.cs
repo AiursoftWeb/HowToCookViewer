@@ -9,7 +9,7 @@ public class SearchRequestFilter(SearchConcurrencyLimiter limiter) : IAsyncResou
     public async Task OnResourceExecutionAsync(ResourceExecutingContext context, ResourceExecutionDelegate next)
     {
         var address = context.HttpContext.Connection.RemoteIpAddress;
-        var ip = address?.MapToIPv6().ToString() ?? "unknown";
+        var ip = Controllers.AgentController.NormalizeIpForRateLimit(address);
         using var lease = limiter.TryAcquire(ip);
         if (lease == null)
         {

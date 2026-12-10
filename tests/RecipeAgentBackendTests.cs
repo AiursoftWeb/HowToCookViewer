@@ -398,6 +398,76 @@ public class RecipeAgentBackendTests
         Assert.IsEmpty(conversationService.ListConversations("user-a"));
     }
 
+    [TestMethod]
+    public async Task RecipeConversationService_InsufficientEvidenceClearsPriorCitations()
+    {
+        var recordingExecutor = new RecordingSequenceTurnExecutor();
+        var citation = new RecipeCitation("[R1]", "西红柿炒鸡蛋", "dishes/vegetable_dish/西红柿炒鸡蛋.md", "先炒蛋", "/Recipes/Detail/10");
+        recordingExecutor.Results.Enqueue(new RecipeTurnResult(
+            new GroundedRecipeAnswer("先炒鸡蛋 [R1]。", [citation], true),
+            [TranscriptMessage.User("q1"), TranscriptMessage.Assistant([new TextBlock("先炒鸡蛋 [R1]。")])],
+            1,
+            TurnCitations: [citation]));
+        recordingExecutor.Results.Enqueue(new RecipeTurnResult(
+            new GroundedRecipeAnswer("Insufficient", [], false, RecipeAnswerStatus.InsufficientEvidence),
+            [TranscriptMessage.User("q1"), TranscriptMessage.Assistant([new TextBlock("先炒鸡蛋 [R1]。")]),
+                TranscriptMessage.User("chitchat"), TranscriptMessage.Assistant([new TextBlock("Insufficient")])],
+            1));
+        recordingExecutor.Results.Enqueue(new RecipeTurnResult(
+            new GroundedRecipeAnswer("Insufficient", [], false, RecipeAnswerStatus.InsufficientEvidence),
+            [TranscriptMessage.User("follow-up"), TranscriptMessage.Assistant([new TextBlock("Insufficient")])],
+            1));
+
+        var services = new ServiceCollection();
+        services.AddScoped<IRecipeTurnExecutor>(_ => recordingExecutor);
+        await using var provider = services.BuildServiceProvider();
+
+        var queue = new ImmediateQueue();
+        var limiter = new AgentRequestLimiter();
+        using var conversationService = new RecipeConversationService(
+            queue,
+            provider.GetRequiredService<IServiceScopeFactory>(),
+            limiter,
+            new FakeHostApplicationLifetime(),
+            TimeProvider.System,
+            NullLogger<RecipeConversationService>.Instance);
+
+        var t1 = await conversationService.SendAsync("user-a", "q1", null, "zh-CN", "", CancellationToken.None);
+        await Task.WhenAll(queue.Pending);
+        queue.Pending.Clear();
+
+        await conversationService.SendAsync("user-a", "chitchat", t1.ConversationId, "zh-CN", "", CancellationToken.None);
+        await Task.WhenAll(queue.Pending);
+        queue.Pending.Clear();
+
+        await conversationService.SendAsync("user-a", "follow-up", t1.ConversationId, "zh-CN", "", CancellationToken.None);
+        await Task.WhenAll(queue.Pending);
+
+        Assert.HasCount(1, recordingExecutor.Contexts[1]!.PriorCitations);
+        Assert.IsEmpty(recordingExecutor.Contexts[2]!.PriorCitations);
+    }
+
+    private sealed class RecordingSequenceTurnExecutor : IRecipeTurnExecutor
+    {
+        public Queue<RecipeTurnResult> Results { get; } = new();
+        public List<RecipeTurnContext?> Contexts { get; } = [];
+
+        public Task<RecipeTurnResult> ExecuteTurnAsync(
+            string question,
+            IReadOnlyList<TranscriptMessage> history,
+            int nextLabel,
+            string culture,
+            string? pathBase,
+            Func<AgentRunEvent, CancellationToken, ValueTask>? onProgress,
+            Func<RecipeProcessEvent, CancellationToken, ValueTask>? onProcess,
+            CancellationToken cancellationToken,
+            RecipeTurnContext? turnContext = null)
+        {
+            Contexts.Add(turnContext);
+            return Task.FromResult(Results.Dequeue());
+        }
+    }
+
     private sealed class StubTurnExecutor : IRecipeTurnExecutor
     {
         public Task<RecipeTurnResult> ExecuteTurnAsync(
