@@ -13,7 +13,6 @@ using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.HowToCookViewer.Controllers;
 
-[LimitPerMin]
 public sealed class AgentController(
     GlobalSettingsService settings,
     GroundedRecipeAnswerService answers,
@@ -28,6 +27,7 @@ public sealed class AgentController(
         !string.IsNullOrWhiteSpace(agentModel);
 
     [HttpGet]
+    [LimitPerMin(60)]
     public async Task<IActionResult> Index()
     {
         if (!await CanAccessAgentAsync()) return Challenge();
@@ -36,6 +36,7 @@ public sealed class AgentController(
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [LimitPerMin(60)]
     public async Task<IActionResult> Index([Bind(nameof(IndexViewModel.Question))] IndexViewModel input,
         CancellationToken cancellationToken)
     {
@@ -99,6 +100,7 @@ public sealed class AgentController(
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [LimitPerMin(60)]
     public async Task<IActionResult> SendMessage([FromBody] SendMessageRequest input, CancellationToken cancellationToken)
     {
         if (!await CanAccessAgentAsync()) return Challenge();
@@ -161,6 +163,7 @@ public sealed class AgentController(
     }
 
     [HttpGet]
+    [LimitPerMin(60)]
     [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
     public async Task<IActionResult> Conversations()
     {
@@ -173,6 +176,7 @@ public sealed class AgentController(
     }
 
     [HttpGet]
+    [LimitPerMin(240)]
     [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
     public async Task<IActionResult> Status(Guid conversationId)
     {
@@ -195,6 +199,7 @@ public sealed class AgentController(
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [LimitPerMin(60)]
     public async Task<IActionResult> Cancel(Guid conversationId)
     {
         if (!await CanAccessAgentAsync()) return Challenge();
@@ -208,6 +213,7 @@ public sealed class AgentController(
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [LimitPerMin(60)]
     public async Task<IActionResult> Delete(Guid conversationId)
     {
         if (!await CanAccessAgentAsync()) return Challenge();

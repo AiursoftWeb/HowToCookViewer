@@ -447,6 +447,16 @@ public class RecipeAgentBackendTests
         Assert.IsEmpty(recordingExecutor.Contexts[2]!.PriorCitations);
     }
 
+    [TestMethod]
+    public void AgentControllerStatusHasDedicatedPollingLimitWithoutClassLevelCap()
+    {
+        var controllerType = typeof(Aiursoft.HowToCookViewer.Controllers.AgentController);
+        Assert.IsEmpty(controllerType.GetCustomAttributes(typeof(Aiursoft.WebTools.Attributes.LimitPerMin), false));
+        var statusMethod = controllerType.GetMethod(nameof(Aiursoft.HowToCookViewer.Controllers.AgentController.Status));
+        Assert.IsNotNull(statusMethod);
+        Assert.HasCount(1, statusMethod.GetCustomAttributes(typeof(Aiursoft.WebTools.Attributes.LimitPerMin), false));
+    }
+
     private sealed class RecordingSequenceTurnExecutor : IRecipeTurnExecutor
     {
         public Queue<RecipeTurnResult> Results { get; } = new();
