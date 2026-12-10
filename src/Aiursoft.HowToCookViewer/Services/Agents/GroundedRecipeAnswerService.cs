@@ -150,7 +150,7 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
             .Select(message => message.DeepCopy())
             .Prepend(TranscriptMessage.System(prompt))
             .ToList();
-        if (hasPriorHistory && (turnContext?.PriorCitations?.Count ?? 0) == 0)
+        if (hasPriorHistory && (turnContext?.PriorCitations.Count ?? 0) == 0)
         {
             messages.Add(new TranscriptMessage(TranscriptRole.Assistant, [new TextBlock(ClearedCitationsReminder)], IsMeta: true));
         }
@@ -290,7 +290,7 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
             sb.Append("\n\nThe reader navigated to a different page since the previous turn. Call search_recipes before answering page-specific questions.");
         }
 
-        if (hasPriorHistory && (turnContext?.PriorCitations?.Count ?? 0) == 0)
+        if (hasPriorHistory && (turnContext?.PriorCitations.Count ?? 0) == 0)
         {
             sb.Append("\n\nNo verified citations from earlier turns are currently active. Before answering any recipe or cooking question in this turn, you MUST call search_recipes fresh and cite only the newly returned [R...] labels (never reuse older [R...] labels from earlier messages without a fresh search).");
         }

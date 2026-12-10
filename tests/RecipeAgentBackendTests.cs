@@ -4,9 +4,11 @@ using Aiursoft.AgentKit;
 using Aiursoft.AgentKit.AgentRunner;
 using Aiursoft.AgentKit.Messages;
 using Aiursoft.HowToCookViewer.Configuration;
+using Aiursoft.HowToCookViewer.Controllers;
 using Aiursoft.HowToCookViewer.Entities;
 using Aiursoft.HowToCookViewer.Services;
 using Aiursoft.HowToCookViewer.Services.Agents;
+using Aiursoft.WebTools.Attributes;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Memory;
@@ -450,11 +452,11 @@ public class RecipeAgentBackendTests
     [TestMethod]
     public void AgentControllerStatusHasDedicatedPollingLimitWithoutClassLevelCap()
     {
-        var controllerType = typeof(Aiursoft.HowToCookViewer.Controllers.AgentController);
-        Assert.IsEmpty(controllerType.GetCustomAttributes(typeof(Aiursoft.WebTools.Attributes.LimitPerMin), false));
-        var statusMethod = controllerType.GetMethod(nameof(Aiursoft.HowToCookViewer.Controllers.AgentController.Status));
+        var controllerType = typeof(AgentController);
+        Assert.IsEmpty(controllerType.GetCustomAttributes(typeof(LimitPerMin), false));
+        var statusMethod = controllerType.GetMethod(nameof(AgentController.Status));
         Assert.IsNotNull(statusMethod);
-        Assert.HasCount(1, statusMethod.GetCustomAttributes(typeof(Aiursoft.WebTools.Attributes.LimitPerMin), false));
+        Assert.HasCount(1, statusMethod.GetCustomAttributes(typeof(LimitPerMin), false));
     }
 
     private sealed class RecordingSequenceTurnExecutor : IRecipeTurnExecutor
