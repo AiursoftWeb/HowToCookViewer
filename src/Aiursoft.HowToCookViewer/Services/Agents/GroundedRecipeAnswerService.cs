@@ -13,8 +13,7 @@ public sealed record GroundedRecipeAnswer(
     string Answer,
     IReadOnlyList<RecipeCitation> Citations,
     bool HasSufficientEvidence,
-    RecipeAnswerStatus Status = RecipeAnswerStatus.Completed,
-    TimeSpan? RetryAfter = null);
+    RecipeAnswerStatus Status = RecipeAnswerStatus.Completed);
 
 public sealed record RecipeTurnContext(
     IReadOnlyList<RecipeCitation> PriorCitations,
@@ -118,8 +117,7 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
                 string.Empty,
                 [],
                 false,
-                status,
-                admission.RetryAfter);
+                status);
         }
 
         return (await ExecuteTurnAsync(

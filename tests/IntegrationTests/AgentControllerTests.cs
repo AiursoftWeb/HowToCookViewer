@@ -96,8 +96,7 @@ public class AgentControllerTests : TestBase
             // Default AllowAnonymousAgent=True: anonymous visitor CAN access /Agent and sees widget + guest note on /
             var anonAgentAllowed = await Http.GetAsync("/Agent");
             Assert.AreEqual(HttpStatusCode.OK, anonAgentAllowed.StatusCode);
-            Assert.IsTrue(anonAgentAllowed.Headers.TryGetValues("X-Robots-Tag", out var robotsHeaders));
-            Assert.AreEqual("noindex, nofollow", robotsHeaders.Single());
+            Assert.AreEqual("noindex, nofollow", anonAgentAllowed.Headers.GetValues("X-Robots-Tag").Single());
             Assert.Contains("Guest mode: up to 4 questions every 15 minutes.", await anonAgentAllowed.Content.ReadAsStringAsync());
 
             var anonHomeAllowed = await Http.GetAsync("/");
