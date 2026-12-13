@@ -28,7 +28,7 @@
     }
     <div id="agent-chat" aria-live="polite"></div>
     <p id="agent-status" role="status"></p>
-    <form id="agent-form" asp-controller="Agent" asp-action="Index" method="post"
+    <form id="agent-form"
           data-send="@Url.Action("SendMessage", "Agent")" data-status="@Url.Action("Status", "Agent")"
           data-cancel="@Url.Action("Cancel", "Agent")"
           data-login-url="@(isAuthenticated ? string.Empty : loginUrl ?? string.Empty)"
@@ -47,6 +47,7 @@
           data-activity-result-count="@Localizer["Matching recipes"]"
           data-activity-tool-failed="@Localizer["Recipe search could not be completed"]"
           data-activity-tool-deferred="@Localizer["Recipe search is waiting for approval"]">
+        @Html.AntiForgeryToken()
         <div asp-validation-summary="All" class="text-danger"></div>
         <label asp-for="Question" class="form-label">@Localizer["Question"]</label>
         <textarea asp-for="Question" class="form-control" rows="4" maxlength="2000" required></textarea>
