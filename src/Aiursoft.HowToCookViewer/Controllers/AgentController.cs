@@ -15,7 +15,6 @@ namespace Aiursoft.HowToCookViewer.Controllers;
 
 public sealed class AgentController(
     GlobalSettingsService settings,
-    GroundedRecipeAnswerService answers,
     RecipeConversationService conversations,
     IStringLocalizer<AgentController> localizer) : Controller
 {
@@ -31,69 +30,8 @@ public sealed class AgentController(
     public async Task<IActionResult> Index()
     {
         if (!await CanAccessAgentAsync()) return Challenge();
+        Response.Headers["X-Robots-Tag"] = "noindex, nofollow";
         return this.StackView(await CreateModelAsync());
-    }
-
-    [HttpPost]
-    [ValidateAntiForgeryToken]
-    [LimitPerMin(60)]
-    public async Task<IActionResult> Index([Bind(nameof(IndexViewModel.Question))] IndexViewModel input,
-        CancellationToken cancellationToken)
-    {
-        if (!await CanAccessAgentAsync()) return Challenge();
-        var model = await CreateModelAsync();
-        model.Question = input.Question;
-        if (string.IsNullOrWhiteSpace(input.Question) && ModelState.IsValid)
-            ModelState.AddModelError(nameof(input.Question), localizer["Please enter a question."]);
-        if (!ModelState.IsValid || !model.Configured) return this.StackView(model);
-        var actor = ResolveActor(createAnonymousCookieIfMissing: true);
-        if (actor?.Owner is null) return Challenge();
-        try
-        {
-            var result = await answers.AnswerAsync(
-                actor.Owner,
-                input.Question.Trim(),
-                cancellationToken,
-                actor.IsAnonymous,
-                actor.RateLimitKey);
-            switch (result.Status)
-            {
-                case RecipeAnswerStatus.Completed:
-                    model.Answer = result.Answer;
-                    model.Citations = result.Citations;
-                    break;
-                case RecipeAnswerStatus.InsufficientEvidence:
-                    model.StatusMessage = localizer["The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips."];
-                    break;
-                case RecipeAnswerStatus.RateLimited:
-                    model.StatusMessage = actor.IsAnonymous
-                        ? string.Format(
-                            localizer["Anonymous visitors can ask up to 4 questions every 15 minutes. Try again in {0} min, or sign in for higher limits."].Value,
-                            FormatRetryMinutes(result.RetryAfter))
-                        : string.Format(
-                            localizer["You can ask up to 20 questions every 15 minutes. Try again in {0} min."].Value,
-                            FormatRetryMinutes(result.RetryAfter));
-                    break;
-                case RecipeAnswerStatus.AnonymousGlobalRateLimited:
-                    model.StatusMessage = string.Format(
-                        localizer["Guest assistant usage is temporarily at capacity. Try again in {0} min, or sign in to continue immediately."].Value,
-                        FormatRetryMinutes(result.RetryAfter));
-                    break;
-                case RecipeAnswerStatus.Busy:
-                    model.StatusMessage = actor.IsAnonymous
-                        ? localizer["The assistant is busy right now. Please try again shortly, or sign in for priority access."]
-                        : localizer["The assistant is busy or you already have a question in progress. Please try again shortly."];
-                    break;
-                default:
-                    model.StatusMessage = localizer["The assistant could not complete this request. Please try again later."];
-                    break;
-            }
-        }
-        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
-        {
-            return StatusCode(499);
-        }
-        return this.StackView(model);
     }
 
     public sealed record SendMessageRequest(string Message, Guid? ConversationId, string? CurrentDocumentPath = null);

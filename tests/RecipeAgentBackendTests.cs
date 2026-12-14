@@ -325,6 +325,71 @@ public class RecipeAgentBackendTests
     }
 
     [TestMethod]
+    public async Task GroundedRecipeAnswerService_MaxIterationsSynthesizesGroundedAnswerWithoutTools()
+    {
+        await using var db = CreateDb(nameof(GroundedRecipeAnswerService_MaxIterationsSynthesizesGroundedAnswerWithoutTools));
+        db.Recipes.Add(new Recipe
+        {
+            Id = 56,
+            Name = "麻婆豆腐",
+            Category = "meat_dish",
+            FilePath = "dishes/meat_dish/麻婆豆腐.md",
+            Difficulty = 3,
+            Description = "麻辣鲜香",
+            Ingredients = "嫩豆腐 400g、牛肉末 100g、郫县豆瓣酱",
+            Steps = "豆腐焯水，炒香豆瓣酱和牛肉末后烧制勾芡。"
+        });
+        await db.SaveChangesAsync();
+
+        var settings = CreateSettingsService(db);
+        var vectorSearch = new RecipeVectorSearchService(
+            db,
+            new RecipeEmbeddingCache(NullLogger<RecipeEmbeddingCache>.Instance),
+            settings,
+            new StubHttpClientFactory(new FakeHttpMessageHandler(_ => new HttpResponseMessage(HttpStatusCode.InternalServerError))),
+            NullLogger<RecipeVectorSearchService>.Instance);
+        var searchTool = new RecipeSearchAgentTool(db, vectorSearch, new StubLinkGenerator(), new HttpContextAccessor());
+        var catalog = new RecipeAgentToolCatalog(searchTool);
+        var limiter = new AgentRequestLimiter();
+
+        var model = new ScriptedModelClient(
+            _ => new AgentModelResponse(
+                [new ToolCallBlock(new ToolCall("c1", RecipeSearchAgentTool.Name, new JObject { ["query"] = "麻婆豆腐" }))],
+                AgentFinishReason.ToolCalls),
+            _ => new AgentModelResponse(
+                [new ToolCallBlock(new ToolCall("c2", RecipeSearchAgentTool.Name, new JObject { ["query"] = "豆瓣酱" }))],
+                AgentFinishReason.ToolCalls),
+            _ => new AgentModelResponse(
+                [new ToolCallBlock(new ToolCall("c3", RecipeSearchAgentTool.Name, new JObject { ["query"] = "豆腐" }))],
+                AgentFinishReason.ToolCalls),
+            req =>
+            {
+                Assert.IsEmpty(req.Tools);
+                return new AgentModelResponse([new TextBlock("麻婆豆腐需要嫩豆腐、牛肉末和郫县豆瓣酱 [R1]。")]);
+            });
+
+        var runner = AgentRunnerFactory.CreateBounded(model);
+        var service = new GroundedRecipeAnswerService(runner, catalog, searchTool, limiter, settings);
+
+        var turn = await service.ExecuteTurnAsync(
+            "麻婆豆腐怎么做？", [], 0, "zh-CN", "", null, null, CancellationToken.None);
+
+        Assert.AreEqual(RecipeAnswerStatus.Completed, turn.Answer.Status);
+        Assert.IsTrue(turn.Answer.HasSufficientEvidence);
+        Assert.AreEqual("麻婆豆腐需要嫩豆腐、牛肉末和郫县豆瓣酱 [R1]。", turn.Answer.Answer);
+        Assert.HasCount(1, turn.Answer.Citations);
+        Assert.AreEqual("[R1]", turn.Answer.Citations[0].Label);
+        Assert.HasCount(4, model.Requests);
+        Assert.IsEmpty(model.Requests[3].Tools);
+        var synthesisReminder = model.Requests[3].Transcript.Last();
+        Assert.AreEqual(TranscriptRole.User, synthesisReminder.Role);
+        Assert.IsTrue(synthesisReminder.IsMeta);
+        TranscriptValidator.Validate(turn.Transcript);
+        Assert.IsFalse(turn.Transcript.Any(m =>
+            m.Content.OfType<TextBlock>().Any(b => b.Text.Contains("search step limit", StringComparison.OrdinalIgnoreCase))));
+    }
+
+    [TestMethod]
     public async Task OpenAiCompatibleAgentModelClient_ParsesToolCallAndStopAndSendsBearerToken()
     {
         await using var db = CreateDb(nameof(OpenAiCompatibleAgentModelClient_ParsesToolCallAndStopAndSendsBearerToken));
@@ -356,6 +421,7 @@ public class RecipeAgentBackendTests
         Assert.AreEqual("Bearer", handler.LastRequest?.Headers.Authorization?.Scheme);
         Assert.AreEqual("test-secret-token", handler.LastRequest?.Headers.Authorization?.Parameter);
         Assert.Contains("aiursoft-instruct:latest", handler.LastBody!);
+        Assert.DoesNotContain("\"tools\"", handler.LastBody!);
         var toolBlock = response.Content.OfType<ToolCallBlock>().Single();
         Assert.AreEqual("search_recipes", toolBlock.Call.Name);
         Assert.AreEqual("蛋炒饭", toolBlock.Call.Arguments["query"]?.Value<string>());

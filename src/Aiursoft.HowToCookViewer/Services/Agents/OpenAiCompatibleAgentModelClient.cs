@@ -36,7 +36,8 @@ public sealed class OpenAiCompatibleAgentModelClient(
         var endpointAuthority = uri.GetLeftPart(UriPartial.Authority);
         try
         {
-            var payload = new ChatRequest(model, request.Transcript.SelectMany(ToWireMessages).ToArray(), request.Tools.Select(ToWireTool).ToArray());
+            var wireTools = request.Tools.Count == 0 ? null : request.Tools.Select(ToWireTool).ToArray();
+            var payload = new ChatRequest(model, request.Transcript.SelectMany(ToWireMessages).ToArray(), wireTools);
             using var message = new HttpRequestMessage(HttpMethod.Post, endpoint);
             message.Content = new StringContent(JsonConvert.SerializeObject(payload, JsonSettings), Encoding.UTF8, "application/json");
             if (!string.IsNullOrWhiteSpace(token)) message.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
@@ -117,7 +118,7 @@ public sealed class OpenAiCompatibleAgentModelClient(
         tool.InputSchema.DeepClone()));
 
     // ReSharper disable NotAccessedPositionalProperty.Local
-    private sealed record ChatRequest(string Model, IReadOnlyList<ChatMessage> Messages, IReadOnlyList<WireTool> Tools, bool Stream = false, int MaxTokens = 2048);
+    private sealed record ChatRequest(string Model, IReadOnlyList<ChatMessage> Messages, IReadOnlyList<WireTool>? Tools, bool Stream = false, int MaxTokens = 2048);
     private sealed record ChatMessage(string Role, string? Content, IReadOnlyList<WireToolCall>? ToolCalls = null, string? ToolCallId = null);
     private sealed record WireTool(string Type, WireFunction Function);
     private sealed record WireFunction(string Name, string Description, JToken Parameters);

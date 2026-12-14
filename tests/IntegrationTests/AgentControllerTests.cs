@@ -96,6 +96,7 @@ public class AgentControllerTests : TestBase
             // Default AllowAnonymousAgent=True: anonymous visitor CAN access /Agent and sees widget + guest note on /
             var anonAgentAllowed = await Http.GetAsync("/Agent");
             Assert.AreEqual(HttpStatusCode.OK, anonAgentAllowed.StatusCode);
+            Assert.AreEqual("noindex, nofollow", anonAgentAllowed.Headers.GetValues("X-Robots-Tag").Single());
             Assert.Contains("Guest mode: up to 4 questions every 15 minutes.", await anonAgentAllowed.Content.ReadAsStringAsync());
 
             var anonHomeAllowed = await Http.GetAsync("/");
@@ -137,6 +138,7 @@ public class AgentControllerTests : TestBase
             var agentHtml = await (await Http.GetAsync("/Agent")).Content.ReadAsStringAsync();
             Assert.DoesNotContain("id=\"doc-assistant-widget\"", agentHtml);
             Assert.Contains("id=\"agent-form\"", agentHtml);
+            Assert.DoesNotContain("<form id=\"agent-form\" method=\"post\"", agentHtml);
 
             // Conversations endpoint returns valid JSON array
             var convResp = await Http.GetAsync("/Agent/Conversations");
@@ -255,6 +257,52 @@ public class AgentControllerTests : TestBase
             Assert.AreEqual("AnonymousRateLimited", payload5.GetProperty("Code").GetString());
             Assert.IsTrue(payload5.GetProperty("SignInSuggested").GetBoolean());
             Assert.Contains("4 questions every 15 minutes", payload5.GetProperty("ErrorMessage").GetString()!);
+        }
+        finally
+        {
+            await SetAgentConfigAsync("", "", allowAnonymous: true);
+            await provider.StopAsync();
+        }
+    }
+
+    [TestMethod]
+    public async Task LegacyFormPostToAgentIndexIsRejectedWithoutCallingProvider()
+    {
+        var providerCalls = 0;
+        var providerBuilder = WebApplication.CreateSlimBuilder();
+        providerBuilder.WebHost.UseUrls("http://127.0.0.1:0");
+        await using var provider = providerBuilder.Build();
+        provider.MapPost("/v1/chat/completions", () =>
+        {
+            Interlocked.Increment(ref providerCalls);
+            return Results.Json(new { choices = Array.Empty<object>() });
+        });
+        await provider.StartAsync();
+
+        try
+        {
+            await SetAgentConfigAsync($"{provider.Urls.Single()}/v1/chat/completions", "local-test-model", allowAnonymous: true);
+
+            using var visitor = CreateFreshAnonymousClient();
+            var token = await GetAntiCsrfTokenAsync(visitor, "/Agent");
+            using var formReq = new HttpRequestMessage(HttpMethod.Post, "/Agent");
+            formReq.Content = new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["Question"] = "spam contact form message",
+                ["__RequestVerificationToken"] = token
+            });
+            var resp = await visitor.SendAsync(formReq);
+            Assert.AreEqual(HttpStatusCode.MethodNotAllowed, resp.StatusCode);
+
+            using var rawReq = new HttpRequestMessage(HttpMethod.Post, "/Agent");
+            rawReq.Content = new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["Question"] = "spam without token"
+            });
+            var rawResp = await visitor.SendAsync(rawReq);
+            Assert.AreEqual(HttpStatusCode.MethodNotAllowed, rawResp.StatusCode);
+
+            Assert.AreEqual(0, providerCalls);
         }
         finally
         {
