@@ -74,7 +74,9 @@ public static class AuthenticationExtensions
                 options.Scope.Add("profile");
                 options.Scope.Add("email");
 
-                options.SaveTokens = true;
+                // Do not persist upstream OIDC tokens in Identity.External cookies; they are not consumed
+                // by the app and can bloat external auth cookies past HTTP header size limits (431).
+                options.SaveTokens = false;
                 options.GetClaimsFromUserInfoEndpoint = true;
                 options.MapInboundClaims = false;
 
