@@ -10,7 +10,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Aiursoft.AgentKit.AgentRunner" Version="10.0.1" />
+    <PackageReference Include="Aiursoft.AgentKit.AgentRunner" Version="10.1.0" />
     <PackageReference Include="Aiursoft.ClickhouseLoggerProvider" Version="10.0.31" />
     <PackageReference Include="Aiursoft.DbTools.Switchable" Version="10.0.33" />
     <PackageReference Include="Aiursoft.Dotlang.AspNetTranslate" Version="10.0.110" />
