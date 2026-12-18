@@ -22,7 +22,9 @@ public sealed record AgentDiagnosticEvent(
     JToken? Output = null,
     ToolOutcome? ToolOutcome = null,
     AgentRunOutcome? RunOutcome = null,
-    string? FailureCategory = null)
+    string? FailureCategory = null,
+    ModelFailureKind? FailureKind = null,
+    string? FailureExceptionType = null)
 {
     public AgentDiagnosticEvent DeepCopy() => this with
     {

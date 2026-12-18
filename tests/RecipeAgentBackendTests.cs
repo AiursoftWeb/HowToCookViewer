@@ -525,6 +525,168 @@ public class RecipeAgentBackendTests
         Assert.HasCount(1, statusMethod.GetCustomAttributes(typeof(LimitPerMin), false));
     }
 
+    [TestMethod]
+    public async Task GroundedRecipeAnswerService_ModelExceptionCallbackLogsStructuredFailure()
+    {
+        await using var db = CreateDb(nameof(GroundedRecipeAnswerService_ModelExceptionCallbackLogsStructuredFailure));
+        var settings = CreateSettingsService(db);
+        var vectorSearch = new RecipeVectorSearchService(
+            db,
+            new RecipeEmbeddingCache(NullLogger<RecipeEmbeddingCache>.Instance),
+            settings,
+            new StubHttpClientFactory(new FakeHttpMessageHandler(_ => new HttpResponseMessage(HttpStatusCode.InternalServerError))),
+            NullLogger<RecipeVectorSearchService>.Instance);
+        var searchTool = new RecipeSearchAgentTool(db, vectorSearch, new StubLinkGenerator(), new HttpContextAccessor());
+        var catalog = new RecipeAgentToolCatalog(searchTool);
+        var limiter = new AgentRequestLimiter();
+        var logger = new CapturingLogger<GroundedRecipeAnswerService>();
+        var service = new GroundedRecipeAnswerService(
+            AgentRunnerFactory.CreateBounded(new ThrowingModelClient(new InvalidOperationException("internal-provider-detail"))),
+            catalog,
+            searchTool,
+            limiter,
+            settings,
+            null,
+            logger);
+
+        var turn = await service.ExecuteTurnAsync(
+            "番茄炒蛋怎么做？",
+            [],
+            0,
+            "zh-CN",
+            "",
+            null,
+            null,
+            CancellationToken.None);
+
+        Assert.AreEqual(RecipeAnswerStatus.ModelFailure, turn.Answer.Status);
+        Assert.AreEqual(ModelFailureKind.ClientException, turn.Run?.Failure?.ModelFailureKind);
+        Assert.AreEqual(nameof(InvalidOperationException), turn.Run?.Failure?.ExceptionType);
+        Assert.IsTrue(logger.Messages.Any(message =>
+            message.Contains(nameof(InvalidOperationException), StringComparison.Ordinal) &&
+            message.Contains("iteration 1", StringComparison.Ordinal)));
+    }
+
+    [TestMethod]
+    public async Task RecipeConversationService_StructuredFailureMetadataPreservesSafeBoundaryAndLogsDetailedFailure()
+    {
+        var modelException = new HttpRequestException("sensitive-provider-secret");
+        var toolException = new InvalidOperationException("sensitive-tool-secret");
+        var executor = new StructuredFailureTurnExecutor(
+            [
+                new(1, 1, AgentRunEventKind.ToolExecutionCompleted,
+                    ToolCallId: "call-1",
+                    ToolName: RecipeSearchAgentTool.Name,
+                    ToolOutcome: ToolOutcome.Failed,
+                    Error: "sensitive-tool-secret",
+                    FailureExceptionType: nameof(InvalidOperationException)),
+                new(2, 1, AgentRunEventKind.RunCompleted,
+                    RunOutcome: AgentRunOutcome.ModelFailure,
+                    Error: "sensitive-provider-secret",
+                    FailureKind: ModelFailureKind.ClientException,
+                    FailureExceptionType: nameof(HttpRequestException))
+            ],
+            new RecipeTurnResult(
+                new GroundedRecipeAnswer(string.Empty, [], false, RecipeAnswerStatus.ModelFailure),
+                [TranscriptMessage.System("rules"), TranscriptMessage.User("question")],
+                0,
+                Run: new AgentRunResult(
+                    AgentRunOutcome.ModelFailure,
+                    string.Empty,
+                    [],
+                    [new ToolResult("call-1", RecipeSearchAgentTool.Name, ToolOutcome.Failed, Error: "sensitive-tool-secret")],
+                    [new ToolTrace("call-1", RecipeSearchAgentTool.Name, ToolOutcome.Failed, TimeSpan.FromMilliseconds(12), "sensitive-tool-secret", toolException)],
+                    [TranscriptMessage.System("rules"), TranscriptMessage.User("question")],
+                    1,
+                    Failure: new AgentRunFailure("sensitive-provider-secret", nameof(HttpRequestException), modelException, ModelFailureKind.ClientException))));
+
+        var services = new ServiceCollection();
+        services.AddScoped<IRecipeTurnExecutor>(_ => executor);
+        await using var provider = services.BuildServiceProvider();
+
+        var queue = new ImmediateQueue();
+        var limiter = new AgentRequestLimiter();
+        var logger = new CapturingLogger<RecipeConversationService>();
+        using var conversationService = new RecipeConversationService(
+            queue,
+            provider.GetRequiredService<IServiceScopeFactory>(),
+            limiter,
+            new FakeHostApplicationLifetime(),
+            TimeProvider.System,
+            logger);
+
+        var admission = await conversationService.SendAsync("user-a", "番茄炒蛋怎么做", null, "zh-CN", "", CancellationToken.None);
+        Assert.IsNull(admission.Error);
+        await Task.WhenAll(queue.Pending);
+
+        var snapshot = conversationService.Status("user-a", admission.ConversationId!.Value)!;
+        Assert.AreEqual("Error", snapshot.State);
+        Assert.AreEqual("ModelFailure", snapshot.ErrorMessage);
+        var serializedMeta = Newtonsoft.Json.JsonConvert.SerializeObject(snapshot.MetaEvents);
+        Assert.IsFalse(serializedMeta.Contains("sensitive-provider-secret", StringComparison.Ordinal));
+        Assert.IsFalse(serializedMeta.Contains("sensitive-tool-secret", StringComparison.Ordinal));
+
+        var runCompleted = snapshot.MetaEvents!.Single(item => item.Kind == AgentRunEventKind.RunCompleted.ToString());
+        Assert.AreEqual("ModelFailure", runCompleted.FailureCategory);
+        Assert.AreEqual(ModelFailureKind.ClientException, runCompleted.FailureKind);
+        Assert.AreEqual(nameof(HttpRequestException), runCompleted.FailureExceptionType);
+
+        var runResult = snapshot.MetaEvents!.Single(item => item.Kind == "RunResult");
+        Assert.AreEqual("ModelFailure", runResult.FailureCategory);
+        Assert.AreEqual(ModelFailureKind.ClientException, runResult.FailureKind);
+        Assert.AreEqual(nameof(HttpRequestException), runResult.FailureExceptionType);
+
+        var toolCompleted = snapshot.MetaEvents!.Single(item => item.Kind == AgentRunEventKind.ToolExecutionCompleted.ToString());
+        Assert.AreEqual(nameof(InvalidOperationException), toolCompleted.FailureExceptionType);
+
+        var logs = string.Join("\n", logger.Messages);
+        Assert.IsTrue(logs.Contains("sensitive-provider-secret", StringComparison.Ordinal));
+        Assert.IsTrue(logs.Contains(nameof(HttpRequestException), StringComparison.Ordinal));
+        Assert.IsTrue(logs.Contains("ClientException", StringComparison.Ordinal));
+        Assert.IsTrue(logs.Contains("sensitive-tool-secret", StringComparison.Ordinal));
+    }
+
+    private sealed class CapturingLogger<T> : ILogger<T>
+    {
+        public List<string> Messages { get; } = [];
+        public IDisposable? BeginScope<TState>(TState state) where TState : notnull => null;
+        public bool IsEnabled(LogLevel logLevel) => true;
+        public void Log<TState>(LogLevel logLevel, EventId eventId, TState state, Exception? exception,
+            Func<TState, Exception?, string> formatter) => Messages.Add($"{logLevel}: {formatter(state, exception)}");
+    }
+
+    private sealed class ThrowingModelClient(Exception exception) : IAgentModelClient
+    {
+        public ValueTask<AgentModelResponse> CompleteAsync(AgentModelRequest request, CancellationToken cancellationToken) =>
+            throw exception;
+    }
+
+    private sealed class StructuredFailureTurnExecutor(
+        IReadOnlyList<AgentRunEvent> agentEvents,
+        RecipeTurnResult result) : IRecipeTurnExecutor
+    {
+        public async Task<RecipeTurnResult> ExecuteTurnAsync(
+            string question,
+            IReadOnlyList<TranscriptMessage> history,
+            int nextLabel,
+            string culture,
+            string? pathBase,
+            Func<AgentRunEvent, CancellationToken, ValueTask>? onProgress,
+            Func<RecipeProcessEvent, CancellationToken, ValueTask>? onProcess,
+            CancellationToken cancellationToken,
+            RecipeTurnContext? turnContext = null)
+        {
+            if (onProgress is not null)
+            {
+                foreach (var agentEvent in agentEvents)
+                {
+                    await onProgress(agentEvent, cancellationToken);
+                }
+            }
+            return result;
+        }
+    }
+
     private sealed class RecordingSequenceTurnExecutor : IRecipeTurnExecutor
     {
         public Queue<RecipeTurnResult> Results { get; } = new();
