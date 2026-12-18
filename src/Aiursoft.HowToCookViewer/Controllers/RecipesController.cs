@@ -188,8 +188,24 @@ public class RecipesController(
                 ? localizer["Difficulty {0} Stars", difficulty.Value].Value
                 : string.IsNullOrEmpty(category)
                     ? localizer["All Recipes"].Value
-                    : localizer[CategoryLocalizerKeys.TryGetValue(category, out var key) ? key : category].Value
+                    : LocalizeCategoryName(category)
         };
+
+    private string LocalizeCategoryName(string category) => category.ToLowerInvariant() switch
+    {
+        "vegetable_dish" => localizer["Vegetable Dishes"].Value,
+        "meat_dish" => localizer["Meat Dishes"].Value,
+        "aquatic" => localizer["Aquatic"].Value,
+        "breakfast" => localizer["Breakfast"].Value,
+        "staple" => localizer["Staple Food"].Value,
+        "soup" => localizer["Soups"].Value,
+        "drink" => localizer["Drinks"].Value,
+        "dessert" => localizer["Desserts"].Value,
+        "condiment" => localizer["Condiments"].Value,
+        "semi-finished" => localizer["Semi-finished"].Value,
+        "template" => localizer["Templates"].Value,
+        _ => category
+    };
 
     private async Task<Dictionary<int, int>> LoadLikeCountsAsync(List<Recipe> recipes)
     {

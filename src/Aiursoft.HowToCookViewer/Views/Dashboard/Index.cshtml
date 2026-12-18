@@ -39,7 +39,7 @@
 {
     <div class="d-flex align-items-center mb-3 gap-2">
         <span class="text-muted">
-            @Model.TotalResults.ToString("N0") @Localizer[Model.TotalResults == 1 ? "result for" : "results for"]
+            @Model.TotalResults.ToString("N0") @(Model.TotalResults == 1 ? Localizer["result for"] : Localizer["results for"])
         </span>
         <code class="fs-6">"@Model.Query"</code>
         @if (Model.UsedAiSearch)

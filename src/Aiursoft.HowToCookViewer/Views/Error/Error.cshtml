@@ -24,7 +24,7 @@
                     }
                 </div>
 
-                <h1 class="h3 mb-3">@Localizer[Model.PageTitle ?? "Error"]</h1>
+                <h1 class="h3 mb-3">@(Model.PageTitle ?? Localizer["Error"].Value)</h1>
 
                 <p class="lead">
                     @if (Model.ErrorCode == 400)
