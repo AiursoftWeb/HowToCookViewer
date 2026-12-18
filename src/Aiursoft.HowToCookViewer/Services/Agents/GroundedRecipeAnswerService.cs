@@ -62,6 +62,7 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
     private readonly AgentRequestLimiter limiter;
     private readonly GlobalSettingsService settings;
     private readonly IStringLocalizer<GroundedRecipeAnswerService>? localizer;
+    private readonly ILogger<GroundedRecipeAnswerService>? logger;
 
     public GroundedRecipeAnswerService(
         IAgentRunner runner,
@@ -80,7 +81,8 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
         RecipeSearchAgentTool searchTool,
         AgentRequestLimiter limiter,
         GlobalSettingsService settings,
-        IStringLocalizer<GroundedRecipeAnswerService>? localizer)
+        IStringLocalizer<GroundedRecipeAnswerService>? localizer,
+        ILogger<GroundedRecipeAnswerService>? logger = null)
     {
         this.runner = runner;
         this.toolCatalog = toolCatalog;
@@ -88,6 +90,7 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
         this.limiter = limiter;
         this.settings = settings;
         this.localizer = localizer;
+        this.logger = logger;
     }
 
     private string InsufficientMessage => localizer?[Insufficient].Value ?? Insufficient;
@@ -158,7 +161,10 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
         messages.Add(TranscriptMessage.User(question));
 
         var searchResult = await runner.RunAsync(
-            new AgentRunRequest(messages, toolCatalog.GetTools(), new AgentRunOptions(1, MaxSearchIterations, Observer: onProgress)),
+            new AgentRunRequest(
+                messages,
+                toolCatalog.GetTools(),
+                new AgentRunOptions(1, MaxSearchIterations, Observer: onProgress, OnModelException: LogModelException)),
             cancellationToken);
         var result = searchResult;
 
@@ -221,7 +227,10 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
                 [new TextBlock(FinalSynthesisReminder)],
                 IsMeta: true));
             var synthesisResult = await runner.RunAsync(
-                new AgentRunRequest(synthesisMessages, [], new AgentRunOptions(1, 1, Observer: onProgress)),
+                new AgentRunRequest(
+                    synthesisMessages,
+                    [],
+                    new AgentRunOptions(1, 1, Observer: onProgress, OnModelException: LogModelException)),
                 cancellationToken);
             cancellationToken.ThrowIfCancellationRequested();
             if (synthesisResult.Outcome == AgentRunOutcome.Cancelled)
@@ -274,6 +283,15 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
             new GroundedRecipeAnswer(result.FinalText, resolvedCitations, true),
             committedTranscript ?? result.Transcript,
             committedTurnCitations);
+    }
+
+    private void LogModelException(Exception exception, int iteration)
+    {
+        logger?.LogWarning(
+            exception,
+            "Recipe agent model call failed with {ExceptionType} at iteration {Iteration}.",
+            exception.GetType().Name,
+            iteration);
     }
 
     internal static string BuildPrompt(string? customInstruction, RecipeTurnContext? turnContext, bool hasPriorHistory = false)
