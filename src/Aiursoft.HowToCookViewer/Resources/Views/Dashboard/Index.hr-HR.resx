@@ -75,6 +75,12 @@
   <data name="and discover something new to cook today." xml:space="preserve">
     <value>i otkrijte nešto novo za kuhanje danas.</value>
   </data>
+  <data name="result for" xml:space="preserve">
+    <value>rezultat za</value>
+  </data>
+  <data name="results for" xml:space="preserve">
+    <value>rezultata za</value>
+  </data>
   <data name="{0} recipes with photos" xml:space="preserve">
     <value>{0} recepata s fotografijama</value>
   </data>

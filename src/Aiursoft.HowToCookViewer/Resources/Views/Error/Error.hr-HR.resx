@@ -21,6 +21,9 @@
       <data name="Back to Home" xml:space="preserve">
     <value>Natrag na početnu</value>
   </data>
+  <data name="Error" xml:space="preserve">
+    <value>Greška</value>
+  </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
     <value>Ako smatrate da biste trebali imati pristup, obratite se svom sustavnom administratoru. Ili pokušajte odjaviti se i ponovno se prijaviti.</value>
   </data>

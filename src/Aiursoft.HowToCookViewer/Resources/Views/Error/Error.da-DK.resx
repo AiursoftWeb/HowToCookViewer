@@ -27,6 +27,9 @@
   <data name="Back to Home" xml:space="preserve">
     <value>Tilbage til start</value>
   </data>
+  <data name="Error" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
   <data name="Error." xml:space="preserve">
     <value>Fejl.</value>
   </data>
