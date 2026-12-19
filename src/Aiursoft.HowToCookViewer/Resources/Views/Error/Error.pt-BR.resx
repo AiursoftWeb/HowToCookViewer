@@ -27,6 +27,9 @@
   <data name="Back to Home" xml:space="preserve">
     <value>Voltar para a Página Inicial</value>
   </data>
+  <data name="Error" xml:space="preserve">
+    <value>Erro</value>
+  </data>
   <data name="Error." xml:space="preserve">
     <value>Erro.</value>
   </data>

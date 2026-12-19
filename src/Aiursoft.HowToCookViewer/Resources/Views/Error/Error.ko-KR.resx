@@ -27,6 +27,9 @@
   <data name="Back to Home" xml:space="preserve">
     <value>홈으로 돌아가기</value>
   </data>
+  <data name="Error" xml:space="preserve">
+    <value>오류</value>
+  </data>
   <data name="Error." xml:space="preserve">
     <value>오류.</value>
   </data>
