@@ -154,6 +154,7 @@ public class ViewModelArgsInjector(
     
         _ = localizer["Delete Account"];
         _ = localizer["Cooking Assistant"];
+        _ = localizer["Privacy"];
     }
 
     public void InjectSimple(
@@ -178,6 +179,8 @@ public class ViewModelArgsInjector(
         var projectName = globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectName).GetAwaiter().GetResult();
         var brandName = globalSettingsService.GetSettingValueAsync(SettingsMap.BrandName).GetAwaiter().GetResult();
         var brandHomeUrl = globalSettingsService.GetSettingValueAsync(SettingsMap.BrandHomeUrl).GetAwaiter().GetResult();
+        var privacyPolicyUrl = SettingsMap.TryNormalizeSafeUrl(
+            globalSettingsService.GetSettingValueAsync(SettingsMap.PrivacyPolicyUrl).GetAwaiter().GetResult());
 #pragma warning disable DL0001
         toInject.PageTitle = localizer[toInject.PageTitle ?? "View"];
 #pragma warning restore DL0001
@@ -185,14 +188,19 @@ public class ViewModelArgsInjector(
         toInject.Theme = preferDarkTheme ? UiTheme.Dark : UiTheme.Light;
         toInject.SidebarTheme = preferDarkTheme ? UiSidebarTheme.Dark : UiSidebarTheme.Default;
         toInject.Layout = UiLayout.Fluid;
+        var footerLinks = new List<Link>
+        {
+            new() { Text = localizer["Home"], Href = "/" },
+            new() { Text = localizer["Aiursoft"], Href = "https://www.aiursoft.com" },
+        };
+        if (privacyPolicyUrl != null)
+        {
+            footerLinks.Add(new Link { Text = localizer["Privacy"], Href = privacyPolicyUrl });
+        }
         toInject.FooterMenu = new FooterMenuViewModel
         {
             AppBrand = new Link { Text = brandName, Href = brandHomeUrl },
-            Links =
-            [
-                new Link { Text = localizer["Home"], Href = "/" },
-                new Link { Text = localizer["Aiursoft"], Href = "https://www.aiursoft.com" },
-            ]
+            Links = footerLinks.ToArray()
         };
         toInject.Navbar = new NavbarViewModel
         {

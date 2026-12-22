@@ -1,6 +1,7 @@
 @{
     var currentPageKey = ViewData["AssistantCurrentPageKey"] as string;
     var currentPageTitle = ViewData["AssistantCurrentPageTitle"] as string;
+    var privacyPolicyUrl = ViewData["AssistantPrivacyPolicyUrl"] as string;
     var hasCurrentPage = !string.IsNullOrWhiteSpace(currentPageKey) && !string.IsNullOrWhiteSpace(currentPageTitle);
     var isAuthenticated = User.Identity?.IsAuthenticated == true;
     var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}";
@@ -134,6 +135,13 @@
                     else
                     {
                         @Localizer["I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer."]
+                    }
+                </p>
+                <p class="doc-assistant-ai-notice small text-muted mb-2">
+                    @Localizer["Automated AI assistant — answers may be inaccurate. Verify important details in the sources."]
+                    @if (!string.IsNullOrEmpty(privacyPolicyUrl))
+                    {
+                        <a href="@privacyPolicyUrl" class="doc-assistant-status-link" target="_blank" rel="noopener noreferrer">@Localizer["Privacy"]</a>
                     }
                 </p>
                 @if (!isAuthenticated)
