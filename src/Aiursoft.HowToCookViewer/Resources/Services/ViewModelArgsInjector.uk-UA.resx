@@ -210,6 +210,9 @@
   <data name="Personal" xml:space="preserve">
     <value>Особисті</value>
   </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Конфіденційність</value>
+  </data>
   <data name="Profile" xml:space="preserve">
     <value>Профіль</value>
   </data>

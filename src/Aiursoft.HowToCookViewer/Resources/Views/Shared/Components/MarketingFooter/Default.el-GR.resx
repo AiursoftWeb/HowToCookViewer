@@ -51,6 +51,9 @@
   <data name="Licence" xml:space="preserve">
     <value>Άδεια</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Πολιτική Απορρήτου</value>
+  </data>
   <data name="Project" xml:space="preserve">
     <value>Έργο</value>
   </data>

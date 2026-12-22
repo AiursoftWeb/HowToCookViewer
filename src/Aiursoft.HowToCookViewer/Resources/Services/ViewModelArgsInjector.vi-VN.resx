@@ -210,6 +210,9 @@
   <data name="Personal" xml:space="preserve">
     <value>Cá nhân</value>
   </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Quyền riêng tư</value>
+  </data>
   <data name="Profile" xml:space="preserve">
     <value>Hồ sơ</value>
   </data>

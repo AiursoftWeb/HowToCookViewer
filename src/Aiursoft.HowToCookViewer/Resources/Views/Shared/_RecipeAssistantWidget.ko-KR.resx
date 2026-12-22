@@ -33,6 +33,9 @@
   <data name="Ask about this recipe or any dish…" xml:space="preserve">
     <value>이 레시피나 다른 요리에 대해 질문하세요…</value>
   </data>
+  <data name="Automated AI assistant — answers may be inaccurate. Verify important details in the sources." xml:space="preserve">
+    <value>자동화 AI 어시스턴트 — 답변이 부정확할 수 있습니다. 중요한 세부 사항은 원본에서 확인하세요.</value>
+  </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
     <value>레시피 검색 범위 확대 중…</value>
   </data>
@@ -74,6 +77,9 @@
   </data>
   <data name="No recent conversations yet." xml:space="preserve">
     <value>최근 대화가 아직 없습니다.</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>개인정보</value>
   </data>
   <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
     <value>일치하는 레시피를 읽고 답변을 작성 중…</value>

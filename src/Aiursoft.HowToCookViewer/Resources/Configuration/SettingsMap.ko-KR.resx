@@ -135,6 +135,9 @@
   <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
     <value>레시피 어시스턴트에 대한 선택적 추가 스타일 가이드입니다. 근거(grounding) 또는 인용 규칙을 재정의할 수 없습니다.</value>
   </data>
+  <data name="Privacy Policy URL" xml:space="preserve">
+    <value>개인정보 처리방침 URL</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>프로젝트 로고</value>
   </data>
@@ -212,6 +215,9 @@
   </data>
   <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
     <value>레시피 어시스턴트에서 사용되는 빠른 대화형 LLM 모델 이름입니다. 예: aiursoft-instruct:latest. 위의 레시피 에이전트 엔드포인트에서 사용 가능해야 합니다.</value>
+  </data>
+  <data name="The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide." xml:space="preserve">
+    <value>푸터와 AI 어시스턴트에 표시되는 개인정보 처리방침 링크입니다. 비워두면 숨겨집니다.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>네비게이션 바와 푸터에 표시되는 프로젝트의 로고입니다. jpg, png, svg 형식을 지원합니다.</value>

@@ -51,6 +51,9 @@
   <data name="Licence" xml:space="preserve">
     <value>Licencia</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Política de privacidad</value>
+  </data>
   <data name="Project" xml:space="preserve">
     <value>Proyecto</value>
   </data>

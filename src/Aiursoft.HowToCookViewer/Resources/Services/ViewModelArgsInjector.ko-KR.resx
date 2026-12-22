@@ -210,6 +210,9 @@
   <data name="Personal" xml:space="preserve">
     <value>개인</value>
   </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>개인정보</value>
+  </data>
   <data name="Profile" xml:space="preserve">
     <value>프로필</value>
   </data>

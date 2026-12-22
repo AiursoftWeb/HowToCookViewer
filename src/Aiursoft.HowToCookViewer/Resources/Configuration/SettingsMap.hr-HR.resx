@@ -102,6 +102,9 @@
   <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
     <value>Opcionalna dodatna uputa o stilu za Asistenta za recepte. Ne može nadjačati pravila utemeljenosti ili citiranja.</value>
   </data>
+  <data name="Privacy Policy URL" xml:space="preserve">
+    <value>URL pravila privatnosti</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logotip projekta</value>
   </data>
@@ -158,6 +161,9 @@
   </data>
   <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
     <value>Naziv brzog interaktivnog LLM modela koji koristi Pomoćnik za recepte, npr. aiursoft-instruct:latest. Mora biti dostupan na Gornjoj točki pristupa agenta za recepte.</value>
+  </data>
+  <data name="The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide." xml:space="preserve">
+    <value>Poveznica na politiku privatnosti prikazana u podnožju i AI asistentu. Ostavite prazno za skrivanje.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Logo projekta prikazan u navigacijskoj traci i podnožju. Podržava jpg, png, svg.</value>

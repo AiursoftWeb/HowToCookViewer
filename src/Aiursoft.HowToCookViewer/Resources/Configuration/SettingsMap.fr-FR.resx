@@ -135,6 +135,9 @@
   <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
     <value>Conseils de style supplémentaires facultatifs pour l&apos;Assistant de Recettes. Ne peut pas remplacer les règles d&apos;ancrage ou de citation.</value>
   </data>
+  <data name="Privacy Policy URL" xml:space="preserve">
+    <value>URL de la politique de confidentialité</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logo du projet</value>
   </data>
@@ -212,6 +215,9 @@
   </data>
   <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
     <value>Nom du modèle LLM interactif rapide utilisé par l&apos;Assistant de Recettes, par ex. aiursoft-instruct:latest. Doit être disponible sur le Point de terminaison de l&apos;Agent de Recettes ci-dessus.</value>
+  </data>
+  <data name="The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide." xml:space="preserve">
+    <value>Le lien vers la politique de confidentialité affiché dans le pied de page et l&apos;assistant IA. Laissez vide pour masquer.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Le logo du projet affiché dans la barre de navigation et le pied de page. Prise en charge des formats jpg, png, svg.</value>

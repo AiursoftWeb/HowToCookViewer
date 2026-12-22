@@ -135,6 +135,9 @@
   <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
     <value>Valinnainen täydentävä tyyliohjeistus Reseptiavustajalle. Ei voi ohittaa ankkurointi- tai viittausmääriä.</value>
   </data>
+  <data name="Privacy Policy URL" xml:space="preserve">
+    <value>Tietosuojakäytännön URL</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Projektin logo</value>
   </data>
@@ -212,6 +215,9 @@
   </data>
   <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
     <value>Nopea interaktiivinen LLM-mallin nimi, jota Reseptiavustaja käyttää, esim. aiursoft-instruct:latest. Mallin on oltava käytettävissä yllä olevassa Reseptiagentin päätepisteessä.</value>
+  </data>
+  <data name="The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide." xml:space="preserve">
+    <value>Linkki tietosuojaselosteeseen, joka näkyy alatunnisteessa ja tekoälyavustajassa. Jätä tyhjäksi piilottaaksesi.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Projektin logo näytetään navigointipalkissa ja alatunnisteessa. Tuki jpg, png, svg.</value>
