@@ -77,6 +77,7 @@ public class Startup : IWebStartup
         services.AddScoped<IAgentModelClient>(sp => sp.GetRequiredService<OpenAiCompatibleAgentModelClient>());
         services.AddScoped<IAgentRunner>(sp => AgentRunnerFactory.CreateBounded(sp.GetRequiredService<IAgentModelClient>()));
         services.AddScoped<RecipeSearchAgentTool>();
+        services.AddScoped<RecipeReadAgentTool>();
         services.AddScoped<IRecipeAgentToolCatalog, RecipeAgentToolCatalog>();
         services.AddSingleton(TimeProvider.System);
         services.AddSingleton<AgentRequestLimiter>();

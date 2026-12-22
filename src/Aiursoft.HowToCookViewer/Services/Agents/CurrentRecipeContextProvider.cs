@@ -57,6 +57,17 @@ public sealed class CurrentRecipeContextProvider(
         return $"{match.Groups[1].Value.ToLowerInvariant()}:{id}";
     }
 
+    public static string? NormalizeFilePath(string? rawPath)
+    {
+        if (string.IsNullOrWhiteSpace(rawPath)) return null;
+        var trimmed = rawPath.Trim();
+        if (trimmed.Length is 0 or > 300) return null;
+        if (trimmed.Any(char.IsControl)) return null;
+        if (trimmed.Contains('\\') || trimmed.StartsWith('/') || trimmed.Contains("..", StringComparison.Ordinal))
+            return null;
+        return trimmed;
+    }
+
     public async Task<RepositoryLinks> ResolveRepositoryLinksAsync(
         string? filePath,
         CancellationToken cancellationToken = default)
@@ -276,25 +287,55 @@ public sealed class CurrentRecipeContextProvider(
             : null;
     }
 
-    private static IReadOnlyList<string> ExtractOutlineHeadings(string? markdown)
+    internal static IReadOnlyList<string> ExtractOutlineHeadings(string? markdown) =>
+        ExtractOutlineHeadings(markdown, MaxHeadingCount, prioritizeTopLevel: false);
+
+    internal static IReadOnlyList<string> ExtractOutlineHeadings(string? markdown, int maxHeadings, bool prioritizeTopLevel)
     {
-        if (string.IsNullOrWhiteSpace(markdown)) return [];
+        if (string.IsNullOrWhiteSpace(markdown) || maxHeadings <= 0) return [];
 
         var boundedInput = markdown.Length <= 60_000 ? markdown : markdown[..60_000];
         var document = Markdown.Parse(boundedInput, AstPipeline);
-        var headings = new List<string>(MaxHeadingCount);
+        var collected = new List<(int Index, int Level, string Label)>();
 
+        var idx = 0;
         foreach (var heading in document.Descendants<HeadingBlock>())
         {
             if (heading.Level is not (2 or 3)) continue;
             var text = SanitizeInline(ExtractInlineText(heading.Inline), MaxHeadingLength);
             if (string.IsNullOrWhiteSpace(text)) continue;
             var prefix = heading.Level == 2 ? "## " : "### ";
-            headings.Add(prefix + text);
-            if (headings.Count >= MaxHeadingCount) break;
+            collected.Add((idx++, heading.Level, prefix + text));
+            if (!prioritizeTopLevel && collected.Count >= maxHeadings) break;
         }
 
-        return headings;
+        if (collected.Count <= maxHeadings || !prioritizeTopLevel)
+        {
+            return collected.Select(x => x.Label).ToArray();
+        }
+
+        var selected = new List<(int Index, int Level, string Label)>(maxHeadings);
+        foreach (var item in collected)
+        {
+            if (item.Level == 2)
+            {
+                selected.Add(item);
+                if (selected.Count >= maxHeadings) break;
+            }
+        }
+        if (selected.Count < maxHeadings)
+        {
+            foreach (var item in collected)
+            {
+                if (item.Level == 3)
+                {
+                    selected.Add(item);
+                    if (selected.Count >= maxHeadings) break;
+                }
+            }
+        }
+
+        return selected.OrderBy(x => x.Index).Select(x => x.Label).ToArray();
     }
 
     private static string ExtractInlineText(ContainerInline? container)
