@@ -28,7 +28,7 @@ public interface IRecipeAgentToolCatalog
     IReadOnlyList<IAgentTool> GetTools();
 }
 
-public sealed class RecipeAgentToolCatalog(RecipeSearchAgentTool searchTool) : IRecipeAgentToolCatalog
+public sealed class RecipeAgentToolCatalog : IRecipeAgentToolCatalog
 {
     private static readonly IReadOnlyDictionary<string, RecipeAgentToolPolicy> Policies =
         new Dictionary<string, RecipeAgentToolPolicy>(StringComparer.Ordinal)
@@ -37,13 +37,35 @@ public sealed class RecipeAgentToolCatalog(RecipeSearchAgentTool searchTool) : I
                 RecipeSearchAgentTool.Name,
                 RecipeAgentToolRisk.ReadOnly,
                 RequiresApproval: false,
+                ExposeToModel: true),
+            [RecipeReadAgentTool.Name] = new(
+                RecipeReadAgentTool.Name,
+                RecipeAgentToolRisk.ReadOnly,
+                RequiresApproval: false,
                 ExposeToModel: true)
         };
 
+    private readonly IReadOnlyList<IAgentTool> configuredTools;
+
+    public RecipeAgentToolCatalog(RecipeSearchAgentTool searchTool)
+    {
+        ArgumentNullException.ThrowIfNull(searchTool);
+        configuredTools = [searchTool];
+    }
+
+    [ActivatorUtilitiesConstructor]
+    public RecipeAgentToolCatalog(
+        RecipeSearchAgentTool searchTool,
+        RecipeReadAgentTool readTool)
+    {
+        ArgumentNullException.ThrowIfNull(searchTool);
+        ArgumentNullException.ThrowIfNull(readTool);
+        configuredTools = [searchTool, readTool];
+    }
+
     public IReadOnlyList<IAgentTool> GetTools()
     {
-        var tools = new IAgentTool[] { searchTool };
-        foreach (var tool in tools)
+        foreach (var tool in configuredTools)
         {
             if (!Policies.TryGetValue(tool.Definition.Name, out var policy) ||
                 !policy.ExposeToModel ||
@@ -54,6 +76,6 @@ public sealed class RecipeAgentToolCatalog(RecipeSearchAgentTool searchTool) : I
             }
         }
 
-        return tools;
+        return configuredTools;
     }
 }
