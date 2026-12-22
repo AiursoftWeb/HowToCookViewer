@@ -14,6 +14,8 @@ public class MarketingFooter(
         model ??= new MarketingFooterViewModel();
         model.BrandName = await globalSettingsService.GetSettingValueAsync(SettingsMap.BrandName);
         model.BrandHomeUrl = await globalSettingsService.GetSettingValueAsync(SettingsMap.BrandHomeUrl);
+        model.PrivacyPolicyUrl = SettingsMap.TryNormalizeSafeUrl(
+            await globalSettingsService.GetSettingValueAsync(SettingsMap.PrivacyPolicyUrl));
         model.Icp = await globalSettingsService.GetSettingValueAsync(SettingsMap.Icp);
 
         var logoPath = await globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectLogo);

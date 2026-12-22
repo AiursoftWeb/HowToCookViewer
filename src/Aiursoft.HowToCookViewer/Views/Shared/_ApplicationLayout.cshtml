@@ -60,6 +60,8 @@
 {
     ViewData["AssistantCurrentPageKey"] = currentPageKey;
     ViewData["AssistantCurrentPageTitle"] = currentPageTitle;
+    ViewData["AssistantPrivacyPolicyUrl"] = SettingsMap.TryNormalizeSafeUrl(
+        await GlobalSettings.GetSettingValueAsync(SettingsMap.PrivacyPolicyUrl));
     <partial name="_RecipeAssistantWidget" />
 }
 @* ReSharper disable once Razor.LayoutNotResolved *@

@@ -7,6 +7,7 @@ public class SettingsMap
     public const string ProjectName = "ProjectName";
     public const string BrandName = "BrandName";
     public const string BrandHomeUrl = "BrandHomeUrl";
+    public const string PrivacyPolicyUrl = "PrivacyPolicyUrl";
     public const string ProjectLogo = "ProjectLogo";
     public const string AllowUserAdjustNickname = "Allow_User_Adjust_Nickname";
     public const string Icp = "Icp";
@@ -38,6 +39,28 @@ public class SettingsMap
 
     private static readonly FakeLocalizer Localizer = new();
 
+    public static string? TryNormalizeSafeUrl(string? url)
+    {
+        if (string.IsNullOrWhiteSpace(url))
+        {
+            return null;
+        }
+
+        var trimmed = url.Trim();
+        if (trimmed.StartsWith("/", StringComparison.Ordinal) && !trimmed.StartsWith("//", StringComparison.Ordinal))
+        {
+            return trimmed;
+        }
+
+        if (Uri.TryCreate(trimmed, UriKind.Absolute, out var uri) &&
+            (uri.Scheme == Uri.UriSchemeHttps || uri.Scheme == Uri.UriSchemeHttp))
+        {
+            return trimmed;
+        }
+
+        return null;
+    }
+
     public static readonly List<GlobalSettingDefinition> Definitions = new()
     {
         new GlobalSettingDefinition
@@ -63,6 +86,14 @@ public class SettingsMap
             Description = Localizer[" The link to the brand's home page."],
             Type = SettingType.Text,
             DefaultValue = "https://www.aiursoft.com/"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = PrivacyPolicyUrl,
+            Name = Localizer["Privacy Policy URL"],
+            Description = Localizer["The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide."],
+            Type = SettingType.Text,
+            DefaultValue = "https://www.aiursoft.com/privacy"
         },
         new GlobalSettingDefinition
         {
