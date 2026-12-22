@@ -51,6 +51,9 @@
   <data name="Licence" xml:space="preserve">
     <value>Lisenssi</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Tietosuojaseloste</value>
+  </data>
   <data name="Project" xml:space="preserve">
     <value>Projekti</value>
   </data>

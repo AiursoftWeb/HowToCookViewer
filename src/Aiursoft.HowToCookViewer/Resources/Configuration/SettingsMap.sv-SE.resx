@@ -135,6 +135,9 @@
   <data name="Optional supplemental style guidance for the Recipe Assistant. Cannot override grounding or citation rules." xml:space="preserve">
     <value>Valfri kompletterande stilriktning för Recipe Assistant. Kan inte åsidosätta reglerna för grounding eller citatkällor.</value>
   </data>
+  <data name="Privacy Policy URL" xml:space="preserve">
+    <value>Integritetspolicyns URL</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Projektlogotyp</value>
   </data>
@@ -212,6 +215,9 @@
   </data>
   <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
     <value>Det snabba interaktiva LLM-modellnamn som används av Recipe Assistant, t.ex. aiursoft-instruct:latest. Måste vara tillgängligt på Recipe Agent Endpoint ovan.</value>
+  </data>
+  <data name="The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide." xml:space="preserve">
+    <value>Länken till integritetspolicyn som visas i sidfoten och AI-assistenten. Lämna tomt för att dölja.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Logotypen för projektet som visas i navigeringsfältet och sidfoten. Stöd för jpg, png, svg.</value>

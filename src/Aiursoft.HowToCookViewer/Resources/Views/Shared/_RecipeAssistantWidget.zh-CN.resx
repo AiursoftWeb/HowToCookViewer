@@ -33,6 +33,9 @@
   <data name="Ask about this recipe or any dish…" xml:space="preserve">
     <value>询问此食谱或任何菜品…</value>
   </data>
+  <data name="Automated AI assistant — answers may be inaccurate. Verify important details in the sources." xml:space="preserve">
+    <value>自动AI助手 — 回答可能不准确。请在来源中核实重要细节。</value>
+  </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
     <value>正在扩大菜谱搜索范围…</value>
   </data>
@@ -74,6 +77,9 @@
   </data>
   <data name="No recent conversations yet." xml:space="preserve">
     <value>暂无最近的对话。</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>隐私</value>
   </data>
   <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
     <value>正在阅读匹配的食谱并撰写回答…</value>

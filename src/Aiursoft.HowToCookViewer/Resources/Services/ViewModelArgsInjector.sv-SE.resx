@@ -210,6 +210,9 @@
   <data name="Personal" xml:space="preserve">
     <value>Personligt</value>
   </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Sekretess</value>
+  </data>
   <data name="Profile" xml:space="preserve">
     <value>Profil</value>
   </data>

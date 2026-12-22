@@ -51,6 +51,9 @@
   <data name="Licence" xml:space="preserve">
     <value>許可證</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>私隱政策</value>
+  </data>
   <data name="Project" xml:space="preserve">
     <value>專案</value>
   </data>

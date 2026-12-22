@@ -33,6 +33,9 @@
   <data name="Ask about this recipe or any dish…" xml:space="preserve">
     <value>このレシピや他の料理について質問…</value>
   </data>
+  <data name="Automated AI assistant — answers may be inaccurate. Verify important details in the sources." xml:space="preserve">
+    <value>自動AIアシスタント — 回答は不正確である場合があります。重要な詳細は出典で確認してください。</value>
+  </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
     <value>レシピ全体を検索範囲を広げている…</value>
   </data>
@@ -74,6 +77,9 @@
   </data>
   <data name="No recent conversations yet." xml:space="preserve">
     <value>まだ最近の会話はありません。</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>プライバシー</value>
   </data>
   <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
     <value>一致したレシピを読み取り、回答を作成中…</value>

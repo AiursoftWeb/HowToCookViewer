@@ -33,6 +33,9 @@
   <data name="Ask about this recipe or any dish…" xml:space="preserve">
     <value>اسأل عن هذه الوصفة أو أي طبق…</value>
   </data>
+  <data name="Automated AI assistant — answers may be inaccurate. Verify important details in the sources." xml:space="preserve">
+    <value>مساعد ذكاء اصطناعي آلي — قد تكون الإجابات غير دقيقة. تحقق من التفاصيل المهمة في المصادر.</value>
+  </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
     <value>توسيع البحث عبر الوصفات…</value>
   </data>
@@ -74,6 +77,9 @@
   </data>
   <data name="No recent conversations yet." xml:space="preserve">
     <value>لا توجد محادثات حديثة بعد.</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>الخصوصية</value>
   </data>
   <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
     <value>قراءة الوصفات المطابقة وصياغة الإجابة…</value>

@@ -51,6 +51,9 @@
   <data name="Licence" xml:space="preserve">
     <value>Licență</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Politica de confidențialitate</value>
+  </data>
   <data name="Project" xml:space="preserve">
     <value>Proiect</value>
   </data>

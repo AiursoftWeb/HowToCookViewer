@@ -198,6 +198,9 @@
   <data name="Personal" xml:space="preserve">
     <value>Osobno</value>
   </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Privatnost</value>
+  </data>
   <data name="Profile" xml:space="preserve">
     <value>Profil</value>
   </data>

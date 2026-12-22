@@ -33,6 +33,9 @@
   <data name="Ask about this recipe or any dish…" xml:space="preserve">
     <value>Tanya tentang resep ini atau hidangan apa pun…</value>
   </data>
+  <data name="Automated AI assistant — answers may be inaccurate. Verify important details in the sources." xml:space="preserve">
+    <value>Asisten AI otomatis — jawaban mungkin tidak akurat. Verifikasi detail penting di sumbernya.</value>
+  </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
     <value>Memperluas pencarian di seluruh resep…</value>
   </data>
@@ -74,6 +77,9 @@
   </data>
   <data name="No recent conversations yet." xml:space="preserve">
     <value>Belum ada percakapan terbaru.</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Privasi</value>
   </data>
   <data name="Reading matched recipes and drafting answer…" xml:space="preserve">
     <value>Membaca resep yang cocok dan menyusun jawaban…</value>
