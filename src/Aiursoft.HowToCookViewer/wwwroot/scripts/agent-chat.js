@@ -517,25 +517,191 @@
             return svg;
         }
 
-        function buildCompletedTrail(events) {
-            const accepted = filterCuratedEvents(events);
-            if (accepted.length === 0) return null;
+        function createCheckIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const path = document.createElementNS(ns, 'path');
+            path.setAttribute('d', 'M3.5 8.4L6.6 11.4L12.5 4.8');
+            path.setAttribute('stroke', 'currentColor');
+            path.setAttribute('stroke-width', '1.8');
+            path.setAttribute('stroke-linecap', 'round');
+            path.setAttribute('stroke-linejoin', 'round');
+            svg.append(path);
+            return svg;
+        }
 
-            const queries = [];
+        function createWarnIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const line = document.createElementNS(ns, 'path');
+            line.setAttribute('d', 'M8 4.4V8.8');
+            line.setAttribute('stroke', 'currentColor');
+            line.setAttribute('stroke-width', '1.8');
+            line.setAttribute('stroke-linecap', 'round');
+            const dot = document.createElementNS(ns, 'circle');
+            dot.setAttribute('cx', '8');
+            dot.setAttribute('cy', '11.4');
+            dot.setAttribute('r', '1');
+            dot.setAttribute('fill', 'currentColor');
+            svg.append(line, dot);
+            return svg;
+        }
+
+        function extractTimelineSteps(events, isLive) {
+            const accepted = filterCuratedEvents(events);
+            const steps = [];
+            const byCallId = new Map();
             const seenDocs = new Map();
+
+            const registerCitations = (citations, targetStep) => {
+                for (const cit of citations || []) {
+                    if (cit?.Label && !seenDocs.has(cit.Label)) {
+                        seenDocs.set(cit.Label, cit);
+                    }
+                    if (cit?.Title && targetStep && !targetStep.docTitle) {
+                        targetStep.docTitle = cit.Title;
+                    }
+                }
+            };
+
             for (const ev of accepted) {
-                if (ev.Kind === 'ToolCall' && typeof ev.Arguments?.query === 'string') {
-                    queries.push(ev.Arguments.query);
-                } else if (ev.Kind === 'ToolExecution' && ev.Status === 'Succeeded') {
-                    for (const cit of ev.Citations || []) {
-                        if (cit?.Label && !seenDocs.has(cit.Label)) {
-                            seenDocs.set(cit.Label, cit);
+                const args = ev.Arguments || {};
+                const query = typeof args.query === 'string' && args.query.trim() ? args.query.trim() : null;
+                const path = typeof args.path === 'string' && args.path.trim()
+                    ? args.path.trim()
+                    : (typeof args.slug === 'string' && args.slug.trim() ? args.slug.trim() : null);
+                const section = typeof args.section === 'string' && args.section.trim() ? args.section.trim() : null;
+                const callId = typeof ev.ToolCallId === 'string' && ev.ToolCallId ? ev.ToolCallId : null;
+
+                if (ev.Kind === 'ToolCall') {
+                    const step = {
+                        toolName: ev.ToolName || '',
+                        query,
+                        path,
+                        section,
+                        docTitle: null,
+                        resultCount: null,
+                        status: isLive ? 'active' : 'done'
+                    };
+                    steps.push(step);
+                    if (callId) byCallId.set(callId, step);
+                } else if (ev.Kind === 'ToolExecution') {
+                    let step = callId ? byCallId.get(callId) : null;
+                    if (!step) {
+                        for (let i = steps.length - 1; i >= 0; i--) {
+                            if (steps[i].status === 'active' && (!ev.ToolName || steps[i].toolName === ev.ToolName)) {
+                                step = steps[i];
+                                break;
+                            }
                         }
+                    }
+                    if (!step) {
+                        step = {
+                            toolName: ev.ToolName || '',
+                            query,
+                            path,
+                            section,
+                            docTitle: null,
+                            resultCount: null,
+                            status: isLive ? 'active' : 'done'
+                        };
+                        steps.push(step);
+                        if (callId) byCallId.set(callId, step);
+                    }
+                    if (query && !step.query) step.query = query;
+                    if (path && !step.path) step.path = path;
+                    if (section && !step.section) step.section = section;
+                    if (typeof ev.ResultCount === 'number') step.resultCount = ev.ResultCount;
+                    if (ev.Status === 'Started') {
+                        step.status = 'active';
+                    } else if (ev.Status === 'Succeeded') {
+                        step.status = (ev.ResultCount === 0) ? 'warn' : 'done';
+                        registerCitations(ev.Citations, step);
+                    } else if (ev.Status === 'Failed' || ev.Status === 'Deferred') {
+                        step.status = 'warn';
                     }
                 }
             }
 
-            if (queries.length === 0 && seenDocs.size === 0) return null;
+            return { accepted, steps, seenDocs };
+        }
+
+        function formatTimelineStepText(step) {
+            if (step.query) {
+                return `${form.dataset.trailQuery || 'Query'}: “${step.query}”`;
+            }
+            if (step.docTitle) {
+                return step.section ? `${step.docTitle} · ${step.section}` : step.docTitle;
+            }
+            if (step.path) {
+                return step.section ? `${step.path} · ${step.section}` : step.path;
+            }
+            return (step.toolName || form.dataset.searching || 'Tool').replace(/_/g, ' ');
+        }
+
+        function renderTimelineList(steps, activeTrailingText = null) {
+            const list = document.createElement('ol');
+            list.className = 'doc-timeline';
+
+            for (const step of steps) {
+                const li = document.createElement('li');
+                li.className = `doc-timeline-step is-${step.status}`;
+
+                const dot = document.createElement('span');
+                dot.className = 'doc-timeline-dot';
+                if (step.status === 'done') {
+                    dot.append(createCheckIconSvg());
+                } else if (step.status === 'warn') {
+                    dot.append(createWarnIconSvg());
+                } else {
+                    const spinner = document.createElement('span');
+                    spinner.className = 'doc-timeline-spinner';
+                    dot.append(spinner);
+                }
+
+                const content = document.createElement('span');
+                content.className = 'doc-timeline-text';
+                content.textContent = formatTimelineStepText(step);
+
+                li.append(dot, content);
+
+                if (typeof step.resultCount === 'number') {
+                    const meta = document.createElement('span');
+                    meta.className = 'doc-timeline-meta';
+                    meta.textContent = step.resultCount === 0
+                        ? (form.dataset.trailNoMatch || '0')
+                        : String(step.resultCount);
+                    li.append(meta);
+                }
+
+                list.append(li);
+            }
+
+            if (activeTrailingText) {
+                const li = document.createElement('li');
+                li.className = 'doc-timeline-step is-active';
+                const dot = document.createElement('span');
+                dot.className = 'doc-timeline-dot';
+                const spinner = document.createElement('span');
+                spinner.className = 'doc-timeline-spinner';
+                dot.append(spinner);
+                const content = document.createElement('span');
+                content.className = 'doc-timeline-text';
+                content.textContent = activeTrailingText;
+                li.append(dot, content);
+                list.append(li);
+            }
+
+            return list;
+        }
+
+        function buildCompletedTrail(events) {
+            const { steps, seenDocs } = extractTimelineSteps(events, false);
+            if (steps.length === 0 && seenDocs.size === 0) return null;
 
             const details = document.createElement('details');
             details.className = 'doc-trail-details';
@@ -547,7 +713,7 @@
             const summaryLabel = document.createElement('span');
             summaryLabel.textContent = seenDocs.size > 0
                 ? `${form.dataset.trailReviewed} (${seenDocs.size})`
-                : `${form.dataset.trailSearched} (${queries.length})`;
+                : `${form.dataset.trailSearched} (${steps.length})`;
             summary.append(summaryLabel);
 
             const ns = 'http://www.w3.org/2000/svg';
@@ -569,15 +735,8 @@
             const body = document.createElement('div');
             body.className = 'doc-trail-body';
 
-            for (const q of queries) {
-                const pill = document.createElement('div');
-                pill.className = 'doc-live-query-pill';
-                pill.append(createSearchIconSvg());
-                const qText = document.createElement('span');
-                qText.className = 'doc-live-query-text';
-                qText.textContent = `${form.dataset.trailQuery}: "${q}"`;
-                pill.append(qText);
-                body.append(pill);
+            if (steps.length > 0) {
+                body.append(renderTimelineList(steps));
             }
 
             if (seenDocs.size > 0) {
@@ -598,7 +757,7 @@
                     docsWrap.append(row);
                 }
                 body.append(docsWrap);
-            } else {
+            } else if (steps.length === 0) {
                 const emptyNote = document.createElement('div');
                 emptyNote.className = 'text-muted';
                 emptyNote.textContent = form.dataset.trailNoMatch || '';
@@ -772,38 +931,18 @@
             progress.className = 'doc-live-progress';
             liveEl.append(progress);
 
-            if (accepted.length > 0) {
+            const { steps, seenDocs } = extractTimelineSteps(activeEvents, true);
+            if (steps.length > 0 || seenDocs.size > 0) {
                 const stream = document.createElement('div');
                 stream.className = 'doc-live-stream';
 
-                const queries = [];
-                const liveDocs = [];
-                const seenDocLabels = new Set();
-
-                for (const ev of accepted) {
-                    if (ev.Kind === 'ToolCall' && typeof ev.Arguments?.query === 'string') {
-                        queries.push(ev.Arguments.query);
-                    } else if (ev.Kind === 'ToolExecution' && ev.Status === 'Succeeded') {
-                        for (const cit of ev.Citations || []) {
-                            if (cit?.Label && !seenDocLabels.has(cit.Label)) {
-                                seenDocLabels.add(cit.Label);
-                                liveDocs.push(cit);
-                            }
-                        }
-                    }
+                const hasActiveStep = steps.some(s => s.status === 'active');
+                const trailingText = (!hasActiveStep && !isCancelling && headlineText) ? headlineText : null;
+                if (steps.length > 0) {
+                    stream.append(renderTimelineList(steps, trailingText));
                 }
 
-                for (const q of queries) {
-                    const qPill = document.createElement('div');
-                    qPill.className = 'doc-live-query-pill';
-                    qPill.append(createSearchIconSvg());
-                    const qSpan = document.createElement('span');
-                    qSpan.className = 'doc-live-query-text';
-                    qSpan.textContent = q;
-                    qPill.append(qSpan);
-                    stream.append(qPill);
-                }
-
+                const liveDocs = Array.from(seenDocs.values());
                 if (liveDocs.length > 0) {
                     const docsGrid = document.createElement('div');
                     docsGrid.className = 'doc-live-docs-grid';
