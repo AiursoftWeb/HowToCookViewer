@@ -894,6 +894,109 @@ html[data-bs-theme="dark"] .doc-assistant-root {
     gap: 6px;
 }
 
+/* Compact Vertical Research Timeline */
+.doc-timeline {
+    list-style: none;
+    margin: 0;
+    padding: 2px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.doc-timeline-step {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.76rem;
+    line-height: 1.35;
+    color: var(--da-text);
+}
+
+.doc-timeline-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 7.5px;
+    top: 17px;
+    bottom: -7px;
+    width: 1.5px;
+    background: var(--da-border);
+}
+
+.doc-timeline-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.doc-timeline-dot svg {
+    width: 11px;
+    height: 11px;
+}
+
+.doc-timeline-step.is-done .doc-timeline-dot {
+    background: rgba(16, 185, 129, 0.14);
+    color: #10b981;
+}
+
+.doc-timeline-step.is-warn .doc-timeline-dot {
+    background: rgba(245, 158, 11, 0.16);
+    color: #d97706;
+}
+
+.doc-timeline-step.is-active .doc-timeline-dot {
+    background: var(--da-accent-soft, rgba(59, 130, 246, 0.12));
+}
+
+.doc-timeline-spinner {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    border: 1.8px solid var(--da-accent-border);
+    border-top-color: var(--da-accent);
+    animation: docTimelineSpin 0.75s linear infinite;
+}
+
+@keyframes docTimelineSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.doc-timeline-text {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.doc-timeline-step.is-done .doc-timeline-text {
+    color: var(--da-text-muted);
+}
+
+.doc-timeline-step.is-active .doc-timeline-text {
+    color: var(--da-text);
+    font-weight: 500;
+}
+
+.doc-timeline-meta {
+    flex-shrink: 0;
+    font-size: 0.68rem;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: var(--da-surface-subtle);
+    border: 1px solid var(--da-border);
+    color: var(--da-text-muted);
+}
+
 /* ---------- 3-Act Live Thinking & RAG "Reading Docs" Stage Card ---------- */
 
 .doc-assistant-live {
