@@ -22,7 +22,7 @@ public class ErrorController : Controller
         {
             RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier,
             ErrorCode = code,
-            ReturnUrl = string.IsNullOrWhiteSpace(returnUrl) ? null : returnUrl
+            ReturnUrl = Url.IsLocalUrl(returnUrl) ? returnUrl : null
         };
 
         switch (code)

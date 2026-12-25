@@ -48,21 +48,7 @@ else
     </div>
 </div>
 
-<script>
-    document.addEventListener("DOMContentLoaded", function() {
-        var timeLeft = 10;
-        var btn = document.getElementById("delete-btn");
-        var countdownSpan = document.getElementById("countdown");
-
-        var timer = setInterval(function() {
-            timeLeft--;
-            if (timeLeft <= 0) {
-                clearInterval(timer);
-                btn.removeAttribute("disabled");
-                countdownSpan.parentNode.textContent = document.getElementById("btn-text").innerHTML;
-            } else {
-                countdownSpan.textContent = timeLeft;
-            }
-        }, 1000);
-    });
-</script>
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/delete-account.js" asp-append-version="true"></script>
+}

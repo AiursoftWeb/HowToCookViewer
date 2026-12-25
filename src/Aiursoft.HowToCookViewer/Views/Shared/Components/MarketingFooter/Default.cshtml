@@ -17,7 +17,7 @@
                             .RequestCulture.Culture.Name;
                     }
                     <form asp-controller="Culture" asp-action="Set" method="post" class="d-inline" asp-route-returnUrl="@(Context.Request.Path + Context.Request.QueryString)">
-                        <select name="culture" onchange="this.form.submit()" class="form-select form-select-sm w-auto">
+                        <select name="culture" data-auto-submit="true" class="form-select form-select-sm w-auto">
                             @foreach (var culture in Aiursoft.WebTools.OfficialPlugins.LocalizationPlugin.SupportedCultures)
                             {
                                 <option value="@culture.Key"
@@ -95,3 +95,4 @@
         </div>
     </div>
 </footer>
+<script src="~/scripts/auto-submit.js" asp-append-version="true"></script>

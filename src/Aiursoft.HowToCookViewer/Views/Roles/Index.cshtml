@@ -80,18 +80,5 @@
 
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section scripts {
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const rows = document.querySelectorAll(".clickable-row");
-            rows.forEach(row => {
-                row.addEventListener("click", function (event) {
-                    // This is important: only navigate if the click was not on a link or a button inside the row
-                    const target = event.target;
-                    if (!target.matches('a, a *, button, button *')) {
-                        window.location.href = row.dataset.href;
-                    }
-                });
-            });
-        });
-    </script>
+    <script src="~/scripts/clickable-row.js" asp-append-version="true"></script>
 }

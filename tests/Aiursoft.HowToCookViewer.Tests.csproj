@@ -22,9 +22,8 @@
     <ProjectReference Include="..\src\Aiursoft.HowToCookViewer\Aiursoft.HowToCookViewer.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="../src/Aiursoft.HowToCookViewer/wwwroot/scripts/uploader.js" TargetPath="wwwroot/scripts/uploader.js" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.HowToCookViewer/wwwroot/scripts/*.js" TargetPath="wwwroot/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.HowToCookViewer/wwwroot/styles/uploader.css" TargetPath="wwwroot/styles/uploader.css" CopyToOutputDirectory="PreserveNewest" />
-    <None Include="../src/Aiursoft.HowToCookViewer/wwwroot/scripts/agent-chat.js" TargetPath="wwwroot/scripts/agent-chat.js" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.HowToCookViewer/wwwroot/styles/agent-widget.css" TargetPath="wwwroot/styles/agent-widget.css" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

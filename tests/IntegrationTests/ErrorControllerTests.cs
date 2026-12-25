@@ -41,4 +41,17 @@ public class ErrorControllerTests : TestBase
         StringAssert.Contains(html, "href=\"/dashboard\"");
         Assert.IsFalse(html.Contains("href=\"/form-supplied\"", StringComparison.Ordinal));
     }
+
+    [TestMethod]
+    [DataRow("https://evil.example/phish")]
+    [DataRow("//evil.example/phish")]
+    [DataRow("javascript:alert(1)")]
+    public async Task ErrorPageRejectsNonLocalReturnUrl(string externalUrl)
+    {
+        using var response = await Http.GetAsync($"/Error/Code403?returnUrl={Uri.EscapeDataString(externalUrl)}");
+        response.EnsureSuccessStatusCode();
+        var html = await response.Content.ReadAsStringAsync();
+        Assert.IsFalse(html.Contains(externalUrl, StringComparison.OrdinalIgnoreCase),
+            $"Non-local returnUrl '{externalUrl}' should not be rendered on the error page.");
+    }
 }

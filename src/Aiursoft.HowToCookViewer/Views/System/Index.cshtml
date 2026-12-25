@@ -306,7 +306,9 @@
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
-                <button type="button" class="btn btn-danger btn-restart">@Localizer["Yes, Restart Now"]</button>
+                <button type="button" class="btn btn-danger btn-restart"
+                        data-restarting-text="@Localizer["Restarting..."]"
+                        data-reloading-text="@Localizer["Reloading page..."]">@Localizer["Yes, Restart Now"]</button>
             </div>
         </div>
     </div>
@@ -315,39 +317,5 @@
 @* ReSharper disable once Razor.SectionNotResolved *@
 
 @section scripts {
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const restartButton = document.querySelector('#restartConfirmModal .btn-restart');
-            if (!restartButton) return;
-
-            function startTimer(duration, displayElement) {
-                let timer = duration;
-                displayElement.textContent = `@Localizer["Restarting..."] (${timer}s)`;
-                const interval = setInterval(function () {
-                    timer--;
-                    displayElement.textContent = `@Localizer["Restarting..."] (${timer}s)`;
-                    if (timer <= 0) {
-                        clearInterval(interval);
-                        displayElement.textContent = `@Localizer["Reloading page..."]`;
-                    }
-                }, 1000);
-            }
-
-            restartButton.addEventListener('click', function () {
-                fetch('/System/Shutdown', {
-                    method: 'POST'
-                }).catch(error => console.error('Error sending shutdown request:', error));
-
-                restartButton.disabled = true;
-                const cancelButton = document.querySelector('#restartConfirmModal .btn-secondary');
-                if (cancelButton) {
-                    cancelButton.disabled = true;
-                }
-                startTimer(10, restartButton);
-                setTimeout(function () {
-                    window.location.reload();
-                }, 10000);
-            });
-        });
-    </script>
+    <script src="~/scripts/system.js" asp-append-version="true"></script>
 }
