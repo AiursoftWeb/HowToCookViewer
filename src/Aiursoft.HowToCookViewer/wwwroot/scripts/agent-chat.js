@@ -189,6 +189,7 @@
         let version = -1;
         let timer = null;
         let delay = 550;
+        let lastSubmittedPrompt = '';
 
         function loadSavedState() {
             try {
@@ -426,24 +427,111 @@
             saveState();
         }
 
-        function setStatusBanner(text, showSignIn = false) {
+        function createRetryIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const path = document.createElementNS(ns, 'path');
+            path.setAttribute('d', 'M13.2 8A5.2 5.2 0 1 1 11.7 4.3M13.2 2.8V5.6H10.4');
+            path.setAttribute('stroke', 'currentColor');
+            path.setAttribute('stroke-width', '1.5');
+            path.setAttribute('stroke-linecap', 'round');
+            path.setAttribute('stroke-linejoin', 'round');
+            svg.append(path);
+            return svg;
+        }
+
+        function createCopyIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const rect = document.createElementNS(ns, 'rect');
+            rect.setAttribute('x', '5.2');
+            rect.setAttribute('y', '5.2');
+            rect.setAttribute('width', '7.6');
+            rect.setAttribute('height', '8.2');
+            rect.setAttribute('rx', '1.5');
+            rect.setAttribute('stroke', 'currentColor');
+            rect.setAttribute('stroke-width', '1.4');
+            const back = document.createElementNS(ns, 'path');
+            back.setAttribute('d', 'M3.2 10.6V3.7C3.2 2.9 3.9 2.2 4.7 2.2H10.6');
+            back.setAttribute('stroke', 'currentColor');
+            back.setAttribute('stroke-width', '1.4');
+            back.setAttribute('stroke-linecap', 'round');
+            svg.append(rect, back);
+            return svg;
+        }
+
+        function createDownArrowIconSvg() {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('fill', 'none');
+            const path = document.createElementNS(ns, 'path');
+            path.setAttribute('d', 'M8 3.2V12.2M4.3 8.8L8 12.5L11.7 8.8');
+            path.setAttribute('stroke', 'currentColor');
+            path.setAttribute('stroke-width', '1.6');
+            path.setAttribute('stroke-linecap', 'round');
+            path.setAttribute('stroke-linejoin', 'round');
+            svg.append(path);
+            return svg;
+        }
+
+        const scrollBottomBtn = document.createElement('button');
+        scrollBottomBtn.type = 'button';
+        scrollBottomBtn.className = 'doc-scroll-bottom-btn';
+        scrollBottomBtn.hidden = true;
+        scrollBottomBtn.setAttribute('aria-label', 'Scroll to bottom');
+        scrollBottomBtn.append(createDownArrowIconSvg());
+        scrollBottomBtn.addEventListener('click', () => {
+            viewport.scrollTo({ top: viewport.scrollHeight, behavior: 'smooth' });
+            scrollBottomBtn.hidden = true;
+        });
+        viewport.insertAdjacentElement('afterend', scrollBottomBtn);
+
+        function syncScrollBottomBtn() {
+            const dist = viewport.scrollHeight - viewport.scrollTop - viewport.clientHeight;
+            scrollBottomBtn.hidden = dist <= 120;
+        }
+
+        viewport.addEventListener('scroll', syncScrollBottomBtn, { passive: true });
+
+        function setStatusBanner(text, showSignIn = false, showRetry = false) {
             if (!statusEl) return;
             statusEl.replaceChildren();
             if (!text) {
                 statusEl.hidden = true;
                 return;
             }
-            statusEl.append(document.createTextNode(text));
+            const textNode = document.createElement('span');
+            textNode.className = 'doc-assistant-status-text';
+            textNode.textContent = text;
+            statusEl.append(textNode);
             if (showSignIn) {
                 const loginHref = resolveSameOriginUrl(form.dataset.loginUrl);
                 if (loginHref) {
-                    statusEl.append(document.createTextNode(' '));
                     const link = document.createElement('a');
                     link.className = 'doc-assistant-status-link';
                     link.href = loginHref;
                     link.textContent = form.dataset.signInLabel || 'Sign in';
                     statusEl.append(link);
                 }
+            }
+            if (showRetry && lastSubmittedPrompt && !busy) {
+                const retryBtn = document.createElement('button');
+                retryBtn.type = 'button';
+                retryBtn.className = 'doc-assistant-retry-btn';
+                retryBtn.setAttribute('aria-label', 'Retry');
+                retryBtn.title = 'Retry';
+                retryBtn.append(createRetryIconSvg());
+                retryBtn.addEventListener('click', () => {
+                    const prompt = lastSubmittedPrompt;
+                    if (!prompt || busy) return;
+                    void submitQuestion(prompt);
+                });
+                statusEl.append(retryBtn);
             }
             statusEl.hidden = false;
         }
@@ -475,8 +563,10 @@
         }
 
         function scrollToBottom(force = false) {
-            if (!force && !isNearBottom()) return;
-            viewport.scrollTop = viewport.scrollHeight;
+            if (force || isNearBottom()) {
+                viewport.scrollTop = viewport.scrollHeight;
+            }
+            syncScrollBottomBtn();
         }
 
         function createSearchIconSvg() {
@@ -819,6 +909,32 @@
                     }
                     bubble.append(sourcesRow);
                 }
+
+                if (message.Content && message.Content.trim().length > 0) {
+                    const actionsRow = document.createElement('div');
+                    actionsRow.className = 'doc-msg-actions';
+                    const copyBtn = document.createElement('button');
+                    copyBtn.type = 'button';
+                    copyBtn.className = 'doc-msg-copy-btn';
+                    copyBtn.setAttribute('aria-label', 'Copy');
+                    copyBtn.title = 'Copy';
+                    copyBtn.append(createCopyIconSvg());
+                    copyBtn.addEventListener('click', async () => {
+                        try {
+                            await navigator.clipboard.writeText(message.Content || '');
+                            copyBtn.classList.add('is-copied');
+                            copyBtn.replaceChildren(createCheckIconSvg());
+                            window.setTimeout(() => {
+                                copyBtn.classList.remove('is-copied');
+                                copyBtn.replaceChildren(createCopyIconSvg());
+                            }, 1800);
+                        } catch {
+                            // Clipboard permission denied.
+                        }
+                    });
+                    actionsRow.append(copyBtn);
+                    bubble.append(actionsRow);
+                }
             } else {
                 bubble.textContent = message.Content || '';
             }
@@ -869,9 +985,18 @@
                 messagesEl.append(streamingEl);
             }
 
+            for (let i = list.length - 1; i >= 0; i--) {
+                if (list[i]?.Role === 'user' && typeof list[i].Content === 'string' && list[i].Content.trim()) {
+                    lastSubmittedPrompt = list[i].Content.trim();
+                    break;
+                }
+            }
+
             syncWelcomeVisibility();
             if (stickToBottom) {
                 scrollToBottom(true);
+            } else {
+                syncScrollBottomBtn();
             }
         }
 
@@ -1068,9 +1193,9 @@
             setBusy(false);
             void refreshConversations();
             if (state.State === 'Error') {
-                setStatusBanner(state.ErrorMessage || form.dataset.error);
+                setStatusBanner(state.ErrorMessage || form.dataset.error, false, true);
             } else if (state.State === 'Cancelled') {
-                setStatusBanner(form.dataset.cancelled);
+                setStatusBanner(form.dataset.cancelled, false, true);
             } else {
                 setStatusBanner('');
                 if (wasBusy && !isOpen) {
@@ -1174,6 +1299,7 @@
             const question = (rawQuestion || '').trim();
             if (busy || question.length === 0 || question.length > 2000) return;
 
+            lastSubmittedPrompt = question;
             setHistoryOpen(false);
             const currentGeneration = ++generation;
             setStatusBanner('');
@@ -1224,7 +1350,7 @@
                     input.value = question;
                     autoResizeTextarea();
                     setBusy(false);
-                    setStatusBanner(form.dataset.error);
+                    setStatusBanner(form.dataset.error, false, true);
                 }
             }
         }
@@ -1299,12 +1425,13 @@
             } catch {
                 if (currentGeneration === generation) {
                     setBusy(true, false);
-                    setStatusBanner(form.dataset.error);
+                    setStatusBanner(form.dataset.error, false, true);
                 }
             }
         });
 
         resetBtn?.addEventListener('click', () => {
+            lastSubmittedPrompt = '';
             setHistoryOpen(false);
             if (busy && conversationId) {
                 stopBtn.click();

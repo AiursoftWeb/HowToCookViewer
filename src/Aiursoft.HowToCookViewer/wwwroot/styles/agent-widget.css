@@ -997,6 +997,118 @@ html[data-bs-theme="dark"] .doc-assistant-root {
     color: var(--da-text-muted);
 }
 
+/* Message Copy Action & Retry / Scroll-to-Bottom Controls */
+.doc-msg-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 6px;
+}
+
+.doc-msg-copy-btn {
+    border: 0;
+    background: transparent;
+    color: var(--da-text-muted);
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0.72;
+    transition: background-color 140ms ease, color 140ms ease, opacity 140ms ease;
+}
+
+.doc-msg-copy-btn svg {
+    width: 14px;
+    height: 14px;
+}
+
+.doc-msg-copy-btn:hover {
+    background: var(--da-surface-subtle);
+    color: var(--da-text);
+    opacity: 1;
+}
+
+.doc-msg-copy-btn.is-copied {
+    color: #10b981;
+    opacity: 1;
+}
+
+.doc-assistant-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.doc-assistant-status[hidden] {
+    display: none;
+}
+
+.doc-assistant-status-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.doc-assistant-retry-btn {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    border: 1px solid currentColor;
+    background: transparent;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0.85;
+    transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.doc-assistant-retry-btn svg {
+    width: 13px;
+    height: 13px;
+}
+
+.doc-assistant-retry-btn:hover {
+    opacity: 1;
+    transform: rotate(-20deg);
+}
+
+.doc-scroll-bottom-btn {
+    position: absolute;
+    right: 16px;
+    bottom: 84px;
+    z-index: 6;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid var(--da-border);
+    background: var(--da-surface);
+    color: var(--da-text);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.doc-scroll-bottom-btn[hidden] {
+    display: none;
+}
+
+.doc-scroll-bottom-btn svg {
+    width: 15px;
+    height: 15px;
+}
+
+.doc-scroll-bottom-btn:hover {
+    color: var(--da-accent);
+    transform: translateY(1px);
+}
+
 /* ---------- 3-Act Live Thinking & RAG "Reading Docs" Stage Card ---------- */
 
 .doc-assistant-live {
