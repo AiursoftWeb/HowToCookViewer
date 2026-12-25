@@ -30,6 +30,7 @@
     <p id="agent-status" role="status"></p>
     <form id="agent-form"
           data-send="@Url.Action("SendMessage", "Agent")" data-status="@Url.Action("Status", "Agent")"
+          data-stream="@Url.Action("Stream", "Agent")"
           data-cancel="@Url.Action("Cancel", "Agent")"
           data-login-url="@(isAuthenticated ? string.Empty : loginUrl ?? string.Empty)"
           data-sign-in-label="@Localizer["Sign in"]"

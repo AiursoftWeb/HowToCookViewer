@@ -355,6 +355,8 @@
             }
 
             const currentGeneration = ++generation;
+            closeStream();
+            clearStreamingBubble();
             window.clearTimeout(timer);
             conversationId = targetId;
             version = -1;
@@ -378,6 +380,8 @@
 
                 if (conversationId && targetId.toLowerCase() === conversationId.toLowerCase()) {
                     generation++;
+                    closeStream();
+                    clearStreamingBubble();
                     window.clearTimeout(timer);
                     conversationId = null;
                     version = -1;
@@ -673,6 +677,10 @@
         function syncMessages(serverMessages) {
             const stickToBottom = isNearBottom();
             const list = serverMessages || [];
+            const hadStreamingEl = Boolean(streamingEl && streamingEl.parentNode === messagesEl);
+            if (hadStreamingEl) {
+                streamingEl.remove();
+            }
 
             for (const optimistic of messagesEl.querySelectorAll('[data-optimistic="true"]')) {
                 optimistic.remove();
@@ -696,6 +704,10 @@
                 } else {
                     messagesEl.append(built);
                 }
+            }
+
+            if (hadStreamingEl && streamingEl && streamingText) {
+                messagesEl.append(streamingEl);
             }
 
             syncWelcomeVisibility();
@@ -821,6 +833,158 @@
             }
         }
 
+        let activeEventSource = null;
+        let streamingEl = null;
+        let streamingContentEl = null;
+        let streamingText = '';
+        let streamingRenderScheduled = false;
+
+        function closeStream() {
+            if (activeEventSource) {
+                activeEventSource.close();
+                activeEventSource = null;
+            }
+        }
+
+        function clearStreamingBubble() {
+            streamingText = '';
+            streamingRenderScheduled = false;
+            if (streamingEl) {
+                streamingEl.remove();
+                streamingEl = null;
+                streamingContentEl = null;
+            }
+        }
+
+        function ensureStreamingBubble() {
+            if (streamingEl && streamingEl.isConnected) return streamingContentEl;
+            const wrapper = document.createElement('article');
+            wrapper.className = 'doc-msg doc-msg-assistant doc-msg-streaming';
+            wrapper.dataset.streaming = 'true';
+            const bubble = document.createElement('div');
+            bubble.className = 'doc-msg-bubble';
+            const content = document.createElement('div');
+            content.className = 'markdown-content doc-assistant-markdown';
+            bubble.append(content);
+            wrapper.append(bubble);
+            messagesEl.append(wrapper);
+            streamingEl = wrapper;
+            streamingContentEl = content;
+            syncWelcomeVisibility();
+            return content;
+        }
+
+        function flushStreamingRender() {
+            streamingRenderScheduled = false;
+            if (!streamingText) {
+                clearStreamingBubble();
+                return;
+            }
+            const stickToBottom = isNearBottom();
+            const content = ensureStreamingBubble();
+            renderMarkdownSafe(content, streamingText);
+            if (stickToBottom) {
+                scrollToBottom(true);
+            }
+        }
+
+        function applyStreamingDelta(delta, reset) {
+            if (reset) {
+                if (!delta) {
+                    clearStreamingBubble();
+                    return;
+                }
+                streamingText = '';
+            }
+            if (!delta) return;
+            streamingText += delta;
+            if (!streamingRenderScheduled) {
+                streamingRenderScheduled = true;
+                window.requestAnimationFrame(flushStreamingRender);
+            }
+        }
+
+        function applySnapshot(state, currentGeneration) {
+            if (currentGeneration !== generation || state.Version < version) return;
+
+            const wasBusy = busy;
+            version = state.Version;
+            syncMessages(state.Messages);
+
+            if (state.State === 'Thinking' || state.State === 'Cancelling') {
+                setStatusBanner('');
+                setBusy(true, state.State === 'Cancelling');
+                renderLiveStage(state.ActiveProcessEvents);
+                if (typeof state.StreamingText === 'string' && state.StreamingText.length > streamingText.length) {
+                    streamingText = state.StreamingText;
+                    flushStreamingRender();
+                } else if (streamingEl && streamingEl.isConnected && messagesEl.lastElementChild !== streamingEl) {
+                    messagesEl.append(streamingEl);
+                }
+                return true;
+            }
+
+            clearStreamingBubble();
+            closeStream();
+            setBusy(false);
+            void refreshConversations();
+            if (state.State === 'Error') {
+                setStatusBanner(state.ErrorMessage || form.dataset.error);
+            } else if (state.State === 'Cancelled') {
+                setStatusBanner(form.dataset.cancelled);
+            } else {
+                setStatusBanner('');
+                if (wasBusy && !isOpen) {
+                    root.classList.add('has-unread');
+                }
+            }
+            return false;
+        }
+
+        function openStream(currentGeneration) {
+            if (currentGeneration !== generation || !conversationId) return false;
+            if (typeof window.EventSource !== 'function' || !form.dataset.stream) return false;
+            closeStream();
+            window.clearTimeout(timer);
+
+            const streamUrl = `${form.dataset.stream}?conversationId=${encodeURIComponent(conversationId)}`;
+            const es = new window.EventSource(streamUrl);
+            activeEventSource = es;
+
+            es.addEventListener('delta', event => {
+                if (currentGeneration !== generation || activeEventSource !== es) return;
+                try {
+                    const payload = JSON.parse(event.data);
+                    applyStreamingDelta(payload.Text || '', payload.Reset === true);
+                } catch {
+                    // Ignore malformed delta frames.
+                }
+            });
+
+            es.addEventListener('snapshot', event => {
+                if (currentGeneration !== generation || activeEventSource !== es) return;
+                try {
+                    const state = JSON.parse(event.data);
+                    const stillRunning = applySnapshot(state, currentGeneration);
+                    if (!stillRunning) {
+                        closeStream();
+                    }
+                } catch {
+                    // Ignore malformed snapshot frames.
+                }
+            });
+
+            es.onerror = () => {
+                if (currentGeneration !== generation || activeEventSource !== es) return;
+                closeStream();
+                if (busy) {
+                    delay = 900;
+                    schedule(currentGeneration);
+                }
+            };
+            return true;
+        }
+
         function schedule(currentGeneration) {
             window.clearTimeout(timer);
             timer = window.setTimeout(() => poll(currentGeneration), delay);
@@ -836,6 +1000,8 @@
                 if (currentGeneration !== generation) return;
 
                 if ([401, 403, 404].includes(response.status) || response.redirected) {
+                    closeStream();
+                    clearStreamingBubble();
                     conversationId = null;
                     version = -1;
                     saveState();
@@ -849,31 +1015,11 @@
 
                 if (!response.ok) throw new Error('status');
                 const state = await response.json();
-                if (currentGeneration !== generation || state.Version < version) return;
-
-                const wasBusy = busy;
-                version = state.Version;
-                syncMessages(state.Messages);
-
-                if (state.State === 'Thinking' || state.State === 'Cancelling') {
-                    setStatusBanner('');
-                    setBusy(true, state.State === 'Cancelling');
-                    renderLiveStage(state.ActiveProcessEvents);
-                    delay = 900;
-                    schedule(currentGeneration);
-                    return;
-                }
-
-                setBusy(false);
-                void refreshConversations();
-                if (state.State === 'Error') {
-                    setStatusBanner(state.ErrorMessage || form.dataset.error);
-                } else if (state.State === 'Cancelled') {
-                    setStatusBanner(form.dataset.cancelled);
-                } else {
-                    setStatusBanner('');
-                    if (wasBusy && !isOpen) {
-                        root.classList.add('has-unread');
+                const stillRunning = applySnapshot(state, currentGeneration);
+                if (stillRunning) {
+                    if (!activeEventSource && !openStream(currentGeneration)) {
+                        delay = 900;
+                        schedule(currentGeneration);
                     }
                 }
             } catch {
@@ -928,8 +1074,11 @@
                 saveState();
                 void refreshConversations();
                 stopBtn.disabled = false;
-                delay = 450;
-                await poll(currentGeneration, false);
+                clearStreamingBubble();
+                if (!openStream(currentGeneration)) {
+                    delay = 450;
+                    await poll(currentGeneration, false);
+                }
             } catch {
                 if (currentGeneration === generation) {
                     optimisticEl.remove();
@@ -1022,6 +1171,8 @@
                 stopBtn.click();
             }
             generation++;
+            closeStream();
+            clearStreamingBubble();
             window.clearTimeout(timer);
             conversationId = null;
             version = -1;
