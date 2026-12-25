@@ -131,7 +131,15 @@
                     const badge = document.createElement('a');
                     badge.className = 'doc-inline-citation';
                     badge.href = entry.href;
-                    badge.title = entry.title;
+                    badge.setAttribute('aria-label', entry.title);
+                    badge.dataset.citationBadge = entry.shortLabel;
+                    badge.dataset.citationTitle = entry.title;
+                    try {
+                        const parsed = new URL(entry.href);
+                        badge.dataset.citationPath = parsed.searchParams.get('path') || decodeURIComponent(parsed.pathname);
+                    } catch {
+                        badge.dataset.citationPath = '';
+                    }
                     badge.textContent = entry.shortLabel;
                     fragment.append(badge);
                     replaced = true;
@@ -497,6 +505,90 @@
         }
 
         viewport.addEventListener('scroll', syncScrollBottomBtn, { passive: true });
+
+        const citationPopover = document.createElement('div');
+        citationPopover.className = 'doc-citation-popover';
+        citationPopover.setAttribute('role', 'tooltip');
+        citationPopover.hidden = true;
+        root.append(citationPopover);
+
+        let activeCitationTarget = null;
+        function hideCitationPopover() {
+            activeCitationTarget = null;
+            citationPopover.hidden = true;
+            citationPopover.replaceChildren();
+        }
+
+        function showCitationPopover(anchor) {
+            const title = anchor.dataset.citationTitle || '';
+            if (!title) return;
+            activeCitationTarget = anchor;
+
+            const topRow = document.createElement('div');
+            topRow.className = 'doc-citation-popover-top';
+            const badgePill = document.createElement('span');
+            badgePill.className = 'doc-citation-popover-badge';
+            badgePill.textContent = anchor.dataset.citationBadge || '';
+            topRow.append(badgePill);
+
+            const titleEl = document.createElement('div');
+            titleEl.className = 'doc-citation-popover-title';
+            titleEl.textContent = title;
+
+            citationPopover.replaceChildren(topRow, titleEl);
+
+            const pathText = anchor.dataset.citationPath || '';
+            if (pathText) {
+                const pathEl = document.createElement('div');
+                pathEl.className = 'doc-citation-popover-path';
+                pathEl.textContent = pathText;
+                citationPopover.append(pathEl);
+            }
+
+            citationPopover.style.visibility = 'hidden';
+            citationPopover.hidden = false;
+            const rect = anchor.getBoundingClientRect();
+            const popRect = citationPopover.getBoundingClientRect();
+            const gap = 8;
+            let top = rect.top - popRect.height - gap;
+            if (top < 12) {
+                top = rect.bottom + gap;
+            }
+            const rawLeft = rect.left + (rect.width / 2) - (popRect.width / 2);
+            const left = Math.max(12, Math.min(rawLeft, window.innerWidth - popRect.width - 12));
+            citationPopover.style.top = `${Math.round(top)}px`;
+            citationPopover.style.left = `${Math.round(left)}px`;
+            citationPopover.style.visibility = '';
+        }
+
+        messagesEl.addEventListener('mouseover', event => {
+            const target = event.target instanceof Element ? event.target.closest('.doc-inline-citation') : null;
+            if (target && target !== activeCitationTarget) {
+                showCitationPopover(target);
+            }
+        });
+
+        messagesEl.addEventListener('mouseout', event => {
+            if (!activeCitationTarget) return;
+            const related = event.relatedTarget instanceof Element ? event.relatedTarget.closest('.doc-inline-citation') : null;
+            if (related !== activeCitationTarget) {
+                hideCitationPopover();
+            }
+        });
+
+        messagesEl.addEventListener('focusin', event => {
+            const target = event.target instanceof Element ? event.target.closest('.doc-inline-citation') : null;
+            if (target) showCitationPopover(target);
+        });
+
+        messagesEl.addEventListener('focusout', event => {
+            if (activeCitationTarget && event.target === activeCitationTarget) {
+                hideCitationPopover();
+            }
+        });
+
+        viewport.addEventListener('scroll', hideCitationPopover, { passive: true });
+        window.addEventListener('resize', hideCitationPopover, { passive: true });
 
         function setStatusBanner(text, showSignIn = false, showRetry = false) {
             if (!statusEl) return;
