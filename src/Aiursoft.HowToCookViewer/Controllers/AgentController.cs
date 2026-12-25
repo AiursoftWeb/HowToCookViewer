@@ -124,7 +124,106 @@ public sealed class AgentController(
         if (string.IsNullOrWhiteSpace(actor.Owner)) return NotFound();
         var result = conversations.Status(actor.Owner, conversationId);
         if (result is null) return NotFound();
-        return ConversationJson(result with
+        return ConversationJson(LocalizeSnapshot(result));
+    }
+
+    [HttpGet]
+    [LimitPerMin(120)]
+    [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
+    public async Task Stream(Guid conversationId, CancellationToken cancellationToken)
+    {
+        if (!await CanAccessAgentAsync())
+        {
+            Response.StatusCode = StatusCodes.Status401Unauthorized;
+            return;
+        }
+
+        var actor = ResolveActor(createAnonymousCookieIfMissing: false);
+        if (actor is null)
+        {
+            Response.StatusCode = StatusCodes.Status401Unauthorized;
+            return;
+        }
+
+        if (string.IsNullOrWhiteSpace(actor.Owner))
+        {
+            Response.StatusCode = StatusCodes.Status404NotFound;
+            return;
+        }
+
+        var subscription = conversations.Subscribe(actor.Owner, conversationId);
+        if (subscription is null)
+        {
+            Response.StatusCode = StatusCodes.Status404NotFound;
+            return;
+        }
+
+        using var lease = subscription.Lease;
+        Response.Headers.ContentType = "text/event-stream; charset=utf-8";
+        Response.Headers.CacheControl = "no-cache, no-transform";
+        Response.Headers["X-Accel-Buffering"] = "no";
+
+        await WriteSseEventAsync("snapshot", LocalizeSnapshot(subscription.InitialSnapshot), cancellationToken);
+        if (subscription.InitialSnapshot.State is not ("Thinking" or "Cancelling"))
+        {
+            return;
+        }
+
+        try
+        {
+            while (!cancellationToken.IsCancellationRequested)
+            {
+                using var keepaliveCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+                keepaliveCts.CancelAfter(TimeSpan.FromSeconds(15));
+                bool hasNext;
+                try
+                {
+                    hasNext = await subscription.Reader.WaitToReadAsync(keepaliveCts.Token);
+                }
+                catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
+                {
+                    await Response.WriteAsync(": keepalive\n\n", cancellationToken);
+                    await Response.Body.FlushAsync(cancellationToken);
+                    continue;
+                }
+
+                if (!hasNext)
+                {
+                    var finalSnapshot = conversations.Status(actor.Owner, conversationId);
+                    if (finalSnapshot is not null)
+                    {
+                        await WriteSseEventAsync("snapshot", LocalizeSnapshot(finalSnapshot), cancellationToken);
+                    }
+                    break;
+                }
+
+                while (subscription.Reader.TryRead(out var ev))
+                {
+                    if (ev.Kind == "delta")
+                    {
+                        await WriteSseEventAsync("delta", new { ev.Text, ev.Reset }, cancellationToken);
+                    }
+                    else
+                    {
+                        var snapshot = conversations.Status(actor.Owner, conversationId);
+                        if (snapshot is null) return;
+                        await WriteSseEventAsync("snapshot", LocalizeSnapshot(snapshot), cancellationToken);
+                        if (snapshot.State is not ("Thinking" or "Cancelling"))
+                        {
+                            return;
+                        }
+                    }
+                }
+            }
+        }
+        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+        {
+            // Client disconnected.
+        }
+    }
+
+    private ConversationSnapshot LocalizeSnapshot(ConversationSnapshot result) =>
+        result with
         {
             ErrorMessage = result.ErrorMessage switch
             {
@@ -132,7 +231,13 @@ public sealed class AgentController(
                 null => null,
                 _ => localizer["The assistant could not complete this turn. Please try again or start a new conversation."].Value
             }
-        });
+        };
+
+    private async Task WriteSseEventAsync(string eventName, object payload, CancellationToken cancellationToken)
+    {
+        var json = Newtonsoft.Json.JsonConvert.SerializeObject(payload);
+        await Response.WriteAsync($"event: {eventName}\ndata: {json}\n\n", cancellationToken);
+        await Response.Body.FlushAsync(cancellationToken);
     }
 
     [HttpPost]

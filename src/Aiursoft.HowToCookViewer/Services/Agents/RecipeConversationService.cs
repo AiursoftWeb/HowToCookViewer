@@ -1,5 +1,7 @@
 using System.Globalization;
+using System.Text;
 using System.Text.RegularExpressions;
+using System.Threading.Channels;
 using Aiursoft.AgentKit;
 using Aiursoft.AgentKit.Messages;
 using Newtonsoft.Json.Linq;
@@ -60,7 +62,15 @@ public sealed record ConversationSnapshot(
     string? ErrorMessage,
     long Version,
     IReadOnlyList<RecipeProcessEvent>? ActiveProcessEvents = null,
-    IReadOnlyList<AgentDiagnosticEvent>? MetaEvents = null);
+    IReadOnlyList<AgentDiagnosticEvent>? MetaEvents = null,
+    string? StreamingText = null);
+
+public sealed record ConversationStreamEvent(string Kind, string? Text = null, bool Reset = false);
+
+public sealed record ConversationSubscription(
+    ConversationSnapshot InitialSnapshot,
+    ChannelReader<ConversationStreamEvent> Reader,
+    IDisposable Lease);
 
 public sealed record ConversationSummary(
     Guid ConversationId,
@@ -226,6 +236,7 @@ public sealed class RecipeConversationService : IDisposable
             conversation.Active = true;
             conversation.State = "Thinking";
             conversation.Error = null;
+            conversation.StreamingText.Clear();
             conversation.Generation++;
             conversation.Version++;
             conversation.Updated = clock.GetUtcNow();
@@ -233,6 +244,7 @@ public sealed class RecipeConversationService : IDisposable
             conversation.Run = run;
             run.Cancellation.CancelAfter(TimeSpan.FromMinutes(5));
             conversation.Messages.Add(new ConversationMessage("user", message.Trim(), []));
+            BroadcastLocked(conversation, new ConversationStreamEvent("snapshot"));
             var generation = conversation.Generation;
             var turnRequest = new TurnRequest(
                 message.Trim(),
@@ -295,6 +307,7 @@ public sealed class RecipeConversationService : IDisposable
                 run.Cancellation.Cancel();
                 if (!run.Started) Finish(conversation, conversation.Generation, run);
             }
+            CompleteSubscribersLocked(conversation);
             conversations.Remove(id);
             return true;
         }
@@ -306,17 +319,46 @@ public sealed class RecipeConversationService : IDisposable
         {
             Cleanup();
             if (!conversations.TryGetValue(id, out var conversation) || conversation.Owner != owner) return null;
-            return new ConversationSnapshot(
-                conversation.Id,
-                conversation.State,
-                conversation.Messages.Select(CloneMessage).ToArray(),
-                [],
-                conversation.Error,
-                conversation.Version,
-                conversation.ActiveProcessEvents.Select(process => process.DeepCopy()).ToArray(),
-                conversation.DiagnosticEvents.Select(item => item.DeepCopy()).ToArray());
+            return BuildSnapshotLocked(conversation);
         }
     }
+
+    public ConversationSubscription? Subscribe(string owner, Guid id)
+    {
+        lock (sync)
+        {
+            Cleanup();
+            if (!conversations.TryGetValue(id, out var conversation) || conversation.Owner != owner) return null;
+            var channel = Channel.CreateBounded<ConversationStreamEvent>(new BoundedChannelOptions(256)
+            {
+                SingleReader = true,
+                SingleWriter = false,
+                FullMode = BoundedChannelFullMode.DropOldest
+            });
+            conversation.Subscribers.Add(channel);
+            var snapshot = BuildSnapshotLocked(conversation);
+            if (!conversation.Active)
+            {
+                channel.Writer.TryComplete();
+            }
+            return new ConversationSubscription(
+                snapshot,
+                channel.Reader,
+                new SubscriptionLease(sync, conversation, channel));
+        }
+    }
+
+    private static ConversationSnapshot BuildSnapshotLocked(Conversation conversation) =>
+        new(
+            conversation.Id,
+            conversation.State,
+            conversation.Messages.Select(CloneMessage).ToArray(),
+            [],
+            conversation.Error,
+            conversation.Version,
+            conversation.ActiveProcessEvents.Select(process => process.DeepCopy()).ToArray(),
+            conversation.DiagnosticEvents.Select(item => item.DeepCopy()).ToArray(),
+            conversation.StreamingText.Length > 0 ? conversation.StreamingText.ToString() : null);
 
     public bool Cancel(string owner, Guid id)
     {
@@ -327,6 +369,7 @@ public sealed class RecipeConversationService : IDisposable
             if (!conversation.Active) return true;
             conversation.State = "Cancelling";
             conversation.Version++;
+            BroadcastLocked(conversation, new ConversationStreamEvent("snapshot"));
             var run = conversation.Run!;
             run.Cancellation.Cancel();
             if (!run.Started) Finish(conversation, conversation.Generation, run);
@@ -390,16 +433,27 @@ public sealed class RecipeConversationService : IDisposable
                     request.SwitchedPage,
                     repositoryUrl);
 
-                var turn = await scope.ServiceProvider.GetRequiredService<IRecipeTurnExecutor>().ExecuteTurnAsync(
-                    request.Message,
-                    conversation.History,
-                    conversation.NextLabel,
-                    conversation.Culture,
-                    conversation.PathBase,
-                    (agentEvent, token) => PublishProgressAsync(conversation, generation, run, agentEvent, token),
-                    (processEvent, token) => PublishProcessAsync(conversation, generation, run, processEvent, token),
-                    run.Cancellation.Token,
-                    turnContext);
+                var modelClient = scope.ServiceProvider.GetService<OpenAiCompatibleAgentModelClient>();
+                modelClient?.ConfigureTextDeltaObserver((delta, reset, ct) =>
+                    PublishTextDeltaAsync(conversation, generation, run, delta, reset, ct));
+                RecipeTurnResult turn;
+                try
+                {
+                    turn = await scope.ServiceProvider.GetRequiredService<IRecipeTurnExecutor>().ExecuteTurnAsync(
+                        request.Message,
+                        conversation.History,
+                        conversation.NextLabel,
+                        conversation.Culture,
+                        conversation.PathBase,
+                        (agentEvent, token) => PublishProgressAsync(conversation, generation, run, agentEvent, token),
+                        (processEvent, token) => PublishProcessAsync(conversation, generation, run, processEvent, token),
+                        run.Cancellation.Token,
+                        turnContext);
+                }
+                finally
+                {
+                    modelClient?.ConfigureTextDeltaObserver(null);
+                }
                 lock (sync)
                 {
                     if (generation != conversation.Generation || run.Cancellation.IsCancellationRequested) return;
@@ -536,10 +590,19 @@ public sealed class RecipeConversationService : IDisposable
                 changed = true;
             }
 
+            if (agentEvent.Kind is AgentRunEventKind.ToolCallProposed or AgentRunEventKind.ToolExecutionStarted &&
+                conversation.StreamingText.Length > 0)
+            {
+                conversation.StreamingText.Clear();
+                BroadcastLocked(conversation, new ConversationStreamEvent("delta", Reset: true));
+            }
+
+            var publicChanged = false;
             if (conversation.ActiveProcessEvents.Count < 20 && MapPublicEvent(agentEvent) is { } mapped)
             {
                 conversation.ActiveProcessEvents.Add(WithConversationSequence(conversation, mapped));
                 changed = true;
+                publicChanged = true;
             }
 
             if (changed)
@@ -547,6 +610,44 @@ public sealed class RecipeConversationService : IDisposable
                 conversation.Updated = clock.GetUtcNow();
                 conversation.Version++;
             }
+
+            if (publicChanged)
+            {
+                BroadcastLocked(conversation, new ConversationStreamEvent("snapshot"));
+            }
+        }
+        return ValueTask.CompletedTask;
+    }
+
+    private ValueTask PublishTextDeltaAsync(
+        Conversation conversation,
+        long generation,
+        Run run,
+        string delta,
+        bool reset,
+        CancellationToken cancellationToken)
+    {
+        cancellationToken.ThrowIfCancellationRequested();
+        if (string.IsNullOrEmpty(delta) && !reset) return ValueTask.CompletedTask;
+        lock (sync)
+        {
+            if (generation != conversation.Generation || !ReferenceEquals(conversation.Run, run) ||
+                run.Finished || run.Cancellation.IsCancellationRequested)
+                return ValueTask.CompletedTask;
+
+            if (reset)
+            {
+                conversation.StreamingText.Clear();
+            }
+
+            if (!string.IsNullOrEmpty(delta) && conversation.StreamingText.Length < 24_000)
+            {
+                var remaining = 24_000 - conversation.StreamingText.Length;
+                conversation.StreamingText.Append(delta.Length <= remaining ? delta : delta[..remaining]);
+            }
+
+            conversation.Updated = clock.GetUtcNow();
+            BroadcastLocked(conversation, new ConversationStreamEvent("delta", string.IsNullOrEmpty(delta) ? null : delta, reset));
         }
         return ValueTask.CompletedTask;
     }
@@ -568,6 +669,7 @@ public sealed class RecipeConversationService : IDisposable
             conversation.ActiveProcessEvents.Add(WithConversationSequence(conversation, processEvent.DeepCopy()));
             conversation.Updated = clock.GetUtcNow();
             conversation.Version++;
+            BroadcastLocked(conversation, new ConversationStreamEvent("snapshot"));
         }
         return ValueTask.CompletedTask;
     }
@@ -765,14 +867,33 @@ public sealed class RecipeConversationService : IDisposable
                 conversation.Error = null;
                 conversation.ActiveProcessEvents.Clear();
             }
+            conversation.StreamingText.Clear();
             conversation.Active = false;
             conversation.Turns++;
             conversation.Updated = clock.GetUtcNow();
             conversation.Version++;
             conversation.Run = null;
+            BroadcastLocked(conversation, new ConversationStreamEvent("snapshot"));
+            CompleteSubscribersLocked(conversation);
         }
         run.Cancellation.Dispose();
         run.Lease.Dispose();
+    }
+
+    private static void BroadcastLocked(Conversation conversation, ConversationStreamEvent streamEvent)
+    {
+        foreach (var subscriber in conversation.Subscribers)
+        {
+            subscriber.Writer.TryWrite(streamEvent);
+        }
+    }
+
+    private static void CompleteSubscribersLocked(Conversation conversation)
+    {
+        foreach (var subscriber in conversation.Subscribers)
+        {
+            subscriber.Writer.TryComplete();
+        }
     }
 
     private void Stop()
@@ -863,6 +984,23 @@ public sealed class RecipeConversationService : IDisposable
         public string State { get; set; } = "Completed";
         public string? Error { get; set; }
         public DateTimeOffset Updated { get; set; } = created;
+        public StringBuilder StreamingText { get; } = new();
+        public HashSet<Channel<ConversationStreamEvent>> Subscribers { get; } = [];
         public Run? Run { get; set; }
+    }
+
+    private sealed class SubscriptionLease(
+        object sync,
+        Conversation conversation,
+        Channel<ConversationStreamEvent> channel) : IDisposable
+    {
+        public void Dispose()
+        {
+            lock (sync)
+            {
+                conversation.Subscribers.Remove(channel);
+            }
+            channel.Writer.TryComplete();
+        }
     }
 }
