@@ -665,6 +665,8 @@
             const ns = 'http://www.w3.org/2000/svg';
             const svg = document.createElementNS(ns, 'svg');
             svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('width', '14');
+            svg.setAttribute('height', '14');
             svg.setAttribute('fill', 'none');
             const circle = document.createElementNS(ns, 'circle');
             circle.setAttribute('cx', '7.2');
@@ -685,6 +687,8 @@
             const ns = 'http://www.w3.org/2000/svg';
             const svg = document.createElementNS(ns, 'svg');
             svg.setAttribute('viewBox', '0 0 16 16');
+            svg.setAttribute('width', '14');
+            svg.setAttribute('height', '14');
             svg.setAttribute('fill', 'none');
             const path = document.createElementNS(ns, 'path');
             path.setAttribute('d', 'M2.5 3.5C4.2 2.9 6.1 3.1 8 4.2C9.9 3.1 11.8 2.9 13.5 3.5V12.5C11.8 11.9 9.9 12.1 8 13.2C6.1 12.1 4.2 11.9 2.5 12.5V3.5Z');
