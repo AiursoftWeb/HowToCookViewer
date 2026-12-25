@@ -227,37 +227,5 @@ else
 @* ReSharper disable once Razor.SectionNotResolved *@
 
 @section scripts {
-    <script>
-        // Progress bar calculation function
-        function calculateProgress(elapsedSeconds) {
-            var x = elapsedSeconds;
-            var k = 5; // Speed parameter (1-100, higher = slower growth)
-
-            // y = 100 * (x - k * sqrt(x)) / (x - k^2)
-            var y = 100 * (x - k * Math.sqrt(x)) / (x - k * k);
-
-            // Ensure progress is between 0 and 99.9
-            return Math.max(0, Math.min(99.9, y));
-        }
-
-        // Update progress bars
-        function updateProgressBars() {
-            var now = new Date();
-            document.querySelectorAll('.progress-bar[data-started-at]').forEach(function (progressBar) {
-                var startedAt = new Date(progressBar.getAttribute('data-started-at'));
-                var elapsedSeconds = (now - startedAt) / 1000;
-                var progress = calculateProgress(elapsedSeconds);
-                progressBar.style.width = progress + '%';
-            });
-        }
-
-        // Update progress bars immediately and every 500ms
-        updateProgressBars();
-        setInterval(updateProgressBars, 500);
-
-        // Auto-refresh page every 5 seconds
-        setTimeout(function () {
-            window.location.reload();
-        }, 5000);
-    </script>
+    <script src="~/scripts/jobs.js" asp-append-version="true"></script>
 }
