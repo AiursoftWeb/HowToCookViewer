@@ -238,7 +238,9 @@ html[data-bs-theme="dark"] .doc-assistant-root {
     transition:
         transform 300ms cubic-bezier(0.16, 1, 0.3, 1),
         opacity 200ms cubic-bezier(0.16, 1, 0.3, 1),
-        visibility 0s linear 300ms;
+        visibility 0s linear 300ms,
+        width 220ms cubic-bezier(0.16, 1, 0.3, 1),
+        height 220ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .doc-assistant-root.is-open .doc-assistant-panel {
@@ -249,7 +251,14 @@ html[data-bs-theme="dark"] .doc-assistant-root {
     transition:
         transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
         opacity 210ms cubic-bezier(0.16, 1, 0.3, 1),
-        visibility 0s linear 0s;
+        visibility 0s linear 0s,
+        width 220ms cubic-bezier(0.16, 1, 0.3, 1),
+        height 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.doc-assistant-root.is-expanded .doc-assistant-panel {
+    width: min(680px, calc(100vw - 36px));
+    height: min(760px, calc(100dvh - 114px));
 }
 
 .doc-assistant-root.no-animate .doc-assistant-panel {
@@ -1521,7 +1530,12 @@ html[data-bs-theme="dark"] .doc-assistant-root {
         transition: opacity 220ms ease, visibility 0s linear 0s;
     }
 
-    .doc-assistant-panel {
+    .doc-assistant-expand-btn {
+        display: none;
+    }
+
+    .doc-assistant-panel,
+    .doc-assistant-root.is-expanded .doc-assistant-panel {
         left: 8px;
         right: 8px;
         bottom: 8px;

@@ -189,6 +189,7 @@
 
         let conversationId = null;
         let isOpen = false;
+        let isExpanded = false;
         let historyOpen = false;
         let recentConversations = [];
         let busy = false;
@@ -202,16 +203,17 @@
         function loadSavedState() {
             try {
                 const raw = window.sessionStorage.getItem(STORAGE_KEY);
-                if (!raw) return { conversationId: null, isOpen: false };
+                if (!raw) return { conversationId: null, isOpen: false, isExpanded: false };
                 const parsed = JSON.parse(raw);
                 return {
                     conversationId: typeof parsed?.conversationId === 'string' && parsed.conversationId.length > 0
                         ? parsed.conversationId
                         : null,
-                    isOpen: parsed?.isOpen === true
+                    isOpen: parsed?.isOpen === true,
+                    isExpanded: parsed?.isExpanded === true
                 };
             } catch {
-                return { conversationId: null, isOpen: false };
+                return { conversationId: null, isOpen: false, isExpanded: false };
             }
         }
 
@@ -219,7 +221,8 @@
             try {
                 window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify({
                     conversationId,
-                    isOpen
+                    isOpen,
+                    isExpanded
                 }));
             } catch {
                 // Ignore storage quota / privacy mode errors.
@@ -404,6 +407,67 @@
                 await refreshConversations();
             } catch {
                 // Ignore transient errors.
+            }
+        }
+
+        function createExpandIconSvg(expanded) {
+            const ns = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('viewBox', '0 0 20 20');
+            svg.setAttribute('width', '16');
+            svg.setAttribute('height', '16');
+            svg.setAttribute('fill', 'none');
+            svg.setAttribute('aria-hidden', 'true');
+            const path = document.createElementNS(ns, 'path');
+            path.setAttribute(
+                'd',
+                expanded
+                    ? 'M16 4L11.4 8.6M11.2 5.2V8.8H14.8M4 16L8.6 11.4M8.8 14.8V11.2H5.2'
+                    : 'M12.5 4H16V7.5M7.5 16H4V12.5M15.8 4.2L11.2 8.8M4.2 15.8L8.8 11.2');
+            path.setAttribute('stroke', 'currentColor');
+            path.setAttribute('stroke-width', '1.6');
+            path.setAttribute('stroke-linecap', 'round');
+            path.setAttribute('stroke-linejoin', 'round');
+            svg.append(path);
+            return svg;
+        }
+
+        const expandBtn = (() => {
+            const actionsContainer = historyBtn?.parentElement || resetBtn?.parentElement || minimizeBtn?.parentElement;
+            if (!actionsContainer) return null;
+            const existing = document.getElementById('doc-assistant-expand');
+            if (existing) return existing;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.id = 'doc-assistant-expand';
+            btn.className = 'doc-assistant-icon-btn doc-assistant-expand-btn';
+            btn.setAttribute('aria-label', 'Toggle panel width');
+            btn.setAttribute('title', 'Toggle panel width');
+            btn.setAttribute('aria-pressed', 'false');
+            btn.append(createExpandIconSvg(false));
+            const anchor = historyBtn || resetBtn || minimizeBtn;
+            actionsContainer.insertBefore(btn, anchor);
+            return btn;
+        })();
+
+        function setExpanded(nextExpanded, options = {}) {
+            isExpanded = Boolean(nextExpanded);
+            if (options.instant) {
+                root.classList.add('no-animate');
+            }
+            root.classList.toggle('is-expanded', isExpanded);
+            if (expandBtn) {
+                expandBtn.classList.toggle('is-active', isExpanded);
+                expandBtn.setAttribute('aria-pressed', isExpanded ? 'true' : 'false');
+                expandBtn.replaceChildren(createExpandIconSvg(isExpanded));
+            }
+            if (options.instant) {
+                window.requestAnimationFrame(() => {
+                    window.requestAnimationFrame(() => root.classList.remove('no-animate'));
+                });
+            }
+            if (options.persist !== false) {
+                saveState();
             }
         }
 
@@ -1452,6 +1516,7 @@
         }
 
         toggleBtn.addEventListener('click', () => setOpen(!isOpen));
+        expandBtn?.addEventListener('click', () => setExpanded(!isExpanded));
         minimizeBtn?.addEventListener('click', () => setOpen(false));
         backdrop?.addEventListener('click', () => setOpen(false));
 
@@ -1553,6 +1618,9 @@
         // Initial cross-page mount hydration & mid-generation automatic resume
         updateSendDisabled();
         const saved = loadSavedState();
+        if (saved.isExpanded) {
+            setExpanded(true, { instant: true, persist: false });
+        }
         if (saved.isOpen) {
             setOpen(true, { instant: true, skipFocus: true });
         }
