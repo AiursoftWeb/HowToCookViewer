@@ -274,19 +274,41 @@ public sealed class GroundedRecipeAnswerService : IRecipeTurnExecutor
             }
         }
 
-        var used = Regex.Matches(result.FinalText, @"\[R[^\]\r\n]*\]", RegexOptions.CultureInvariant, TimeSpan.FromSeconds(1))
+        var normalizedText = NormalizeGroupedCitations(result.FinalText);
+        var used = Regex.Matches(normalizedText, @"\[R\d+\](?!\()", RegexOptions.CultureInvariant, TimeSpan.FromSeconds(1))
             .Select(match => match.Value)
             .Distinct(StringComparer.Ordinal)
             .ToArray();
         if (used.Length == 0 || used.Any(label => !availableByLabel.ContainsKey(label)))
+        {
+            logger?.LogWarning(
+                "Recipe agent answer rejected by citation validation. UsedLabels: {UsedLabels}; AvailableCount: {AvailableCount}; AnswerLength: {AnswerLength}.",
+                string.Join(",", used),
+                availableByLabel.Count,
+                normalizedText.Length);
             return Finish(new GroundedRecipeAnswer(insufficientText, [], false, RecipeAnswerStatus.InsufficientEvidence));
+        }
 
         var resolvedCitations = used.Select(label => availableByLabel[label]).ToArray();
         var committedTurnCitations = currentTurnSearched ? searchTool.Citations : [];
         return Finish(
-            new GroundedRecipeAnswer(result.FinalText, resolvedCitations, true),
+            new GroundedRecipeAnswer(normalizedText, resolvedCitations, true),
             committedTranscript ?? result.Transcript,
             committedTurnCitations);
+    }
+
+    private static string NormalizeGroupedCitations(string text)
+    {
+        return Regex.Replace(
+            text,
+            @"\[R(\d+(?:\s*[,，、;]\s*R?\d+)+)\](?!\()",
+            match =>
+            {
+                var ids = Regex.Matches(match.Groups[1].Value, @"\d+", RegexOptions.CultureInvariant, TimeSpan.FromSeconds(1));
+                return string.Concat(ids.Select(id => $"[R{id.Value}]"));
+            },
+            RegexOptions.CultureInvariant,
+            TimeSpan.FromSeconds(1));
     }
 
     private void LogModelException(Exception exception, int iteration)

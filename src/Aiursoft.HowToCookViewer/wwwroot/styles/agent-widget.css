@@ -875,9 +875,17 @@ html[data-bs-theme="dark"] .doc-assistant-root {
     color: var(--da-accent);
 }
 
+.doc-trail-summary > svg:first-child {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    color: var(--da-accent);
+}
+
 .doc-trail-chevron {
     width: 13px;
     height: 13px;
+    flex-shrink: 0;
     margin-left: auto;
     transition: transform 180ms ease;
 }
