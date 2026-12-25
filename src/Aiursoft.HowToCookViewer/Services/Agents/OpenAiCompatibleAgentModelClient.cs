@@ -21,6 +21,12 @@ public sealed class OpenAiCompatibleAgentModelClient(
         NullValueHandling = NullValueHandling.Ignore
     };
 
+    private static readonly TimeSpan[] ConnectRetryDelays =
+    [
+        TimeSpan.FromMilliseconds(300),
+        TimeSpan.FromMilliseconds(800)
+    ];
+
     private Func<string, bool, CancellationToken, ValueTask>? textDeltaObserver;
 
     public void ConfigureTextDeltaObserver(Func<string, bool, CancellationToken, ValueTask>? onTextDelta)
@@ -46,16 +52,15 @@ public sealed class OpenAiCompatibleAgentModelClient(
         {
             var wireTools = request.Tools.Count == 0 ? null : request.Tools.Select(ToWireTool).ToArray();
             var payload = new ChatRequest(model, request.Transcript.SelectMany(ToWireMessages).ToArray(), wireTools, Stream: streamRequested);
-            using var message = new HttpRequestMessage(HttpMethod.Post, endpoint);
-            message.Content = new StringContent(JsonConvert.SerializeObject(payload, JsonSettings), Encoding.UTF8, "application/json");
-            if (streamRequested)
-            {
-                message.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("text/event-stream"));
-                message.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
-            }
-            if (!string.IsNullOrWhiteSpace(token)) message.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
-            var completionOption = streamRequested ? HttpCompletionOption.ResponseHeadersRead : HttpCompletionOption.ResponseContentRead;
-            using var response = await httpClientFactory.CreateClient("HowToCookAgentModel").SendAsync(message, completionOption, cancellationToken);
+            var payloadJson = JsonConvert.SerializeObject(payload, JsonSettings);
+            using var response = await SendWithConnectRetryAsync(
+                endpoint,
+                endpointAuthority,
+                model,
+                token,
+                payloadJson,
+                streamRequested,
+                cancellationToken);
             if (!response.IsSuccessStatusCode)
                 throw Fail("HttpStatus", endpointAuthority, model, statusCode: (int)response.StatusCode);
 
@@ -82,6 +87,52 @@ public sealed class OpenAiCompatibleAgentModelClient(
         catch (Exception ex)
         {
             throw Fail("TransportOrResponseProcessing", endpointAuthority, model, ex.GetType().Name);
+        }
+    }
+
+    private async Task<HttpResponseMessage> SendWithConnectRetryAsync(
+        string endpoint,
+        string endpointAuthority,
+        string model,
+        string token,
+        string payloadJson,
+        bool streamRequested,
+        CancellationToken cancellationToken)
+    {
+        var httpClient = httpClientFactory.CreateClient("HowToCookAgentModel");
+        for (var attempt = 0; ; attempt++)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+            using var message = new HttpRequestMessage(HttpMethod.Post, endpoint);
+            message.Content = new StringContent(payloadJson, Encoding.UTF8, "application/json");
+            if (streamRequested)
+            {
+                message.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("text/event-stream"));
+                message.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+            }
+
+            if (!string.IsNullOrWhiteSpace(token))
+            {
+                message.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
+            }
+
+            try
+            {
+                return await httpClient.SendAsync(message, HttpCompletionOption.ResponseHeadersRead, cancellationToken);
+            }
+            catch (HttpRequestException ex) when (!cancellationToken.IsCancellationRequested && attempt < ConnectRetryDelays.Length)
+            {
+                var delay = ConnectRetryDelays[attempt];
+                logger.LogWarning(
+                    ex,
+                    "Agent model request failed before receiving response headers (attempt {Attempt}/{MaxAttempts}); retrying in {DelayMs}ms. Endpoint: {Endpoint}; model: {Model}.",
+                    attempt + 1,
+                    ConnectRetryDelays.Length + 1,
+                    (int)delay.TotalMilliseconds,
+                    endpointAuthority,
+                    model);
+                await Task.Delay(delay, cancellationToken);
+            }
         }
     }
 
