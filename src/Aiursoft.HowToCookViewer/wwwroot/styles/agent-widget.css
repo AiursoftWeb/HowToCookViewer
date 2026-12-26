@@ -1438,11 +1438,15 @@ html[data-bs-theme="dark"] .doc-assistant-root {
     padding: 3px 0;
     resize: none;
     outline: none;
+    overflow-y: hidden;
     scrollbar-width: thin;
 }
 
 .doc-assistant-textarea::placeholder {
     color: var(--da-text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .doc-assistant-composer-btns {
