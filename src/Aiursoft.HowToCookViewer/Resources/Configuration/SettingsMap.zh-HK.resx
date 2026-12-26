@@ -105,6 +105,9 @@
   <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>語意（基於向量）食譜搜尋的總開關。啟用且所有依賴項目均已設定後，搜尋結果會顯示綠色的「基於 AI（向量資料庫）搜尋」標籤，並透過嵌入模型採用餘弦相似度進行排序。停用時，或缺少相關依賴項目時，搜尋將無提示回退至關鍵字匹配模式，且不顯示該標籤。需要 Embedding Ollama Instance（或 OpenAI Chat Endpoint 作為備用）及 Embedding Model。</value>
   </data>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>語義（基於向量）食譜搜尋的主開關。啟用且所有依賴項均已配置時，搜尋結果會顯示綠色「基於 AI（向量資料庫）搜尋」標籤，並透過嵌入模型使用餘弦相似度排序。停用或依賴項缺失時，搜尋會無聲地回退到關鍵字匹配，且不顯示該標籤。需要 Embedding Ollama Instance（或 OpenAI Chat Endpoint 作為備選）及 Embedding Model。</value>
+  </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>每位用戶每日最大評論數</value>
   </data>

@@ -73,7 +73,7 @@
     <value>Середовище</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>Пам'ять GC</value>
+    <value>Пам&apos;ять GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
     <value>Режим GC</value>

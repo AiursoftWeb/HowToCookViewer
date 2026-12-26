@@ -52,7 +52,7 @@
     <value>Saisir l&apos;adresse e-mail</value>
   </data>
   <data name="Enter username" xml:space="preserve">
-    <value>Saisissez le nom d'utilisateur</value>
+    <value>Saisissez le nom d&apos;utilisateur</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. User accounts are synchronized from an external identity provider. We strongly recommend creating new users on your OIDC provider to ensure they are managed centrally. This form will create a local-only account that exists solely within this application." xml:space="preserve">
     <value>OpenID Connect (OIDC) est activé. Les comptes utilisateur sont synchronisés à partir d&apos;un fournisseur d&apos;identité externe. Nous recommandons vivement de créer de nouveaux utilisateurs sur votre fournisseur OIDC afin qu&apos;ils soient gérés de manière centralisée. Ce formulaire créera un compte uniquement local qui n&apos;existe que dans cette application.</value>

@@ -5,7 +5,7 @@
   "author": "Anduin Xue",
   "license": "MIT",
   "dependencies": {
-    "@aiursoft/uistack": "^2.0.47",
+    "@aiursoft/uistack": "^2.0.48",
     "@aiursoft/uistack-markdown-ui": "1.2.39",
     "@highlightjs/cdn-assets": "^11.13.0",
     "dropify": "^0.2.2",

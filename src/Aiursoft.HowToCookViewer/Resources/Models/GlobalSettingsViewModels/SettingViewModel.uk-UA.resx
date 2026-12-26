@@ -52,7 +52,7 @@
     <value>Підпапка</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} обов'язкове.</value>
+    <value>{0} обов&apos;язкове.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Тип</value>

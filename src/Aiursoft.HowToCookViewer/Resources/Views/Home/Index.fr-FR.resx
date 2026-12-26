@@ -187,7 +187,7 @@
     <value>Favoris de la communauté</value>
   </data>
   <data name="Community-sourced, AI-translated, and free forever." xml:space="preserve">
-    <value>Créé par la communauté, traduit par l'IA et gratuit pour toujours.</value>
+    <value>Créé par la communauté, traduit par l&apos;IA et gratuit pour toujours.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Documentation complète</value>
@@ -250,7 +250,7 @@
     <value>Conçu pour tout le monde, des débutants aux experts.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Conçu pour l'ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Poussez votre code, validez le linting strict, lancez les tests et déployez automatiquement sur Docker Swarm ou Kubernetes.</value>
+    <value>Conçu pour l&apos;ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Poussez votre code, validez le linting strict, lancez les tests et déployez automatiquement sur Docker Swarm ou Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
@@ -700,7 +700,7 @@
     <value>Démarrage sans aucune configuration</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Arrêtez d'écrire du code répétitif.</value>
+    <value>Arrêtez d&apos;écrire du code répétitif.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Règles strictes de linting</value>
@@ -751,7 +751,7 @@
     <value>Il s&apos;agit d&apos;un projet modèle</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Il s'agit d'un projet modèle, où nous commençons le voyage...</value>
+    <value>Il s&apos;agit d&apos;un projet modèle, où nous commençons le voyage...</value>
   </data>
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Champs sensibles aux fuseaux horaires</value>

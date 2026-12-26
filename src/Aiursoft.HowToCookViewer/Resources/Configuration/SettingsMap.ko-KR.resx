@@ -105,6 +105,9 @@
   <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>시맨틱(벡터 기반) 레시피 검색의 마스터 스위치입니다. 활성화되고 모든 의존성이 구성된 경우 검색 결과에 녹색 &quot;AI(벡터 데이터베이스) 기반 검색&quot; 배지가 표시되고 임베딩 모델을 통해 코사인 유사도 순위가 사용됩니다. 비활성화되거나 의존성이 누락된 경우 배지 없이 키워드 매칭으로 조용히 전환됩니다. Embedding Ollama Instance(또는 대체용 OpenAI Chat Endpoint)와 Embedding Model이 필요합니다.</value>
   </data>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>의미 기반(벡터 기반) 레시피 검색의 마스터 스위치. 활성화되고 모든 종속성이 구성된 경우, 검색 결과에 녹색 &quot;AI 기반 검색 (벡터 데이터베이스)&quot; 배지가 표시되고 임베딩 모델을 통해 코사인 유사도 순위가 적용됩니다. 비활성화되었거나 종속성이 누락된 경우, 배지 없이 키워드 매칭으로 조용히 전환됩니다. Embedding Ollama Instance(또는 폴백으로 OpenAI Chat Endpoint)과 Embedding Model이 필요합니다.</value>
+  </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>사용자당 일일 최대 댓글 수</value>
   </data>

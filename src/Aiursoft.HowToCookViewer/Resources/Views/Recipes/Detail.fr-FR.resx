@@ -97,7 +97,7 @@
     <value>Léger</value>
   </data>
   <data name="Like" xml:space="preserve">
-    <value>J'aime</value>
+    <value>J&apos;aime</value>
   </data>
   <data name="Liked" xml:space="preserve">
     <value>Aimé</value>
@@ -136,7 +136,7 @@
     <value>Écrivez votre commentaire…</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>fil d'Ariane</value>
+    <value>fil d&apos;Ariane</value>
   </data>
   <data name="commits" xml:space="preserve">
     <value>commits</value>
