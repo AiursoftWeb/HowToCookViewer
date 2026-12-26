@@ -28,7 +28,7 @@
     <value>訪客助理使用量已暫時達到上限。請在 {0} 分鐘後再試，或登入以立即繼續。</value>
   </data>
   <data name="Please enter a question of at most 2000 characters." xml:space="preserve">
-    <value>請輸入不超過 2000 個字元的问题。</value>
+    <value>請輸入不超過 2000 個字元的問題。</value>
   </data>
   <data name="Please enter a question." xml:space="preserve">
     <value>請輸入一個問題。</value>

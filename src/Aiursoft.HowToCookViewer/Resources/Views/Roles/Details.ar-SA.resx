@@ -28,13 +28,13 @@
     <value>العودة إلى قائمة الأدوار</value>
   </data>
   <data name="Delete this Role" xml:space="preserve">
-    <value>حذف هذه الصلاحية</value>
+    <value>حذف هذا الدور</value>
   </data>
   <data name="Edit this Role" xml:space="preserve">
-    <value>تعديل هذه الصلاحية</value>
+    <value>تعديل هذا الدور</value>
   </data>
   <data name="No users are currently assigned to this role." xml:space="preserve">
-    <value>لا يوجد مستخدمون معينون حاليًا لهذه الصلاحية.</value>
+    <value>لا يوجد مستخدمون معينون حاليًا لهذا الدور.</value>
   </data>
   <data name="Permissions Granted" xml:space="preserve">
     <value>الصلاحيات الممنوحة</value>

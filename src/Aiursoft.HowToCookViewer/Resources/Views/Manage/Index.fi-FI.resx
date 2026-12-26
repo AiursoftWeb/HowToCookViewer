@@ -37,7 +37,7 @@
     <value>Muuta profiiliasi</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Sulje</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>Vaaravyöhyke</value>
@@ -46,7 +46,7 @@
     <value>Poista tilisi</value>
   </data>
   <data name="Delete your account data" xml:space="preserve">
-    <value>Poista tilitiedot</value>
+    <value>Poista tilin tietosi</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Salasana</value>
@@ -58,7 +58,7 @@
     <value>Onnistui!</value>
   </data>
   <data name="You can&apos;t change your password because local authentication is disabled. Please edit your profile from the" xml:space="preserve">
-    <value>Et voi vaihtaa salasanasi, koska paikallinen tunnistautuminen on poistettu käytöstä. Muokkaa profiiliasi</value>
+    <value>Et voi vaihtaa salasanaasi, koska paikallinen tunnistautuminen on poistettu käytöstä. Muokkaa profiiliasi</value>
   </data>
   <data name="You can&apos;t change your password because local authentication is disabled. Please edit your profile from the auth provider." xml:space="preserve">
     <value>Et voi vaihtaa salasanaasi, koska paikallinen tunnistautuminen on poistettu käytöstä. Muokkaa profiiliasi tunnistautumispalvelun kautta.</value>

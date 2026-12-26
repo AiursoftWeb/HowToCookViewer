@@ -55,7 +55,7 @@
     <value>輸入用戶名稱</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. User accounts are synchronized from an external identity provider. We strongly recommend creating new users on your OIDC provider to ensure they are managed centrally. This form will create a local-only account that exists solely within this application." xml:space="preserve">
-    <value>OpenID Connect (OIDC) 已啟用。用戶帳戶會從外部身份提供者同步。我們強烈建議您於 OIDC 提供者處創建新用戶，以確保其能被集中管理。此表格將僅會創建一個僅存在於此應用程式內嘅本地帳戶。</value>
+    <value>OpenID Connect (OIDC) 已啟用。用戶帳戶會從外部身份提供者同步。我們強烈建議您於 OIDC 提供者上建立新用戶，以確保其能被集中管理。此表格將只會建立一個僅存在於此應用程式內的本地帳戶。</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>密碼</value>

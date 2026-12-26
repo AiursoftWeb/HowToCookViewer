@@ -40,13 +40,13 @@
     <value>Архитектура процессора</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Ядра ЦП</value>
+    <value>Ядра процессора</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Закрыть</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Подтвердите перезапуск приложения</value>
@@ -73,10 +73,10 @@
     <value>Окружение</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>Память сборщика мусора</value>
+    <value>Память GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
-    <value>Режим GC</value>
+    <value>Режим сборщика мусора</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
     <value>Количество дескрипторов</value>

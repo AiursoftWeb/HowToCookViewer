@@ -94,7 +94,7 @@
     <value>Injeção Automática de Dependência</value>
   </data>
   <data name="Automatic Role Sync" xml:space="preserve">
-    <value>Sincronização Automática de Papéis</value>
+    <value>Sincronização Automática de Funções</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Manipulação Automática de Fuso Horário</value>
@@ -121,7 +121,7 @@
     <value>Amigável para Iniciantes</value>
   </data>
   <data name="Bilingual Tutorials" xml:space="preserve">
-    <value>Tutoriais Bilingues</value>
+    <value>Tutoriais Bilíngues</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
     <value>Tanto as receitas quanto este visualizador são de código aberto. Transparente, colaborativo e gratuito para sempre.</value>
@@ -169,7 +169,7 @@
     <value>Cancelar</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Fechar</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Vem com suporte ao Docker para implantações simplificadas e consistentes.</value>
@@ -187,7 +187,7 @@
     <value>Favoritos da Comunidade</value>
   </data>
   <data name="Community-sourced, AI-translated, and free forever." xml:space="preserve">
-    <value>Solicitado pela comunidade, traduzido por IA e gratuito para sempre.</value>
+    <value>Contribuído pela comunidade, traduzido por IA e gratuito para sempre.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Documentação Abrangente</value>
@@ -268,7 +268,7 @@
     <value>Página de Discussões</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native do Docker</value>
+    <value>Nativo do Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockerizado para Implantação</value>
@@ -295,10 +295,10 @@
     <value>Aplicado</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
-    <value>Porta de qualidade obrigatória</value>
+    <value>Controle de qualidade obrigatório</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>C# Empresarial</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>Recursos Empresariais</value>
@@ -388,7 +388,7 @@
     <value>Configuração genérica</value>
   </data>
   <data name="Get $300 in Vultr credits" xml:space="preserve">
-    <value>Conheça $300 em créditos Vultr</value>
+    <value>Ganhe $300 em créditos Vultr</value>
   </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
@@ -508,7 +508,7 @@
     <value>Receitas Mais Queridas</value>
   </data>
   <data name="Multi-timezone Handling" xml:space="preserve">
-    <value>Gerenciamento de Múltiplos Fuso Horários</value>
+    <value>Gerenciamento de Múltiplos Fusos Horários</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>Suporte a Múltiplos Provedores de Banco de Dados</value>
@@ -607,7 +607,7 @@
     <value>Pipelines pré-configurados para dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Porta de Qualidade</value>
+    <value>Controle de Qualidade</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Autorização RBAC</value>
@@ -661,7 +661,7 @@
     <value>Inscreva-se hoje!</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
-    <value>Simples &amp; Fáceis</value>
+    <value>Simples e Fácil</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>Contêiner Único</value>
@@ -724,7 +724,7 @@
     <value>Suporta tanto variáveis de ambiente quanto configurações baseadas em banco de dados, com prioridade automática dada às variáveis de ambiente para substituições sem problemas.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
-    <value>Executador de Tarefas</value>
+    <value>Executor de Tarefas</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Líder Técnico</value>
@@ -736,7 +736,7 @@
     <value>A Filosofia</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>A fundação empresarial .NET definitiva e comprovada em combate. Do Auth ao AI, resolvemos as partes difíceis para que você não precise fazer isso.</value>
+    <value>A base empresarial .NET definitiva e testada em produção. Da autenticação à IA, resolvemos as partes difíceis para que você não precise.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>A barra de navegação ajusta-se automaticamente com base nas funções e permissões do usuário.</value>
@@ -757,7 +757,7 @@
     <value>Campos com suporte a fuso horário</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Confiança de aplicações de produção, incluindo AnduinOS, StatHub e Warp. Não apenas compartilhamos esse código; executamos toda a nossa empresa com ele.</value>
+    <value>Utilizado com confiança por aplicações em produção, incluindo AnduinOS, StatHub e Warp. Não apenas compartilhamos esse código; operamos toda a nossa empresa com ele.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Ambiente Unificado</value>

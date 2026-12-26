@@ -22,7 +22,7 @@
     <value>Quay lại Danh sách</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Đóng</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Chỉnh sửa</value>
@@ -31,7 +31,7 @@
     <value>Chỉnh sửa Vai trò</value>
   </data>
   <data name="Manage Claims for this Role" xml:space="preserve">
-    <value>Quản lý Yêu cầu cho Vai trò này</value>
+    <value>Quản lý Claim cho Vai trò này</value>
   </data>
   <data name="Manage Permissions for this Role" xml:space="preserve">
     <value>Quản lý Quyền Hạn cho Vai trò này</value>

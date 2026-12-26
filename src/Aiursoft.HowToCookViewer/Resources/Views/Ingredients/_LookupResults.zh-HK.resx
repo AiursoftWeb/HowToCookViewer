@@ -19,16 +19,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Almost There" xml:space="preserve">
-    <value>Almost There</value>
+    <value>差一點就齊全</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
-    <value>Difficulty</value>
+    <value>難度</value>
   </data>
   <data name="Missing" xml:space="preserve">
-    <value>Missing</value>
+    <value>缺少</value>
   </data>
   <data name="No recipes found with the selected ingredients" xml:space="preserve">
-    <value>No recipes found with the selected ingredients</value>
+    <value>找不到同時包含所選食材的食譜</value>
   </data>
   <data name="Showing up to 24 recipes per match group. Refine your ingredients to narrow the results." xml:space="preserve">
     <value>每個匹配組別最多顯示 24 個食譜。請調整您的食材以縮小搜尋結果範圍。</value>

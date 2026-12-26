@@ -22,7 +22,7 @@
     <value>العودة إلى القائمة</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>إغلاق</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>تعديل</value>
@@ -31,10 +31,10 @@
     <value>تعديل الدور</value>
   </data>
   <data name="Manage Claims for this Role" xml:space="preserve">
-    <value>إدارة المطالبات لهذه الصلاحية</value>
+    <value>إدارة المطالبات لهذا الدور</value>
   </data>
   <data name="Manage Permissions for this Role" xml:space="preserve">
-    <value>إدارة الصلاحيات لهذه الدور</value>
+    <value>إدارة الصلاحيات لهذا الدور</value>
   </data>
   <data name="Role" xml:space="preserve">
     <value>الدور</value>

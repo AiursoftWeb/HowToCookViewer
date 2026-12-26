@@ -19,16 +19,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Almost There" xml:space="preserve">
-    <value>Almost There</value>
+    <value>Σχεδόν έτοιμο</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
-    <value>Difficulty</value>
+    <value>Δυσκολία</value>
   </data>
   <data name="Missing" xml:space="preserve">
-    <value>Missing</value>
+    <value>Λείπουν</value>
   </data>
   <data name="No recipes found with the selected ingredients" xml:space="preserve">
-    <value>No recipes found with the selected ingredients</value>
+    <value>Δεν βρέθηκαν συνταγές με τα επιλεγμένα υλικά</value>
   </data>
   <data name="Showing up to 24 recipes per match group. Refine your ingredients to narrow the results." xml:space="preserve">
     <value>Εμφάνιση έως 24 συνταγών ανά ομάδα αντιστοίχισης. Βελτιώστε τα συστατικά σας για να περιορίσετε τα αποτελέσματα.</value>

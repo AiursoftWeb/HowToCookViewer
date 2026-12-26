@@ -28,7 +28,7 @@
     <value>訪客助手使用量暫時已達上限。請於 {0} 分鐘後再試，或登入以立即繼續。</value>
   </data>
   <data name="Please enter a question of at most 2000 characters." xml:space="preserve">
-    <value>請輸入不超過 2000 個字元嘅問題。</value>
+    <value>請輸入不超過 2000 個字元的問題。</value>
   </data>
   <data name="Please enter a question." xml:space="preserve">
     <value>請輸入問題。</value>
@@ -43,7 +43,7 @@
     <value>助手正忙，或者您已經有一個問題正在處理中。請稍後再試。</value>
   </data>
   <data name="The assistant is busy right now. Please try again shortly, or sign in for priority access." xml:space="preserve">
-    <value>助理而家好忙，請稍後再試，或者登入以獲取優先權限。</value>
+    <value>助理目前正忙，請稍後再試，或登入以獲取優先存取權限。</value>
   </data>
   <data name="The assistant is not configured." xml:space="preserve">
     <value>助理尚未設定。</value>
@@ -52,7 +52,7 @@
     <value>助手在完成此答案前已達到步驟上限。請發送後續訊息以繼續目前的對話。</value>
   </data>
   <data name="The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips." xml:space="preserve">
-    <value>已索引嘅食譜同烹飪貼士未能提供足夠證據嚟回答呢個問題。請試下問一問有咩菜式、食材或者烹飪貼士。</value>
+    <value>已索引的食譜及烹飪貼士未能提供足夠依據以回答此問題。請嘗試查詢現有菜式、食材或烹飪貼士。</value>
   </data>
   <data name="The request could not be started. Wait a moment or start a new conversation." xml:space="preserve">
     <value>請求無法啟動。請稍候，或開始新對話。</value>

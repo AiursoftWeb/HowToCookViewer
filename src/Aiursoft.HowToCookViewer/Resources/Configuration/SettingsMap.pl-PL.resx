@@ -34,7 +34,7 @@
     <value>Zezwól użytkownikowi na zmianę pseudonimu</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Zezwól użytkownikom na dostosowanie swojej nazwy użytkownika na stronie zarządzania profilu.</value>
+    <value>Zezwól użytkownikom na zmianę swojego pseudonimu na stronie zarządzania profilem.</value>
   </data>
   <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
     <value>Pozwól odwiedzającym, którzy nie są zalogowani, korzystać z Asystenta Przepisów z surowszymi limitami częstotliwości (do 4 pytań na 15 minut na adres IP oraz ogólnosieciowy budżet anonimowy).</value>
@@ -102,7 +102,7 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Model lokalizacji</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Główny przełącznik semantycznego wyszukiwania przepisów (opartego na wektorach). Po włączeniu i skonfigurowaniu wszystkich zależności, wyniki wyszukiwania wyświetlają zieloną etykietę „Wyszukiwanie oparte na AI (Baza wektorowa)” i używają rankingu opartego na podobieństwie kosinusowym za pomocą modelu osadzania. Po wyłączeniu lub gdy brakuje zależności, wyszukiwanie cicho powraca do dopasowania słów kluczowych bez etykiety. Wymaga wystąpienia Ollama do osadzania (lub punktu końcowego czatu OpenAI jako zapasowego) oraz modelu osadzania.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
@@ -220,7 +220,7 @@
     <value>Link do polityki prywatności wyświetlany w stopce i asystencie AI. Pozostaw puste, aby ukryć.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Logo projektu wyświetlany w pasku nawigacyjnym i stopce. Obsługiwane formaty: jpg, png, svg.</value>
+    <value>Logo projektu wyświetlane w pasku nawigacyjnym i stopce. Obsługiwane formaty: jpg, png, svg.</value>
   </data>
   <data name="The maximum number of comments a user can post per day." xml:space="preserve">
     <value>Maksymalna liczba komentarzy, które użytkownik może opublikować w ciągu dnia.</value>

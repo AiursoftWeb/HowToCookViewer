@@ -1,7 +1,6 @@
 @model Aiursoft.HowToCookViewer.Models.IngredientsViewModels.LookupResultsViewModel
 @using Aiursoft.HowToCookViewer.Services.FileStorage
 @inject StorageService Storage
-@inject IViewLocalizer Localizer
 
 @{
     var hasExact = Model.ExactMatches.Recipes.Count > 0;

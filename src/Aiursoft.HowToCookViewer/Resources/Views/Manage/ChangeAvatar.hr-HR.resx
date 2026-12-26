@@ -31,10 +31,10 @@
     <value>Trenutni avatar</value>
   </data>
   <data name="For best results, use a square image in .jpg, .jpeg, or .png format." xml:space="preserve">
-    <value>Za najbolje rezultate, koristite kvadratnu sliku u formatu .jpg, .jpeg ili .png.</value>
+    <value>Za najbolje rezultate, koristite kvadratnu sliku u .jpg, .jpeg ili .png formatu.</value>
   </data>
   <data name="New avatar file" xml:space="preserve">
-    <value>Nova datoteka avatara</value>
+    <value>Nova avatar datoteka</value>
   </data>
   <data name="Save New Avatar" xml:space="preserve">
     <value>Spremi novi avatar</value>

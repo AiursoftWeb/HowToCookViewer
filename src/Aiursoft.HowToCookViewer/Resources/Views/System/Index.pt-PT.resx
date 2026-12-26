@@ -46,7 +46,7 @@
     <value>Cancelar</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Fechar</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Confirmar Reinício da Aplicação</value>
@@ -73,13 +73,13 @@
     <value>Ambiente</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>Memória do GC</value>
+    <value>Memória GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
     <value>Modo GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Número de manipuladores</value>
+    <value>Nº de identificadores</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Cabeçalho</value>
@@ -91,7 +91,7 @@
     <value>É HTTPS</value>
   </data>
   <data name="Local Port" xml:space="preserve">
-    <value>Porto Local</value>
+    <value>Porta Local</value>
   </data>
   <data name="Machine Name" xml:space="preserve">
     <value>Nome da Máquina</value>

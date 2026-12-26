@@ -40,7 +40,7 @@
     <value>AI 駆動翻訳</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
-    <value>AIで読み取り可能な</value>
+    <value>AIで読み取り可能</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AIによる翻訳</value>
@@ -106,7 +106,7 @@
     <value>AIによる自動翻訳で28言語に対応し、グローバルな展開を実現します。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>28か国語への自動的、AI駆動型の翻訳。</value>
+    <value>AIによる28言語への自動翻訳。</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
     <value>Docker Swarm または Kubernetes クラスタに自動的にデプロイする。</value>
@@ -139,10 +139,10 @@
     <value>一度構築すれば、どこでも実行可能。完全にコンテナ化されたアーキテクチャ。</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
-    <value>次の大きなプロジェクトを構築しよう、</value>
+    <value>次の大きなプロジェクトを構築しましょう、</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>品質を気にするエンジニアのために設計されています。</value>
+    <value>品質を重視するエンジニアのために構築されています。</value>
   </data>
   <data name="Built with Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template で構築</value>
@@ -169,7 +169,7 @@
     <value>キャンセル</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>閉じる</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Dockerサポートを備えており、簡単で一貫性のあるデプロイが可能になります。</value>
@@ -232,10 +232,10 @@
     <value>バックグラウンドタスクのダッシュボード</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Day 1 コンプライアンス &amp; セキュリティ。</value>
+    <value>初日からのコンプライアンスとセキュリティ。</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
-    <value>Day 1 Ready</value>
+    <value>初日から利用可能</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>Authentikとの深い統合テスト。Oktaと互換性あり。</value>
@@ -298,7 +298,7 @@
     <value>強制された品質ゲート</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>エンタープライズ C#</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>エンタープライズ機能</value>
@@ -343,7 +343,7 @@
     <value>柔軟なAPI</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>Founder &amp; Architect at Aiursoft</value>
+    <value>Aiursoft 創設者 兼 アーキテクト</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>フレームワーク vs ソリューション</value>
@@ -523,7 +523,7 @@
     <value>音楽ツール</value>
   </data>
   <data name="Needs CASL or similar" xml:space="preserve">
-    <value>CASL などの必要</value>
+    <value>CASL などが必要</value>
   </data>
   <data name="Needs Celery + Flower" xml:space="preserve">
     <value>Celery と Flower が必要です</value>
@@ -544,7 +544,7 @@
     <value>Passport または同等のものが必要</value>
   </data>
   <data name="Needs Spatie or similar" xml:space="preserve">
-    <value>Spatie などの必要なし</value>
+    <value>Spatie などが必要</value>
   </data>
   <data name="Needs Spring Security config" xml:space="preserve">
     <value>Spring Security の設定が必要です</value>
@@ -655,7 +655,7 @@
     <value>セルフホスト</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>自信を持ってシフト</value>
+    <value>自信を持って移行</value>
   </data>
   <data name="Sign up today!" xml:space="preserve">
     <value>今すぐ登録！</value>
@@ -682,13 +682,13 @@
     <value>間違いを見つけたり、レシピを改善したいですか？GitHubで直接編集して、コミュニティ全体を支援しましょう。</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>標準 OpenID</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>標準実装。コンパイルなしでプロバイダを切り替えられます。</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>価値を迅速に提供し始めましょう。</value>
+    <value>価値の提供を始めましょう。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>新規プロジェクトを開始</value>
@@ -700,7 +700,7 @@
     <value>設定不要で起動します</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>ボイラープレートのコーディングをやめよう。</value>
+    <value>ボイラープレートのコーディングはやめましょう。</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>厳格なLintルール</value>
@@ -730,13 +730,13 @@
     <value>テクニカルリード</value>
   </data>
   <data name="The HowToCook server is proudly sponsored by" xml:space="preserve">
-    <value>The HowToCook サーバーは、以下のスポンサーの支援により提供されています</value>
+    <value>HowToCook サーバーは、以下のスポンサーの支援により提供されています</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
     <value>哲学</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>決定的な、実戦で検証された .NET エンタープライズ基盤。認証から AI まで、難しい部分はすべて解決済みなので、あなたはそれらを心配する必要がありません。</value>
+    <value>実戦で検証された決定版の .NET エンタープライズ基盤。認証から AI まで、難しい部分はすべて解決済みなので、煩わしい作業は不要です。</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>ナビゲーションバーは、ユーザーの役割と権限に基づいて自動的に調整されます。</value>
@@ -751,7 +751,7 @@
     <value>これはテンプレートプロジェクトです</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>これはテンプレートプロジェクトであり、ここからボイジャーの旅が始まります...</value>
+    <value>これはテンプレートプロジェクトです。ここから航海が始まります...</value>
   </data>
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>タイムゾーン対応フィールド</value>
@@ -820,7 +820,7 @@
     <value>ゼロ構成</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
-    <value>ゼロ許容リンティング</value>
+    <value>警告ゼロの厳格な Lint</value>
   </data>
   <data name="a provider of top-tier hosting services" xml:space="preserve">
     <value>トップティアのホスティングサービスを提供するプロバイダー</value>
@@ -829,7 +829,7 @@
     <value>より迅速に</value>
   </data>
   <data name="for any inquiries or to report issues." xml:space="preserve">
-    <value>お問い合わせや問題の報告はこちらへ。</value>
+    <value>にアクセスして、お問い合わせや問題の報告を行ってください。</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
     <value>はフリー・ソフトウェアです</value>

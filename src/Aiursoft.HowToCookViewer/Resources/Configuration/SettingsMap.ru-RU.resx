@@ -22,10 +22,10 @@
     <value>Ссылка на домашнюю страницу бренда.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Временный выбор для тестирования.</value>
+    <value>Фиктивный вариант выбора для тестирования.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Заглушка для тестирования.</value>
+    <value>Фиктивное число для тестирования.</value>
   </data>
   <data name="Allow Anonymous Agent" xml:space="preserve">
     <value>Разрешить анонимного агента</value>
@@ -34,7 +34,7 @@
     <value>Разрешить пользователю изменять никнейм</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Позволить пользователям изменять свой ник в странице управления профилем.</value>
+    <value>Позволить пользователям изменять свой никнейм на странице управления профилем.</value>
   </data>
   <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
     <value>Разрешить посетителям, которые не вошли в систему, использовать Recipe Assistant с более строгими ограничениями частоты запросов (не более 4 вопросов за 15 минут с одного IP-адреса и общий анонимный лимит для всего сайта).</value>
@@ -58,10 +58,10 @@
     <value>Отображать баннер с промоакцией Vultr на главной странице.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Временный выбор</value>
+    <value>Фиктивный выбор</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Временное число</value>
+    <value>Фиктивное число</value>
   </data>
   <data name="Embedding API Token" xml:space="preserve">
     <value>Токен API для встраивания</value>
@@ -102,7 +102,7 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Модель локализации</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Главный переключатель для семантического (векторного) поиска рецептов. При включении и настроенных зависимостях результаты поиска отображают зеленую метку «Поиск на основе ИИ (Векторная база данных)» и используют ранжирование по косинусному сходству через модель встраивания. При выключении или отсутствии зависимостей поиск тихо переключается на поиск по ключевым словам без метки. Требуется экземпляр Ollama для встраивания (или конечная точка OpenAI Chat в качестве резервного варианта) и модель встраивания.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
@@ -214,7 +214,7 @@
     <value>Название модели эмбеддинга, например bge-m3:latest. Должно быть доступно на экземпляре Embedding Ollama. Используется только для векторного поиска, а не для перевода.</value>
   </data>
   <data name="The fast interactive LLM model name used by the Recipe Assistant, e.g. aiursoft-instruct:latest. Must be available at the Recipe Agent Endpoint above." xml:space="preserve">
-    <value>Название быстрого интерактивного LLM-модели, используемой ассистентом рецептов, например, aiursoft-instruct:latest. Модель должна быть доступна на указанном выше эндпоинте агента рецептов.</value>
+    <value>Название быстрой интерактивной LLM-модели, используемой помощником по рецептам, например aiursoft-instruct:latest. Модель должна быть доступна на указанной выше конечной точке агента рецептов.</value>
   </data>
   <data name="The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide." xml:space="preserve">
     <value>Ссылка на политику конфиденциальности, отображаемая в подвале и в ИИ-ассистенте. Оставьте пустым, чтобы скрыть.</value>

@@ -25,7 +25,7 @@
     <value>Configurado</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Configurado - introduce un nuevo valor para reemplazar</value>
+    <value>Configurado - introduzca un nuevo valor para reemplazar</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Descripción</value>
@@ -64,7 +64,7 @@
     <value>Configuración del sistema</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Esta configuración está anulada por la configuración.</value>
+    <value>Este ajuste está anulado por la configuración.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Valor</value>

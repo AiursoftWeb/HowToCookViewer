@@ -25,7 +25,7 @@
     <value>Qualquer pessoa pode adicionar ou editar receitas no HowToCook livremente — basta fazer um fork do repositório no GitHub, fazer suas alterações e enviar um pull request. Sua receita estará disponível para todos!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Fechar</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>Dificuldade</value>
@@ -40,13 +40,13 @@
     <value>Nenhuma receita ainda. O job de indexação em segundo plano pode ainda estar em execução.</value>
   </data>
   <data name="Open Community Cookbook" xml:space="preserve">
-    <value>Livro de Receitas da Comunidade Aberta</value>
+    <value>Livro de Receitas Comunitário Aberto</value>
   </data>
   <data name="Random Recipe" xml:space="preserve">
     <value>Receita Aleatória</value>
   </data>
   <data name="Total {0} recipes" xml:space="preserve">
-    <value>Total {0} recipes</value>
+    <value>Total de {0} receitas</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Tentar novamente</value>

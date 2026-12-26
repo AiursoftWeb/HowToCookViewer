@@ -102,8 +102,8 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Modelo de Localização</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
-    <value>Interruptor principal para busca de receitas semântica (baseada em vetores). Quando ativado e todas as dependências estiverem configuradas, os resultados da busca exibirão um selo verde &quot;Busca baseada em IA (Banco de Dados Vetorial)&quot; e usarão classificação por similaridade cosseno por meio do modelo de incorporação. Quando desativado, ou quando as dependências estiverem ausentes, a busca retornará silenciosamente à correspondência de palavras-chave sem o selo. Requer Instância Ollama de Incorporação (ou Ponto de Extensão de Chat da OpenAI como fallback) e Modelo de Incorporação.</value>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>Interruptor principal para busca de receitas semântica (baseada em vetores). Quando ativado e todas as dependências estiverem configuradas, os resultados da busca exibirão um selo verde &quot;Busca baseada em IA (Banco de Dados Vetorial)&quot; e usarão classificação por similaridade cosseno por meio do modelo de incorporação. Quando desativado, ou quando as dependências estiverem ausentes, a busca retornará silenciosamente à correspondência de palavras-chave sem o selo. Requer Instância Ollama de Incorporação (ou Endpoint de Chat da OpenAI como fallback) e Modelo de Incorporação.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Máximo de Comentários por Dia por Usuário</value>
@@ -175,7 +175,7 @@
     <value>O nome do modelo LLM usado para tradução de receitas e extração de ingredientes, por exemplo, qwen3.5:27b-q8_0. Deve estar disponível no Endpoint de Chat OpenAI acima. Não relacionado a embedding/busca por vetores.</value>
   </data>
   <data name="The Ollama API base URL used specifically for generating recipe and query embeddings (vector search). Only the host is used — /api/embed is appended automatically. Falls back to OpenAI Chat Endpoint when empty. E.g. https://ollama.example.com" xml:space="preserve">
-    <value>A URL base da API Ollama usada especificamente para gerar embeddings de receitas e consultas (pesquisa vetorial). Apenas o host é usado — /api/embed é adicionado automaticamente. Recua para o Endpoint de Chat OpenAI quando vazio. Ex.: https://ollama.example.com</value>
+    <value>URL base da API Ollama usada especificamente para gerar embeddings de receitas e consultas (busca vetorial). Apenas o host é usado — /api/embed é anexado automaticamente. Usa o Endpoint de Chat da OpenAI como fallback quando vazio. Ex.: https://ollama.example.com</value>
   </data>
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>O endpoint da API Ollama usado especificamente para incorporação (pesquisa vetorial). Retorna ao Endpoint da API Ollama quando vazio.</value>

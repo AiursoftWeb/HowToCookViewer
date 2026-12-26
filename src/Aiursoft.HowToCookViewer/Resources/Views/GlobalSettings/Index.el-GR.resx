@@ -22,10 +22,10 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Configured" xml:space="preserve">
-    <value>Ρυθμισμένο</value>
+    <value>Διαμορφωμένο</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Ρυθμισμένο - εισάγετε μια νέα τιμή για αντικατάσταση</value>
+    <value>Διαμορφωμένο - εισαγάγετε μια νέα τιμή για αντικατάσταση</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Περιγραφή</value>
@@ -37,7 +37,7 @@
     <value>Ενεργοποιημένο</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
-    <value>Εισάγετε μυστικό</value>
+    <value>Εισαγωγή μυστικού</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Καθολικές Ρυθμίσεις</value>
@@ -61,7 +61,7 @@
     <value>Ρύθμιση</value>
   </data>
   <data name="System Configuration" xml:space="preserve">
-    <value>Σύστημα Ρυθμίσεων</value>
+    <value>Διαμόρφωση Συστήματος</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
     <value>Αυτή η ρύθμιση αντικαθίσταται από τη διαμόρφωση.</value>

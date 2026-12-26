@@ -37,7 +37,7 @@
     <value>¿Estás seguro de que deseas reiniciar la aplicación? Esta acción es irreversible y terminará todas las conexiones activas.</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>Arquitectura de CPU</value>
+    <value>Arquitectura de la CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>Núcleos de CPU</value>
@@ -46,7 +46,7 @@
     <value>Cancelar</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Cerrar</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Confirmar reinicio de la aplicación</value>
@@ -76,10 +76,10 @@
     <value>Memoria GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
-    <value>Modo de GC</value>
+    <value>Modo GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Nº de manejadores</value>
+    <value>Nº de identificadores</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Encabezado</value>
@@ -124,7 +124,7 @@
     <value>Recargando página...</value>
   </data>
   <data name="Remote IP" xml:space="preserve">
-    <value>IP remoto</value>
+    <value>IP remota</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
     <value>Puerto remoto</value>
@@ -172,7 +172,7 @@
     <value>Esto apagará la aplicación de forma controlada. Se espera que un gestor de procesos la reinicie.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Número de subprocesos</value>
+    <value>Contador de hilos</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Tiempo de actividad</value>

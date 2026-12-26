@@ -34,7 +34,7 @@
     <value>Unesite novo ime uloge</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. Roles are synchronized from an external identity provider. We strongly recommend creating new roles or groups on your OIDC provider to ensure they are managed centrally. This form will create a local-only role that exists solely within this application." xml:space="preserve">
-    <value>OpenID Connect (OIDC) je omogućen. Uloge se sinkroniziraju s vanjskim pružateljem identiteta. Usmjereno preporučujemo stvaranje novih uloga ili grupa na vašem OIDC pružatelju kako bi se osiguralo da se one upravljaju centralno. Ovaj obrazac stvorit će lokalnu ulogu koja postoji isključivo unutar ove aplikacije.</value>
+    <value>OpenID Connect (OIDC) je omogućen. Uloge se sinkroniziraju iz vanjskog pružatelja identiteta. Toplo preporučujemo da nove uloge ili grupe stvorite na svom OIDC pružatelju kako biste osigurali njihovo centralno upravljanje. Ovaj obrazac će stvoriti lokalnu ulogu koja postoji isključivo unutar ove aplikacije.</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Detalji uloge</value>

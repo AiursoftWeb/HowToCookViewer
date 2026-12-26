@@ -52,7 +52,7 @@
     <value>子資料夾</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>必須輸入{0}。</value>
+    <value>必須填寫{0}。</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>類型</value>

@@ -25,7 +25,7 @@
     <value>Foutmelding</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>Baantje-ID</value>
+    <value>Taak-ID</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Taaknaam</value>

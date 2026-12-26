@@ -28,7 +28,7 @@
     <value>頭像檔案無效。請重新上傳。</value>
   </data>
   <data name="The avatar file is required." xml:space="preserve">
-    <value>頭像檔案係必須嘅。</value>
+    <value>頭像檔案是必需的。</value>
   </data>
   <data name="The name is required." xml:space="preserve">
     <value>必須提供名稱。</value>

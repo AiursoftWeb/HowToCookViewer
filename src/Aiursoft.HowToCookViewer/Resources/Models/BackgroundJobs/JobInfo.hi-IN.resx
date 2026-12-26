@@ -19,16 +19,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Completed at" xml:space="preserve">
-    <value>पूर्ण हुआ पर</value>
+    <value>पूर्ण होने का समय</value>
   </data>
   <data name="Error message" xml:space="preserve">
     <value>त्रुटि संदेश</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>नौकरी आईडी</value>
+    <value>जॉब आईडी</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>नौकरी का नाम</value>
+    <value>जॉब का नाम</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>कतार का नाम</value>

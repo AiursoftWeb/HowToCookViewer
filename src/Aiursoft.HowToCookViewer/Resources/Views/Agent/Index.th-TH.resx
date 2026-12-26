@@ -52,7 +52,7 @@
     <value>กด Enter เพื่อส่ง และ Shift+Enter เพื่อขึ้นบรรทัดใหม่</value>
   </data>
   <data name="Query" xml:space="preserve">
-    <value>Query</value>
+    <value>คำค้นหา</value>
   </data>
   <data name="Question" xml:space="preserve">
     <value>คำถาม</value>
@@ -61,10 +61,10 @@
     <value>พร้อมสำหรับคำถามเพิ่มเติมแล้ว</value>
   </data>
   <data name="Recipe search completed" xml:space="preserve">
-    <value>การค้นหาคำสั่งเสร็จสมบูรณ์</value>
+    <value>ค้นหาสูตรอาหารเสร็จสมบูรณ์</value>
   </data>
   <data name="Recipe search could not be completed" xml:space="preserve">
-    <value>การค้นหาคำสั่งทำอาหารไม่เสร็จสมบูรณ์</value>
+    <value>ไม่สามารถค้นหาสูตรอาหารให้เสร็จสมบูรณ์ได้</value>
   </data>
   <data name="Recipe search is waiting for approval" xml:space="preserve">
     <value>การค้นหาสูตรอาหารกำลังรอการอนุมัติ</value>

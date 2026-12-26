@@ -43,7 +43,7 @@
     <value>디저트</value>
   </data>
   <data name="Difficulty {0} Stars" xml:space="preserve">
-    <value>난이도 {0} 스타</value>
+    <value>난이도 별 {0}개</value>
   </data>
   <data name="Drinks" xml:space="preserve">
     <value>음료</value>
@@ -64,10 +64,10 @@
     <value>댓글 가장 적은 순</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>마지막으로 좋아요받은 순</value>
+    <value>즐겨찾기 적은 순</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>좋아하는 사람 least</value>
+    <value>좋아요 적은 순</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
     <value>칼로리 최저순</value>
@@ -76,7 +76,7 @@
     <value>고기 요리</value>
   </data>
   <data name="Most Commented" xml:space="preserve">
-    <value>댓글最多的</value>
+    <value>댓글 많은 순</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
     <value>가장 많이 찜한</value>
@@ -85,7 +85,7 @@
     <value>인기순</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
-    <value>반제품</value>
+    <value>반가공식품</value>
   </data>
   <data name="Soups" xml:space="preserve">
     <value>수프</value>

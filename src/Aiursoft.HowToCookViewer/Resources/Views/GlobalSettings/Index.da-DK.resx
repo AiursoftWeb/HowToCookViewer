@@ -37,13 +37,13 @@
     <value>Aktiveret</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
-    <value>Indtast hemmelig værdi</value>
+    <value>Indtast hemmelig nøgle</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Globale indstillinger</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Administrer globale programindstillinger. Konfigurationsgenoverskrivelser er skrivebeskyttet.</value>
+    <value>Administrer globale programindstillinger. Konfigurationstilsidesættelser er skrivebeskyttede.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Ikke konfigureret</value>

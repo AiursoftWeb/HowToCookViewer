@@ -40,13 +40,13 @@
     <value>Arquitetura da CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Núcleos da CPU</value>
+    <value>Núcleos de CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Fechar</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Confirmar Reinicialização do Aplicativo</value>
@@ -73,10 +73,10 @@
     <value>Ambiente</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>Memória GC</value>
+    <value>Memória do GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
-    <value>Modo do GC</value>
+    <value>Modo GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
     <value>Contagem de Handles</value>

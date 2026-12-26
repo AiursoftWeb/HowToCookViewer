@@ -37,7 +37,7 @@
     <value>啟用</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
-    <value>輸入金鑰</value>
+    <value>輸入密鑰</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
     <value>全域設定</value>

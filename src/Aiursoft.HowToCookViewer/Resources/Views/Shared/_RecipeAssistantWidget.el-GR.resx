@@ -34,7 +34,7 @@
     <value>Ρωτήστε για αυτή τη συνταγή ή οποιοδήποτε πιάτο…</value>
   </data>
   <data name="Automated AI assistant — answers may be inaccurate. Verify important details in the sources." xml:space="preserve">
-    <value>Αυτόματο βοηθητικό Τεχνητής Νοημοσύνης — οι απαντήσεις μπορεί να είναι ακριβείς. Επαληθεύστε τα σημαντικά στοιχεία στις πηγές.</value>
+    <value>Αυτοματοποιημένος βοηθός Τεχνητής Νοημοσύνης — οι απαντήσεις ενδέχεται να είναι ανακριβείς. Επαληθεύστε τις σημαντικές λεπτομέρειες στις πηγές.</value>
   </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
     <value>Εύρυνση αναζήτησης σε συνταγές…</value>
@@ -61,10 +61,10 @@
     <value>Γεια σου! Ρώτα με οτιδήποτε για μαγειρική.</value>
   </data>
   <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
-    <value>Ξέρω ποια συνταγή görüntülüyorsunuz και μπορώ να αναζητήσω υλικά, βήματα και συμβουλές μαγειρέματος σε όλο το HowToCook με επαληθευμένες αναφορές.</value>
+    <value>Γνωρίζω ποια συνταγή προβάλλετε και μπορώ να αναζητήσω υλικά, βήματα και συμβουλές μαγειρικής σε όλο το HowToCook με επαληθευμένες αναφορές.</value>
   </data>
   <data name="I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer." xml:space="preserve">
-    <value>Αναζητώ σε εγχειριδια συνταγών, υλικά και συμβουλές μαγειρικής και προσθέτω κλικάρσιμες αναφορές σε συνταγές σε κάθε απάντηση.</value>
+    <value>Αναζητώ στις ευρετηριασμένες συνταγές, τα υλικά και τις συμβουλές μαγειρικής και επισυνάπτω συνδέσμους αναφοράς συνταγών σε κάθε απάντηση.</value>
   </data>
   <data name="Minimize assistant" xml:space="preserve">
     <value>Ελαχιστοποίηση βοηθού</value>
@@ -148,10 +148,10 @@
     <value>Τι μπορώ να μαγειρέψω με ντομάτες και αυγά;</value>
   </data>
   <data name="What tips or common mistakes should I watch out for in this dish?" xml:space="preserve">
-    <value>Ποια συμβουλές ή συνηθισμένα λάθη πρέπει να προσέξω σε αυτό το πιάτο;</value>
+    <value>Ποιες συμβουλές ή συνηθισμένα λάθη πρέπει να προσέξω σε αυτό το πιάτο;</value>
   </data>
   <data name="turns" xml:space="preserve">
-    <value>στροφές</value>
+    <value>γύροι</value>
   </data>
 
 </root>

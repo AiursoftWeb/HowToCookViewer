@@ -31,7 +31,7 @@
     <value>Cancelar</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Fechar</value>
   </data>
   <data name="Creation Time" xml:space="preserve">
     <value>Data de Criação</value>
@@ -52,7 +52,7 @@
     <value>Esta ação é irreversível. Você está prestes a excluir permanentemente o seguinte usuário e todos os seus dados associados:</value>
   </data>
   <data name="This user account is managed by an OpenID Connect (OIDC) provider. Deleting the user here will only remove their access and data from this application. The account will still exist on your OIDC provider and may reappear after the next sync or if the user logs in again. To permanently delete this user, you must remove them from your OIDC provider." xml:space="preserve">
-    <value>Esta conta de usuário é gerenciada por um provedor OpenID Connect (OIDC). Excluir o usuário aqui removerá apenas o acesso e os dados dele deste aplicativo. A conta ainda existirá no seu provedor OIDC e poderá reaparecer após a próxima sincronização ou se o usuário fazer login novamente. Para excluir este usuário permanentemente, você deve removê-lo do seu provedor OIDC.</value>
+    <value>Esta conta de usuário é gerenciada por um provedor OpenID Connect (OIDC). Excluir o usuário aqui removerá apenas o acesso e os dados dele deste aplicativo. A conta ainda existirá no seu provedor OIDC e poderá reaparecer após a próxima sincronização ou se o usuário fizer login novamente. Para excluir este usuário permanentemente, você deve removê-lo do seu provedor OIDC.</value>
   </data>
   <data name="User" xml:space="preserve">
     <value>Usuário</value>

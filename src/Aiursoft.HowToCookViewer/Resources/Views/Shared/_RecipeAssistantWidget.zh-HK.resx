@@ -19,19 +19,19 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Analyzing your question…" xml:space="preserve">
-    <value>正在分析你嘅問題…</value>
+    <value>正在分析您的問題…</value>
   </data>
   <data name="Ask Cooking Assistant" xml:space="preserve">
-    <value>問吓煮食助手</value>
+    <value>詢問烹飪助理</value>
   </data>
   <data name="Ask a question about recipes or cooking" xml:space="preserve">
     <value>就食譜或烹飪提出問題</value>
   </data>
   <data name="Ask about any recipe, ingredient, or cooking tip…" xml:space="preserve">
-    <value>問吓任何食譜、食材或者烹飪貼士…</value>
+    <value>詢問任何食譜、食材或烹飪貼士…</value>
   </data>
   <data name="Ask about this recipe or any dish…" xml:space="preserve">
-    <value>查詢呢個食譜或任何菜式…</value>
+    <value>查詢此食譜或任何菜式…</value>
   </data>
   <data name="Automated AI assistant — answers may be inaccurate. Verify important details in the sources." xml:space="preserve">
     <value>自動AI助手 — 答案可能不準確。請在來源中核實重要詳情。</value>
@@ -49,7 +49,7 @@
     <value>目前</value>
   </data>
   <data name="Find similar dishes I can cook" xml:space="preserve">
-    <value>搵啲我可以煮嘅類似菜式</value>
+    <value>尋找我可以烹調的類似菜式</value>
   </data>
   <data name="Generating…" xml:space="preserve">
     <value>生成中…</value>
@@ -61,7 +61,7 @@
     <value>你好！關於烹飪，你可以問我任何問題。</value>
   </data>
   <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
-    <value>我知你而家睇緊邊個食譜，可以喺 HowToCook 入面幫你搵食材、步驟同煮食貼士，並附有經核實嘅參考資料。</value>
+    <value>我了解您正在瀏覽的食譜，可在 HowToCook 中為您查找食材、步驟及烹飪貼士，並附有經核實的參考資料。</value>
   </data>
   <data name="I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer." xml:space="preserve">
     <value>我會搜尋已建索引的食譜、食材及烹飪技巧，並在每個回答中附上可點擊的食譜參考。</value>
@@ -124,16 +124,16 @@
     <value>已停止生成。</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>正在停止目前嘅回應…</value>
+    <value>正在停止目前的回應…</value>
   </data>
   <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
-    <value>總結呢個食譜嘅主要食材同步驟</value>
+    <value>總結此食譜的主要食材與步驟</value>
   </data>
   <data name="The request could not be completed. Please try again." xml:space="preserve">
     <value>請求無法完成。請再試一次。</value>
   </data>
   <data name="This conversation expired. Start a new conversation to continue." xml:space="preserve">
-    <value>呢個對話已經過期。開始新對話繼續。</value>
+    <value>此對話已過期。請開始新對話以繼續。</value>
   </data>
   <data name="Understanding your question with this recipe…" xml:space="preserve">
     <value>正在根據此食譜理解你的問題…</value>
@@ -145,10 +145,10 @@
     <value>最多顯示5個近期對話</value>
   </data>
   <data name="What can I cook with tomatoes and eggs?" xml:space="preserve">
-    <value>番茄同雞蛋可以煮咩食？</value>
+    <value>番茄與雞蛋可以烹調甚麼菜式？</value>
   </data>
   <data name="What tips or common mistakes should I watch out for in this dish?" xml:space="preserve">
-    <value>做呢道菜，有咩技巧或者常見錯誤要留意？</value>
+    <value>烹調這道菜有哪些技巧或常見錯誤需要注意？</value>
   </data>
   <data name="turns" xml:space="preserve">
     <value>回合</value>

@@ -55,7 +55,7 @@
     <value>監控及管理背景工作佇列。可手動觸發任何已註冊的工作，或讓排程器自動執行。</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>從無執行</value>
+    <value>從未執行</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>新增工作 A</value>

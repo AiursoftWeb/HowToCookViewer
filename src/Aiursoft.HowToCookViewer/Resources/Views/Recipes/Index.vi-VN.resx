@@ -25,7 +25,7 @@
     <value>Bất kỳ ai cũng có thể tự do thêm hoặc chỉnh sửa công thức trong HowToCook — chỉ cần fork kho lưu trữ trên GitHub, thực hiện thay đổi và gửi pull request. Công thức của bạn sẽ được mọi người sử dụng!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Đóng</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>Độ khó</value>
@@ -46,7 +46,7 @@
     <value>Công thức ngẫu nhiên</value>
   </data>
   <data name="Total {0} recipes" xml:space="preserve">
-    <value>Total {0} recipes</value>
+    <value>Tổng cộng {0} công thức</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Thử lại</value>

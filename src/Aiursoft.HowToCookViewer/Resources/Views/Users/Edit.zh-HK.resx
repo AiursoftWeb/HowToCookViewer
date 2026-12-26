@@ -49,7 +49,7 @@
     <value>如不想更改密碼，請留空。</value>
   </data>
   <data name="Modify user details or manage their assigned roles below." xml:space="preserve">
-    <value>修改用戶詳細資料或管理其分配嘅角色如下。</value>
+    <value>請在下方修改用戶詳細資料或管理其分配的角色。</value>
   </data>
   <data name="New Password" xml:space="preserve">
     <value>新密碼</value>

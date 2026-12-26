@@ -25,7 +25,7 @@
     <value>Neuspješno</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Na čekanju</value>
+    <value>Očekuje se</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>Obrada</value>

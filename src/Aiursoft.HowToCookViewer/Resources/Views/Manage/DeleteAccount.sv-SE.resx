@@ -34,19 +34,19 @@
     <value>Avbryt</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Farozon</value>
+    <value>Farlig zon</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Ta bort konto</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Ta bort kontodata</value>
+    <value>Radera kontodata</value>
   </data>
   <data name="This action is irreversible. Everything associated with your account will be permanently removed:" xml:space="preserve">
     <value>Den här åtgärden är oåterkallelig. Allt som är kopplat till ditt konto kommer att tas bort permanent:</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Ja, radera mitt konto</value>
+    <value>Ja, ta bort mitt konto</value>
   </data>
   <data name="You will be signed out immediately and redirected to the home page." xml:space="preserve">
     <value>Du loggas ut direkt och omdirigeras till startsidan.</value>

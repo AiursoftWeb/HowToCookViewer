@@ -64,7 +64,7 @@
     <value>Nouveau travail B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>Aucun job de fond n&apos;est enregistré. Ajoutez des jobs en utilisant services.AddBackgroundJob&lt;TJob&gt;() dans Startup.cs.</value>
+    <value>Aucune tâche en arrière-plan n'est enregistrée. Ajoutez des tâches en utilisant services.AddBackgroundJob&lt;TJob&gt;() dans Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>Aucune tâche</value>

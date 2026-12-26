@@ -37,10 +37,10 @@
     <value>Jos uskot, että sinun tulisi päästä käyttämään palvelua, ota yhteyttä järjestelmänvalvojaasi. Tai yritä kirjautua ulos ja kirjautua uudelleen sisään.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Tarkista URL-osoite ja yritä uudelleen. Jos katsoo, että tämä on palvelinvirhe, ota yhteyttä tukipalveluun.</value>
+    <value>Tarkista URL-osoite ja yritä uudelleen. Jos uskot, että tämä on palvelinvirhe, ota yhteyttä tukipalveluun.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Tarkista pyyntösi ja yritä uudelleen. Jos katsoo, että tämä on palvelinvirhe, ota yhteyttä tukipalveluun.</value>
+    <value>Tarkista pyyntösi ja yritä uudelleen. Jos uskot, että tämä on palvelinvirhe, ota yhteyttä tukipalveluun.</value>
   </data>
   <data name="Please contact the administrator for help." xml:space="preserve">
     <value>Ota yhteyttä ylläpitäjään saadaksesi apua.</value>
@@ -55,7 +55,7 @@
     <value>Anteeksi, sinulla ei ole tarvittavia käyttöoikeuksia tämän sivun käyttöön.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
-    <value>Sivua, jonka etsit, voi olla poistettu, sen nimi voi olla muutettu tai se voi olla väliaikaisesti ei käytettävissä.</value>
+    <value>Etsimäsi sivu on saatettu poistaa, sen nimi on saatettu muuttaa tai se on väliaikaisesti poissa käytöstä.</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Yritä uudelleen</value>
@@ -64,7 +64,7 @@
     <value>Olemme pahoillamme, jotain meni vikaan pyyntöäsi käsiteltäessä.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>Selaintasi lähetti pyynnön, jonka tämä palvelin ei voinut ymmärtää.</value>
+    <value>Selaimesi lähetti pyynnön, jota tämä palvelin ei voinut ymmärtää.</value>
   </data>
 
 </root>

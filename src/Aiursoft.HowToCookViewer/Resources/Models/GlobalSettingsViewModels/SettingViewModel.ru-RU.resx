@@ -52,7 +52,7 @@
     <value>Подпапка</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Поле «{0}» обязательно для заполнения.</value>
+    <value>{0} обязательно.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Тип</value>

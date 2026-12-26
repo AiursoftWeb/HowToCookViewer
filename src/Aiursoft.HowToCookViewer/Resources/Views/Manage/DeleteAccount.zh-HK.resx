@@ -46,7 +46,7 @@
     <value>此操作不可逆。與您帳戶相關的所有內容將被永久刪除：</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>確認，刪除我的帳戶</value>
+    <value>確認刪除帳號</value>
   </data>
   <data name="You will be signed out immediately and redirected to the home page." xml:space="preserve">
     <value>您將立即登出並轉至主頁。</value>

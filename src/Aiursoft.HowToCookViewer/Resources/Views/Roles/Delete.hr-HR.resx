@@ -34,13 +34,13 @@
     <value>Ova radnja je nepovratna. Upravo ćete trajno izbrisati sljedeću ulogu:</value>
   </data>
   <data name="This role is managed by an OpenID Connect (OIDC) provider. Deleting the role here will only remove it from this application. The role will still exist on your OIDC provider and may reappear after the next sync or if the user logs in again. To permanently delete this role, you must remove them from your OIDC provider." xml:space="preserve">
-    <value>Ova uloga upravlja se putem OpenID Connect (OIDC) pružatelja. Brisanje uloge ovdje uklonit će je samo iz ove aplikacije. Uloga će i dalje postojati na vašem OIDC pružatelju i može se ponovno pojaviti nakon sljedeće sinkronizacije ili ako se korisnik ponovno prijavi. Za trajno brisanje ove uloge, morate je ukloniti s vašeg OIDC pružatelja.</value>
+    <value>Ova uloga upravljana je od strane OpenID Connect (OIDC) pružatelja. Brisanje uloge ovdje uklonit će je samo iz ove aplikacije. Uloga će i dalje postojati na vašem OIDC pružatelju i može se ponovno pojaviti nakon sljedeće sinkronizacije ili ako se korisnik ponovno prijavi. Da biste trajno izbrisali ovu ulogu, morate je ukloniti sa svog OIDC pružatelja.</value>
   </data>
   <data name="Warning!" xml:space="preserve">
     <value>Upozorenje!</value>
   </data>
   <data name="Yes, delete this role" xml:space="preserve">
-    <value>Da, obriši ovu ulogu</value>
+    <value>Da, obrišite ovu ulogu</value>
   </data>
 
 </root>

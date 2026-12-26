@@ -22,7 +22,7 @@
     <value>Înapoi la listă</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Închide</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>Creează</value>
@@ -55,7 +55,7 @@
     <value>Introduceți numele de utilizator</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. User accounts are synchronized from an external identity provider. We strongly recommend creating new users on your OIDC provider to ensure they are managed centrally. This form will create a local-only account that exists solely within this application." xml:space="preserve">
-    <value>OpenID Connect (OIDC) este activat. Conturile de utilizator sunt sincronizate de la un furnizor extern de identitate. Recomandăm cu tărie crearea de utilizatori noi pe furnizorul dvs. OIDC pentru a vă asigura că acestea sunt gestionate central. Acest formular va crea un cont doar local, care există doar în cadrul acestei aplicații.</value>
+    <value>OpenID Connect (OIDC) este activat. Conturile de utilizator sunt sincronizate de la un furnizor extern de identitate. Recomandăm cu tărie crearea de utilizatori noi pe furnizorul dvs. OIDC pentru a vă asigura că aceștia sunt gestionați central. Acest formular va crea un cont doar local, care există doar în cadrul acestei aplicații.</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Parolă</value>

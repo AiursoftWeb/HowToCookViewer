@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="(no role assigned)" xml:space="preserve">
-    <value>(uloga nije dodijeljena)</value>
+    <value>(nije dodijeljena uloga)</value>
   </data>
   <data name="A list of all user accounts registered in the system." xml:space="preserve">
     <value>Popis svih korisničkih računa registriranih u sustavu.</value>
   </data>
   <data name="Actions" xml:space="preserve">
-    <value>Akcije</value>
+    <value>Radnje</value>
   </data>
   <data name="All Users" xml:space="preserve">
     <value>Svi korisnici</value>

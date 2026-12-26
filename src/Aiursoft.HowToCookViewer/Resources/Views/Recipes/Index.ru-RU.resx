@@ -25,7 +25,7 @@
     <value>Любой человек может свободно добавлять и редактировать рецепты в HowToCook — просто сделайте форк репозитория на GitHub, внесите изменения и отправьте pull request. Ваш рецепт станет доступен всем!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Закрыть</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>Сложность</value>
@@ -46,10 +46,10 @@
     <value>Случайный рецепт</value>
   </data>
   <data name="Total {0} recipes" xml:space="preserve">
-    <value>Total {0} recipes</value>
+    <value>Всего рецептов: {0}</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>Попробовать ещё раз</value>
+    <value>Попробовать снова</value>
   </data>
 
 </root>

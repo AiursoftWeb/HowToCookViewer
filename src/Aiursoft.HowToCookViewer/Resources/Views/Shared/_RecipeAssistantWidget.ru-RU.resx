@@ -88,7 +88,7 @@
     <value>Недавние разговоры</value>
   </data>
   <data name="Recipe &amp; cooking companion" xml:space="preserve">
-    <value>Спутник рецептов и готовки</value>
+    <value>Помощник по рецептам и кулинарии</value>
   </data>
   <data name="Recommend an easy beginner-friendly dinner recipe" xml:space="preserve">
     <value>Предложите простой рецепт ужина для начинающих</value>
@@ -133,7 +133,7 @@
     <value>Не удалось выполнить запрос. Повторите попытку.</value>
   </data>
   <data name="This conversation expired. Start a new conversation to continue." xml:space="preserve">
-    <value>Этот разговор истёк. Начните новый разговор, чтобы продолжить.</value>
+    <value>Срок действия этого диалога истёк. Начните новый диалог, чтобы продолжить.</value>
   </data>
   <data name="Understanding your question with this recipe…" xml:space="preserve">
     <value>Понимаю ваш вопрос по этому рецепту…</value>

@@ -31,7 +31,7 @@
     <value>Sähköposti</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Yksikään rooli ei ole tätä käyttöoikeutta.</value>
+    <value>Yhdelläkään roolilla ei ole tätä käyttöoikeutta.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>Kenelläkään käyttäjällä ei ole tätä oikeutta.</value>

@@ -31,7 +31,7 @@
     <value>Annulleret</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Opretter testjob i forskellige køer (15-30 sek. sove, 10 % fejlrate). Job i forskellige køer køres parallelt.</value>
+    <value>Opretter testjob i forskellige køer (15–30 sek. pause, 10 % fejlrate). Job i forskellige køer køres parallelt.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Mislykket</value>
@@ -52,7 +52,7 @@
     <value>Overvåg og administrer baggrundsjob-køer og deres udførelsesstatus.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Overvåg og administrer køer til baggrundsupgaver. Udløs enhver registreret opgave manuelt, eller lad planlæggeren køre den automatisk.</value>
+    <value>Overvåg og administrer køer til baggrundsopgaver. Udløs enhver registreret opgave manuelt, eller lad planlæggeren køre den automatisk.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Aldrig udført</value>
@@ -82,7 +82,7 @@
     <value>Kø</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Kønsnavn</value>
+    <value>Kønavn</value>
   </data>
   <data name="Queued At" xml:space="preserve">
     <value>Indsat kl.</value>

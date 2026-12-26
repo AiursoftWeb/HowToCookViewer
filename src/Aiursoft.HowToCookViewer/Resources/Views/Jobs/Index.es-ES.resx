@@ -31,7 +31,7 @@
     <value>Cancelado</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Crea trabajos de prueba en colas diferentes (dormir entre 15-30s, tasa de fallo del 10%). Los trabajos en colas diferentes se ejecutan en paralelo.</value>
+    <value>Crea trabajos de prueba en colas diferentes (pausa de 15-30 s, tasa de fallo del 10 %). Los trabajos en colas diferentes se ejecutan en paralelo.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Fallido</value>
@@ -64,7 +64,7 @@
     <value>Nuevo trabajo B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>No hay trabajos de fondo registrados. Añada trabajos usando services.AddBackgroundJob&lt;TJob&gt;() en Startup.cs.</value>
+    <value>No hay trabajos en segundo plano registrados. Añada trabajos usando services.AddBackgroundJob&lt;TJob&gt;() en Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>Sin trabajos</value>

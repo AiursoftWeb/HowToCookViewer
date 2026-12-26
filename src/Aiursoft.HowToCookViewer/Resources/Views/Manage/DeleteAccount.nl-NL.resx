@@ -34,13 +34,13 @@
     <value>Annuleren</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Gevaarzone</value>
+    <value>Gevarenzone</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Account verwijderen</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Accountgegevens verwijderen</value>
+    <value>Gegevens account verwijderen</value>
   </data>
   <data name="This action is irreversible. Everything associated with your account will be permanently removed:" xml:space="preserve">
     <value>Deze actie is onomkeerbaar. Alles wat met uw account verband houdt, wordt permanent verwijderd:</value>

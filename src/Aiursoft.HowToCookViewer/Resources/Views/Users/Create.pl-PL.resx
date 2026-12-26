@@ -22,7 +22,7 @@
     <value>Powrót do listy</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Zamknij</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>Utwórz</value>
@@ -55,7 +55,7 @@
     <value>Wprowadź nazwę użytkownika</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. User accounts are synchronized from an external identity provider. We strongly recommend creating new users on your OIDC provider to ensure they are managed centrally. This form will create a local-only account that exists solely within this application." xml:space="preserve">
-    <value>Włączono OpenID Connect (OIDC). Konta użytkowników są synchronizowane z zewnętrznego dostawcy tożsamości. Zdecydowanie zalecamy tworzenie nowych użytkowników w swoim dostawcy OIDC, aby zapewnić ich centralne zarządzanie. Ten formularz utworzy konto lokalne, które istnieje wyłącznie w obrębie tej aplikacji.</value>
+    <value>Włączono OpenID Connect (OIDC). Konta użytkowników są synchronizowane z zewnętrznego dostawcy tożsamości. Zdecydowanie zalecamy tworzenie nowych użytkowników u swojego dostawcy OIDC, aby zapewnić ich centralne zarządzanie. Ten formularz utworzy konto lokalne, które istnieje wyłącznie w obrębie tej aplikacji.</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Hasło</value>

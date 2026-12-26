@@ -52,7 +52,7 @@
     <value>儲存變更</value>
   </data>
   <data name="This role is synchronized from an OpenID Connect (OIDC) provider. Any modifications made here (e.g., to the name) may cause conflicts during the next data sync. For permanent changes, please update the role directly on your OIDC provider." xml:space="preserve">
-    <value>此角色係由 OpenID Connect (OIDC) 供應商同步。喺度進行任何修改（例如改名）可能會導致下次數據同步時出現衝突。如需要永久更改，請直接喺你嘅 OIDC 供應商度更新角色。</value>
+    <value>此角色是由 OpenID Connect (OIDC) 供應商同步而來。在此進行任何修改（例如更改名稱）可能會導致下次數據同步時出現衝突。如需永久更改，請直接在您的 OIDC 供應商上更新角色。</value>
   </data>
   <data name="Warning!" xml:space="preserve">
     <value>警告！</value>

@@ -31,7 +31,7 @@
     <value>คำอธิบาย</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>มีการกำหนดค่าแล้ว</value>
+    <value>ตั้งค่าแล้ว</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>ถูกกำหนดค่าโดยไฟล์ config</value>
@@ -52,7 +52,7 @@
     <value>โฟลเดอร์ย่อย</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>ต้องระบุ{0}</value>
+    <value>{0} เป็นข้อมูลบังคับ</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>ประเภท</value>

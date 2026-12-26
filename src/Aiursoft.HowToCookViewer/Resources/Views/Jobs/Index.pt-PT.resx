@@ -49,7 +49,7 @@
     <value>Última execução</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Monitorize e gere filas de trabalhos em segundo plano e o seu estado de execução.</value>
+    <value>Monitorize e gira filas de trabalhos em segundo plano e o seu estado de execução.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
     <value>Monitorizar e gerir filas de trabalhos em segundo plano. Acionar manualmente qualquer trabalho registado ou deixar que o programador o execute automaticamente.</value>

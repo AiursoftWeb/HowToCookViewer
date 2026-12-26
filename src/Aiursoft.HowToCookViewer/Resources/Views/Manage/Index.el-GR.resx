@@ -37,7 +37,7 @@
     <value>Αλλαγή του προφίλ σας</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Κλείσιμο</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>Ζώνη Κινδύνου</value>
@@ -64,7 +64,7 @@
     <value>Δεν μπορείτε να αλλάξετε τον κωδικό πρόσβασής σας, επειδή η τοπική πιστοποίηση είναι απενεργοποιημένη. Παρακαλούμε επεξεργαστείτε το προφίλ σας από τον πάροχο ταυτοποίησης.</value>
   </data>
   <data name="auth provider" xml:space="preserve">
-    <value>παροχέας ταυτοποίησης</value>
+    <value>πάροχο ταυτοποίησης</value>
   </data>
 
 </root>

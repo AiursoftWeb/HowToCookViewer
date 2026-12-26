@@ -40,13 +40,13 @@
     <value>สถาปัตยกรรมซีพียู</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>จำนวนแกนซีพียู</value>
+    <value>จำนวนคอร์ซีพียู</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>ปิด</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>ยืนยันการเริ่มต้นแอปพลิเคชันใหม่</value>
@@ -103,7 +103,7 @@
     <value>วิธีการ</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>การย้ายถิ่นฐาน</value>
+    <value>การย้ายฐานข้อมูล</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>เส้นทาง</value>
@@ -112,7 +112,7 @@
     <value>รอดำเนินการ: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
-    <value>สถาปัตยกรรมกระบวนการทำงาน</value>
+    <value>สถาปัตยกรรมของกระบวนการ</value>
   </data>
   <data name="Property" xml:space="preserve">
     <value>คุณสมบัติ</value>
@@ -175,7 +175,7 @@
     <value>จำนวนเธรด</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>เวลาทำงาน</value>
+    <value>เวลาทำงานต่อเนื่อง</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>ชื่อผู้ใช้</value>

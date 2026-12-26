@@ -28,7 +28,7 @@
     <value>Valmis ratkaisu käyttäjätunnistukseen ja profiilin hallintaan heti käyttöönoton yhteydessä.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Täydellinen ratkaisu käyttäjäauthentikaatioon ja profiilin hallintaan.</value>
+    <value>Täydellinen ratkaisu käyttäjätunnistukseen ja profiilin hallintaan.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>Täysin responsiivinen ulkoasu, joka näyttää erinomaiselta sekä työpöytä- että mobiililaitteilla.</value>
@@ -115,7 +115,7 @@
     <value>Automaattisesti synkronoi OpenID-roolit. Yhdenmukainen sääntöhallinta.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Taustakäyttöön prosessointi</value>
+    <value>Taustatehtävien käsittely</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Aloittelijalle ystävällinen</value>
@@ -136,7 +136,7 @@
     <value>Selaa yhteisön eniten arvostamia reseptejä.</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>Rakenna kerran, suorita missä tahansa. Täysin säiliöön paketoidu arkkitehtuuri.</value>
+    <value>Rakenna kerran, suorita missä tahansa. Täysin kontitettu arkkitehtuuri.</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>Rakenna seuraava suuri juttusi,</value>
@@ -148,7 +148,7 @@
     <value>Luotu Aiursoft Template -työkalulla</value>
   </data>
   <data name="Built with enterprise-grade yet easy-to-learn native C#." xml:space="preserve">
-    <value>Rakennettu yritystason, mutta helppokäyttöisen, luonnollisen C#-kielellä.</value>
+    <value>Rakennettu yritystason, mutta helposti opittavalla natiivilla C#-kielellä.</value>
   </data>
   <data name="Built-in" xml:space="preserve">
     <value>Sisäänrakennettu</value>
@@ -169,13 +169,13 @@
     <value>Peruuta</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Sulje</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Sisältää Docker-tukea yksinkertaistettuja ja yhdenmukaisia käyttöönottoja varten.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
-    <value>Tukee täysin Docker-ympäristöä, mikä helpottaa, tehostaa ja luotettavistaa käyttöönottoa.</value>
+    <value>Sisältää täyden Docker-tuen yksinkertaistettuja, johdonmukaisia ja luotettavia käyttöönottoja varten.</value>
   </data>
   <data name="Comes with strict unit tests, making test-driven development easy." xml:space="preserve">
     <value>Sisältää tiukat yksikkötestit, mikä tekee testiin perustuvan kehityksen helpoksi.</value>
@@ -259,7 +259,7 @@
     <value>DevOps-ystävällinen</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Kehitä vain UTC:lla, kunnes järjestelmä muuntaa ja näyttää päivämäärät käyttäjän paikalliseen aikavyöhön automaattisesti.</value>
+    <value>Kehitä yksinomaan UTC-ajassa, samalla kun järjestelmä muuntaa ja näyttää päivämäärät automaattisesti käyttäjän paikallisella aikavyöhykkeellä.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Kehittäjäkokemus</value>
@@ -274,7 +274,7 @@
     <value>Dockeröity käyttöönottoa varten</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Docker-keittävä helppokäyttöinen käyttöönotto</value>
+    <value>Docker-kontitettu helppoa käyttöönottoa varten</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynaaminen navigointipalkki</value>
@@ -373,7 +373,7 @@
     <value>Täysin avoimen lähdekoodin</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
-    <value>Koko pinnoite avoimen lähdekoodin. Täysin ilmaista ohjelmistoa, ei maksullisia ominaisuuksia. Rakennettu täysin avoimien standardeiden pohjalta.</value>
+    <value>Koko pino avoimen lähdekoodin. Täysin vapaata ohjelmistoa, ei maksullisia ominaisuuksia. Rakennettu täysin avoimien standardien pohjalta.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
     <value>Täysin offline</value>
@@ -400,7 +400,7 @@
     <value>Kansainvälinen skaala</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Mene globaaliin ilman lisäpainauteen.</value>
+    <value>Laajene kansainvälisesti ilman ylimääräistä vaivaa.</value>
   </data>
   <data name="Go to Vultr" xml:space="preserve">
     <value>Mene Vultriin</value>
@@ -412,7 +412,7 @@
     <value>Käsittele toistuvia tehtäviä, kuten siivouksen ja synkronoinnin, laajalla käyttöliittymällä suoritushistorian ja lokien seurantaan.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>Käytännön opetusohjelmat tietotekniikan opiskelijavalmistukselle.</value>
+    <value>Käytännön oppaat, jotka sopivat tietotekniikan harjoittelijoille.</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>Käsin kirjoitettu perustuen Policies-käytäntöihin</value>
@@ -442,7 +442,7 @@
     <value>HowToCookin infrastruktuuri on isännöity Vultrissa.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Loin Aiursoft Template, koska olin väsynyt asentamaan samoja Auth-, Log- ja CI/CD-pipelineja jokaiseen uuteen yritysprojektiin. Tämä ei ole vain malli; se on tiivistettyä parasta käytäntöä vuosien ajan korkean suorituskyvyn tuotantoympäristöissä. Se mahdollistaa tiimini sivuuttamaan tylsän asennuksen ja siirtyä suoraan liiketoimintalogiikkaan.</value>
+    <value>Loin Aiursoft Templaten, koska olin kyllästynyt määrittämään samat Auth-, Log- ja CI/CD-putket jokaiselle uudelle yritysprojektille. Tämä ei ole vain malli; se on kiteytettyjä parhaita käytäntöjä vuosien korkean samanaikaisuuden tuotantoympäristöistä. Sen ansiosta tiimini voi ohittaa tylsän asennuksen ja siirtyä suoraan liiketoimintalogiikkaan.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE-tuki</value>
@@ -511,7 +511,7 @@
     <value>Monen aikavyöhykkeen käsittely</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Useita tietokantapalvelintukea</value>
+    <value>Useiden tietokantapalveluntarjoajien tuki</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Usean tietokannan tuki</value>
@@ -541,7 +541,7 @@
     <value>Vaatii Medialibraryn</value>
   </data>
   <data name="Needs Passport or similar" xml:space="preserve">
-    <value>Vaatii Passportsia tai vastaavaa</value>
+    <value>Vaatii Passportin tai vastaavan</value>
   </data>
   <data name="Needs Spatie or similar" xml:space="preserve">
     <value>Vaatii Spatie- tai vastaavan</value>
@@ -565,7 +565,7 @@
     <value>Vaatii kolmansien osapuolten lisäosia</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
-    <value>Ei riippuvuutta mihinkään pilviliittymään. Suorita missä tahansa, milloin tahansa.</value>
+    <value>Ei riippuvuutta mihinkään pilvipalveluntarjoajaan. Suorita missä tahansa, milloin tahansa.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -640,7 +640,7 @@
     <value>Ajoitettujen tehtävien hallinta</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Saatumattomasti integroi minkä tahansa OpenID Connect -palveluntarjoajan kanssa, automaattisen roolisynkronoinnin avulla.</value>
+    <value>Integroi saumattomasti minkä tahansa OpenID Connect -palveluntarjoajan kanssa automaattisella roolisynkronoinnilla.</value>
   </data>
   <data name="Search" xml:space="preserve">
     <value>Hae</value>
@@ -685,7 +685,7 @@
     <value>Standard OpenID</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
-    <value>Standardityympäristö. Vaihda tarjoajia ilman käännöstä.</value>
+    <value>Standarditoteutus. Vaihda palveluntarjoajaa ilman uudelleenkääntämistä.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
     <value>Aloita arvon toimittaminen.</value>
@@ -709,7 +709,7 @@
     <value>Tiukat yksikkötestit</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
-    <value>Tiukat linta-ohjeet ja oletusarvoisesti nolla varoituksia.</value>
+    <value>Tiukat lint-säännöt ja oletusarvoisesti nolla varoitusta.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>Tiukat lintausohjeet, 0 varoitusvirhettä oletusprojektissa.</value>
@@ -736,7 +736,7 @@
     <value>Filosofia</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>Määritelmällinen, kovasti testattu .NET-yritysperusta. Autentikoinnista tekoälyyn, olemme ratkaisseet vaikeat osiot, jotta sinun ei tarvitse.</value>
+    <value>Kattava, tuotannossa koeteltu .NET-yritysperusta. Tunnistautumisesta tekoälyyn – olemme ratkaisseet vaikeat osat puolestasi.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Navigointipalkki sopeutuu automaattisesti käyttäjän roolien ja käyttöoikeuksien perusteella.</value>
@@ -820,7 +820,7 @@
     <value>Nollakonfiguraatio</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
-    <value>Nollasietosyyntä</value>
+    <value>Nollatoleranssin lint-tarkistus</value>
   </data>
   <data name="a provider of top-tier hosting services" xml:space="preserve">
     <value>huippuluokan hosting-palveluiden tarjoaja</value>

@@ -58,7 +58,7 @@
     <value>Otomatik, yapay zeka destekli 28 dilde çeviri.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Arka Plan İşlem İşleme</value>
+    <value>Arka Plan Görev İşleme</value>
   </data>
   <data name="Browse by Category" xml:space="preserve">
     <value>Kategoriye Göre Gözat</value>
@@ -82,7 +82,7 @@
     <value>Tutarlılık Doğrulaması</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>UTC&apos;de yalnızca geliştirin, sistem tarihleri otomatik olarak kullanıcının yerel saat dilimine dönüştürür ve görüntüler.</value>
+    <value>Yalnızca UTC ile geliştirin; sistem tarihleri otomatik olarak kullanıcının yerel saat dilimine dönüştürür ve görüntüler.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dağıtım İçin Dockerize Edildi</value>
@@ -100,7 +100,7 @@
     <value>SQLite, MySQL, SQL Server gibi sağlayıcılar ile testler için kullanılan bellek içi veritabanı arasında kolayca geçiş yapın.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Hafifçe entegrasyon testleri yazın, bellekte çalışan veritabanları, geçici dosya sistemleri, yerleşik mocklama ve gerçek dünya HTTP isteği simülasyonu kullanarak.</value>
+    <value>Bellek içi veritabanları, geçici dosya sistemleri, yerleşik mocklama ve gerçek dünya HTTP isteği simülasyonu kullanarak zahmetsizce entegrasyon testleri yazın.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>Gömülü dosya yönetim sistemi, otomatik avatar sıkıştırma ve gizlilik koruması ile birlikte gelir.</value>

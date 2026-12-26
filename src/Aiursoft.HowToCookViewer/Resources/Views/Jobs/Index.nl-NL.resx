@@ -31,7 +31,7 @@
     <value>Geannuleerd</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Maakt testtaken aan in verschillende wachtrijen (15-30s slaap, 10% falen). Taken in verschillende wachtrijen worden parallel uitgevoerd.</value>
+    <value>Maakt testtaken aan in verschillende wachtrijen (15-30s wachttijd, 10% foutpercentage). Taken in verschillende wachtrijen worden parallel uitgevoerd.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Mislukt</value>
@@ -52,7 +52,7 @@
     <value>Monitor en beheer achtergrondtaakwachtrijen en hun uitvoeringsstatus.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Bewerk en beheer achtergrondtaakwachtrijen. Start elke geregistreerde taak handmatig of laat de scheduler deze automatisch uitvoeren.</value>
+    <value>Monitor en beheer achtergrondtaakwachtrijen. Start elke geregistreerde taak handmatig of laat de scheduler deze automatisch uitvoeren.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Niet uitgevoerd</value>
@@ -88,7 +88,7 @@
     <value>In wachtrij gezet op</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Recent Execution History</value>
+    <value>Recente uitvoeringsgeschiedenis</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Geregistreerde taken</value>

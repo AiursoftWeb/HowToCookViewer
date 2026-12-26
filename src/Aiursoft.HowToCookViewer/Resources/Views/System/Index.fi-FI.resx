@@ -25,7 +25,7 @@
     <value>(64-bit)</value>
   </data>
   <data name=".NET Version" xml:space="preserve">
-    <value>.NET-version</value>
+    <value>.NET-versio</value>
   </data>
   <data name="An overview of the application&apos;s server environment, process, and current request context." xml:space="preserve">
     <value>Yleiskatsaus sovelluksen palvelinympäristöstä, prosessista ja nykyisestä pyyntökontekstista.</value>
@@ -37,16 +37,16 @@
     <value>Oletko varma, että haluat käynnistää sovelluksen uudelleen? Tämä toiminto on peruuttamaton ja katkaisee kaikki aktiiviset yhteydet.</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>Suorittimen arkkitehtuuri</value>
+    <value>Prosessorin arkkitehtuuri</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Suorittimen ydinten määrä</value>
+    <value>Prosessoriytimet</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Peruuta</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Sulje</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Vahvista sovelluksen uudelleenkäynnistys</value>
@@ -79,7 +79,7 @@
     <value>GC-tila</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Käsittelyjen määrä</value>
+    <value>Kahvojen määrä</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Otsikko</value>

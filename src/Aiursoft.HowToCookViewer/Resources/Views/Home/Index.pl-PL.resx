@@ -82,7 +82,7 @@
     <value>Automatyczne wdrażanie</value>
   </data>
   <data name="Auto compression and privacy" xml:space="preserve">
-    <value>Automatyczne ściskanie i prywatność</value>
+    <value>Automatyczna kompresja i prywatność</value>
   </data>
   <data name="Automatic AI translation into 28 languages." xml:space="preserve">
     <value>Automatyczne tłumaczenie AI na 28 języków.</value>
@@ -97,7 +97,7 @@
     <value>Automatyczne synchronizowanie ról</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Automatyczne obsługa stref czasowych</value>
+    <value>Automatyczna obsługa stref czasowych</value>
   </data>
   <data name="Automatic UTC/Local conversion" xml:space="preserve">
     <value>Automatyczna konwersja UTC/lokalna</value>
@@ -106,7 +106,7 @@
     <value>Automatyczne, napędzane przez AI tłumaczenie na 28 języków dla globalnego zasięgu.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Automatyczny, oparty na AI tłumaczenie na 28 języków.</value>
+    <value>Automatyczne, oparte na AI tłumaczenie na 28 języków.</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
     <value>Automatycznie wdrażaj do klastrów Docker Swarm lub Kubernetes.</value>
@@ -121,7 +121,7 @@
     <value>Przyjazny dla początkujących</value>
   </data>
   <data name="Bilingual Tutorials" xml:space="preserve">
-    <value>Podwójny język - samouczki</value>
+    <value>Dwujęzyczne samouczki</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
     <value>Zarówno przepisy, jak i ten czytnik są otwartoźródłowe. Przezroczyste, współpracujące i zawsze darmowe.</value>
@@ -148,7 +148,7 @@
     <value>Stworzone z użyciem szablonu Aiursoft</value>
   </data>
   <data name="Built with enterprise-grade yet easy-to-learn native C#." xml:space="preserve">
-    <value>Stworzony z wykorzystaniem rozwiązań typu enterprise, a jednocześnie łatwych w nauce natywnego C#.</value>
+    <value>Stworzony w natywnym języku C# klasy korporacyjnej, a jednocześnie łatwym do nauczenia.</value>
   </data>
   <data name="Built-in" xml:space="preserve">
     <value>Wbudowane</value>
@@ -169,7 +169,7 @@
     <value>Anuluj</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Zamknij</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Zawiera obsługę Dockera dla uproszczonych i spójnych wdrożeń.</value>
@@ -211,7 +211,7 @@
     <value>Koordynuj wygodnie</value>
   </data>
   <data name="Core Routing &amp; DI" xml:space="preserve">
-    <value>Podstawowe rozliczanie tras &amp; DI</value>
+    <value>Podstawowy routing i DI</value>
   </data>
   <data name="Coverage Report" xml:space="preserve">
     <value>Raport pokrycia</value>
@@ -259,7 +259,7 @@
     <value>Natywny DevOps</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Twórz wyłączni w UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w strefie czasowej użytkownika.</value>
+    <value>Twórz wyłącznie w UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w lokalnej strefie czasowej użytkownika.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Doświadczenie programisty</value>
@@ -271,10 +271,10 @@
     <value>Natywny Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
-    <value>Dockerowany do wdrożenia</value>
+    <value>Skonteneryzowany do wdrożenia</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerizowany dla łatwego wdrożenia</value>
+    <value>Skonteneryzowany dla łatwego wdrożenia</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynamiczny Pasek Nawigacyjny</value>
@@ -337,7 +337,7 @@
     <value>Zarządzanie plikami i optymalizacja</value>
   </data>
   <data name="Fine-grained RBAC" xml:space="preserve">
-    <value>Ziarnistość RBAC</value>
+    <value>Szczegółowa kontrola dostępu RBAC</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
     <value>Elastyczne API</value>
@@ -370,13 +370,13 @@
     <value>Pełne RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Pełna stosowalność Open Source</value>
+    <value>Pełny stos Open Source</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
     <value>Pełna obsługa open source. Całkowicie darmowe oprogramowanie, bez płatnych funkcji. Zbudowane w pełni na otwartych standardach.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
-    <value>Pełna offline</value>
+    <value>W pełni offline</value>
   </data>
   <data name="Fully Open Source" xml:space="preserve">
     <value>Całkowicie otwarte źródło</value>
@@ -562,7 +562,7 @@
     <value>Wymaga ręcznej konfiguracji</value>
   </data>
   <data name="Needs third-party plugins" xml:space="preserve">
-    <value>Wymaga wtyczek сторонних dostawców</value>
+    <value>Wymaga wtyczek zewnętrznych dostawców</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Brak zależności od żadnego dostawcy chmury. Uruchamiaj wszędzie, kiedy chcesz.</value>
@@ -664,7 +664,7 @@
     <value>Proste i łatwe</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Jedno Kontener</value>
+    <value>Jeden kontener</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Inteligentne zastępowanie konfiguracji</value>
@@ -688,7 +688,7 @@
     <value>Standardowa implementacja. Przełączaj dostawców bez kompilacji.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Rozpocznij wysyłanie wartości.</value>
+    <value>Zacznij dostarczać wartość.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Rozpocznij nowy projekt</value>
@@ -700,13 +700,13 @@
     <value>Uruchamia się bez żadnej konfiguracji</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Przestań pisać szablonów.</value>
+    <value>Przestań pisać powtarzalny kod.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Ścisłe zasady lintowania</value>
   </data>
   <data name="Strict Unit Testing" xml:space="preserve">
-    <value>Streści testy jednostkowe</value>
+    <value>Rygorystyczne testy jednostkowe</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
     <value>Ścisłe zasady lintingu i brak ostrzeżeń domyślnie.</value>
@@ -724,7 +724,7 @@
     <value>Obsługuje zarówno zmienne środowiskowe, jak i ustawienia oparte na bazie danych, przy czym zmienne środowiskowe mają automatyczny priorytet dla bezproblemowego zastępowania.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
-    <value>Uruchomnik zadań</value>
+    <value>Narzędzie do uruchamiania zadań</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Kierownik Techniczny</value>
@@ -757,7 +757,7 @@
     <value>Pola uwzględniające strefy czasowe</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Uwierzytelnione przez aplikacje produkcyjne, w tym AnduinOS, StatHub i Warp. Nie tylko udostępniamy ten kod; działamy na nim całą swoją firmę.</value>
+    <value>Sprawdzone przez aplikacje produkcyjne, w tym AnduinOS, StatHub i Warp. Nie tylko udostępniamy ten kod — opieramy na nim całą naszą firmę.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Zintegrowane środowisko</value>
@@ -808,7 +808,7 @@
     <value>Będziesz potrzebować .NET 10 SDK, npm oraz ulubionego środowiska IDE, takiego jak Visual Studio lub JetBrains Rider. Pełny przewodnik konfiguracji znajdziesz w naszej dokumentacji.</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
-    <value>Twoje użytkownicy korporacyjni nie muszą się ponownie rejestrować.</value>
+    <value>Twoi użytkownicy korporacyjni nie muszą się wielokrotnie rejestrować.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
     <value>Yubikey &amp; TOTP</value>

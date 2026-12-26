@@ -25,7 +25,7 @@
     <value>Chiunque può aggiungere o modificare liberamente le ricette in HowToCook — basta fare il fork del repository su GitHub, apportare le modifiche e inviare una pull request. La tua ricetta sarà disponibile per tutti!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Chiudi</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>Difficoltà</value>
@@ -49,7 +49,7 @@
     <value>Total {0} recipes</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>Riprova</value>
+    <value>Prova di nuovo</value>
   </data>
 
 </root>

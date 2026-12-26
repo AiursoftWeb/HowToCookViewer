@@ -34,7 +34,7 @@
     <value>Ошибка.</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>Если вы считаете, что у вас должно быть доступ, свяжитесь со своим системным администратором. Или попробуйте выйти из системы и войти снова.</value>
+    <value>Если вы считаете, что у вас должен быть доступ, свяжитесь со своим системным администратором. Или попробуйте выйти из системы и войти снова.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Пожалуйста, проверьте URL-адрес и попробуйте снова. Если вы считаете, что это ошибка сервера, пожалуйста, свяжитесь со службой поддержки.</value>
@@ -55,7 +55,7 @@
     <value>Извините, у вас нет необходимых разрешений для доступа к этой странице.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
-    <value>Страница, которую вы ищете, могла быть удалена, изменено её имя или временно недоступна.</value>
+    <value>Страница, которую вы ищете, могла быть удалена, переименована или временно недоступна.</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Попробовать снова</value>

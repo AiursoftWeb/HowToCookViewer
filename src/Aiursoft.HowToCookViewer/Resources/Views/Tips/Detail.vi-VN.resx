@@ -22,7 +22,7 @@
     <value>Nhấp vào đây để xem thông tin pháp lý.</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Đóng</value>
   </data>
   <data name="Community Content" xml:space="preserve">
     <value>Nội dung Cộng đồng</value>
@@ -31,7 +31,7 @@
     <value>Chỉnh sửa trên GitHub</value>
   </data>
   <data name="Home" xml:space="preserve">
-    <value>Trang chủ</value>
+    <value>Trang Chủ</value>
   </data>
   <data name="Last updated:" xml:space="preserve">
     <value>Cập nhật lần cuối:</value>

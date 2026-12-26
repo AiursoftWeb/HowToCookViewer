@@ -37,7 +37,7 @@
     <value>Για τα καλύτερα αποτελέσματα, χρησιμοποιήστε μια τετράγωνη εικόνα σε μορφή .jpg ή .png.</value>
   </data>
   <data name="For best results, use a square image in .jpg, .jpeg, or .png format." xml:space="preserve">
-    <value>Για τα καλύτερα αποτελέσματα, χρησιμοποιήστε μια τετράγωνη εικόνα σε μορφή .jpg, .jpeg ή .png.</value>
+    <value>Για καλύτερα αποτελέσματα, χρησιμοποιήστε μια τετράγωνη εικόνα σε μορφή .jpg, .jpeg ή .png.</value>
   </data>
   <data name="New avatar file" xml:space="preserve">
     <value>Νέο αρχείο avatar</value>
@@ -49,7 +49,7 @@
     <value>Αποθήκευση της εικόνας προφίλ</value>
   </data>
   <data name="Upload the new avatar file." xml:space="preserve">
-    <value>Ανεβάστε το νέο αρχείο αватаρ.</value>
+    <value>Ανεβάστε το νέο αρχείο avatar.</value>
   </data>
 
 </root>

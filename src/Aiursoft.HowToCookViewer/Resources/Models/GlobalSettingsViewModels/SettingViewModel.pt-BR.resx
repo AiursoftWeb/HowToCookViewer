@@ -31,7 +31,7 @@
     <value>Descrição</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Configurado</value>
+    <value>Está configurado</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>Substituído pela configuração</value>
@@ -40,7 +40,7 @@
     <value>Chave</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Tamanho Máximo (MB)</value>
+    <value>Tamanho máximo (MB)</value>
   </data>
   <data name="Max size in MB" xml:space="preserve">
     <value>Tamanho máximo em MB</value>

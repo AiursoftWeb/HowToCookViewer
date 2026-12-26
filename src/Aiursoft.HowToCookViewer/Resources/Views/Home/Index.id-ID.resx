@@ -139,7 +139,7 @@
     <value>Bangun sekali, jalankan di mana saja. Arsitektur yang sepenuhnya terkontainerisasi.</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
-    <value>Bangun hal besar berikutnya Anda,</value>
+    <value>Bangun hal besar Anda berikutnya,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Dibuat untuk insinyur yang peduli pada kualitas.</value>
@@ -169,16 +169,16 @@
     <value>Batal</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Tutup</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Datang dengan dukungan Docker untuk penyebaran yang disederhanakan dan konsisten.</value>
+    <value>Dilengkapi dukungan Docker untuk deployment yang sederhana dan konsisten.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Dilengkapi dengan dukungan Docker penuh untuk penyebaran yang disederhanakan, konsisten, dan andal.</value>
   </data>
   <data name="Comes with strict unit tests, making test-driven development easy." xml:space="preserve">
-    <value>Datang dengan pengujian unit yang ketat, membuat pengembangan berbasis pengujian menjadi mudah.</value>
+    <value>Dilengkapi pengujian unit yang ketat, sehingga pengembangan berbasis pengujian menjadi mudah.</value>
   </data>
   <data name="Community Driven" xml:space="preserve">
     <value>Didorong Komunitas</value>
@@ -208,7 +208,7 @@
     <value>Memasak dengan Percaya Diri.</value>
   </data>
   <data name="Coordinate Comfortably" xml:space="preserve">
-    <value>Berkordinasi dengan Nyaman</value>
+    <value>Berkoordinasi dengan Nyaman</value>
   </data>
   <data name="Core Routing &amp; DI" xml:space="preserve">
     <value>Perutean Inti &amp; DI</value>
@@ -274,7 +274,7 @@
     <value>Terdockerisasi untuk Deployment</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized untuk Deploi Mudah</value>
+    <value>Terkontainerisasi Docker untuk Deployment yang Mudah</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Bilah Navigasi Dinamis</value>
@@ -337,7 +337,7 @@
     <value>Pengelolaan &amp; Optimasi File</value>
   </data>
   <data name="Fine-grained RBAC" xml:space="preserve">
-    <value>RBAC Berbutir Halus</value>
+    <value>RBAC Terperinci</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
     <value>API Fleksibel</value>
@@ -400,7 +400,7 @@
     <value>Skala Global</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Go global tanpa usaha ekstra.</value>
+    <value>Jangkau pasar global tanpa usaha ekstra.</value>
   </data>
   <data name="Go to Vultr" xml:space="preserve">
     <value>Buka Vultr</value>
@@ -442,7 +442,7 @@
     <value>Infrastruktur HowToCook dihosting di Vultr.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Saya membuat Aiursoft Template karena saya lelah mengatur pipeline Auth, Log, dan CI/CD yang sama untuk setiap proyek perusahaan baru. Ini bukan sekadar template; ini adalah praktik terbaik yang telah terkristalisasi dari bertahun-tahun lingkungan produksi dengan koneksi tinggi. Ini memungkinkan tim saya melewati pengaturan yang membosankan dan langsung fokus pada logika bisnis.</value>
+    <value>Saya membuat Aiursoft Template karena saya lelah mengatur pipeline Auth, Log, dan CI/CD yang sama untuk setiap proyek perusahaan baru. Ini bukan sekadar template; ini adalah praktik terbaik yang telah terkristalisasi dari bertahun-tahun lingkungan produksi berkonkurensi tinggi. Ini memungkinkan tim saya melewati pengaturan yang membosankan dan langsung fokus pada logika bisnis.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>Dukungan IDE</value>
@@ -487,7 +487,7 @@
     <value>Cek Lint</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
-    <value>Lisensi MIT</value>
+    <value>MIT License</value>
   </data>
   <data name="MIT License" xml:space="preserve">
     <value>Lisensi MIT</value>
@@ -604,7 +604,7 @@
     <value>Prakonfigurasi dan teruji</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
-    <value>Pipa yang dikonfigurasi sebelumnya untuk dev/prod</value>
+    <value>Pipeline yang telah dikonfigurasi sebelumnya untuk dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Gate Kualitas</value>
@@ -667,7 +667,7 @@
     <value>Container Tunggal</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Opsi Pengaturan Cerdas</value>
+    <value>Penggantian Konfigurasi Cerdas</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mode gelap cerdas yang menyesuaikan dengan pengaturan sistem pengguna.</value>
@@ -721,7 +721,7 @@
     <value>Mendukung JetBrains Rider untuk perbaikan gaya kode yang mudah.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Mendukung kedua variabel lingkungan dan pengaturan berbasis database, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk pembaruan yang mulus.</value>
+    <value>Mendukung baik variabel lingkungan maupun pengaturan berbasis basis data, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk override yang mulus.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Task Runner</value>
@@ -733,10 +733,10 @@
     <value>Server HowToCook dibantu oleh</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
-    <value>Filsafat</value>
+    <value>Filosofi</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>Dasar perusahaan .NET yang pasti dan telah teruji dalam pertempuran. Dari Otentikasi hingga Kecerdasan Buatan, kami telah menyelesaikan bagian-bagian sulit sehingga Anda tidak perlu melakukannya.</value>
+    <value>Fondasi enterprise .NET yang definitif dan teruji di produksi. Dari autentikasi hingga AI, kami telah menyelesaikan bagian-bagian sulit sehingga Anda tidak perlu melakukannya.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Bilah navigasi secara otomatis menyesuaikan berdasarkan peran dan izin pengguna.</value>
@@ -754,7 +754,7 @@
     <value>Ini adalah proyek templat, tempat kami memulai perjalanan...</value>
   </data>
   <data name="Timezone-aware fields" xml:space="preserve">
-    <value>Bidang yang menyadari zona waktu</value>
+    <value>Kolom yang mendukung zona waktu</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Dipercaya oleh aplikasi produksi berkualitas tinggi termasuk AnduinOS, StatHub, dan Warp. Kami tidak hanya berbagi kode ini; kami menjalankan seluruh bisnis kami berdasarkan kode ini.</value>

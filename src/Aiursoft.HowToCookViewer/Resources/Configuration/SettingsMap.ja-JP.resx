@@ -102,14 +102,14 @@
   <data name="Localization Model" xml:space="preserve">
     <value>ローカライズモデル</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>セマンティック（ベクトルベース）レシピ検索のマスタースイッチ。有効化され、かつすべての依存関係が設定されている場合、検索結果には緑色の「AI（ベクトルデータベース）に基づく検索」バッジが表示され、埋め込みモデルによるコサイン類似度ランク付けが使用されます。無効化されている場合、または依存関係が不足している場合は、バッジなしでキーワードマッチングに静かにフォールバックします。Embedding Ollama Instance（またはフォールバック先の OpenAI Chat Endpoint）と Embedding Model が必要です。</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>ユーザー1日あたりの最大コメント数</value>
   </data>
   <data name="Maximum number of cached query embeddings in the database. When exceeded, the least recently accessed entries are evicted (LRU). Default 2000. Adjust based on your database capacity and expected query diversity." xml:space="preserve">
-    <value>データベースにキャッシュされるクエリ埋め込みの最大数。この数を超えると、最も最近アクセスされたエントリがLRU方式で削除されます。デフォルトは2000。データベースの容量と予想されるクエリの多様性に応じて調整してください。</value>
+    <value>データベースにキャッシュされるクエリ埋め込みの最大数。この数を超えると、最も長くアクセスされていないエントリがLRU方式で削除されます。デフォルトは2000。データベースの容量と予想されるクエリの多様性に応じて調整してください。</value>
   </data>
   <data name="Ollama API Endpoint" xml:space="preserve">
     <value>Ollama APIエンドポイント</value>
@@ -190,7 +190,7 @@
     <value>レシピの翻訳、食材の抽出、その他のLLMタスクに使用されるOpenAI互換のチャット完了エンドポイント。例：https://ollama.example.com/v1/chat/completions。埋め込み/ベクトル検索とは無関係です。</value>
   </data>
   <data name="The bearer token for authenticating with the Embedding Ollama Instance, e.g. 5a0fbdefa19f.... Falls back to OpenAI API Token when empty." xml:space="preserve">
-    <value>Embedding Ollama インスタンスへの認証用ベアートークン。例：5a0fbdefa19f.... 空の場合は OpenAI API トークンにフォールバックします。</value>
+    <value>Embedding Ollama インスタンスへの認証用ベアラートークン。例：5a0fbdefa19f...。空の場合は OpenAI API トークンにフォールバックします。</value>
   </data>
   <data name="The bearer token for authenticating with the Ollama/OpenAI endpoint." xml:space="preserve">
     <value>Ollama/OpenAIエンドポイントへの認証に使用するベアラートークン。</value>
@@ -202,7 +202,7 @@
     <value>Recipe Agent Endpoint での認証に使用するベアラートークンです。エンドポイントが認証を必要としない場合は空欄にしてください。</value>
   </data>
   <data name="The bearer token for authenticating with the embedding Ollama endpoint. Falls back to Ollama API Token when empty." xml:space="preserve">
-    <value>埋め込み用 Ollama エンドポイントへの認証に使用するベアラートкен。空の場合は Ollama API トークンにフォールバックします。</value>
+    <value>埋め込み用 Ollama エンドポイントへの認証に使用するベアラートークン。空の場合は Ollama API トークンにフォールバックします。</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
     <value>フッターに表示されるブランド名。</value>

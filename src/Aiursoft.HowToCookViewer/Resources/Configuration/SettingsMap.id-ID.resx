@@ -61,7 +61,7 @@
     <value>Pilihan Contoh</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Nomor Palsu</value>
+    <value>Angka Contoh</value>
   </data>
   <data name="Embedding API Token" xml:space="preserve">
     <value>Token API Penyematan</value>
@@ -102,7 +102,7 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Model Lokalisasi</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Saklar utama untuk pencarian resep berbasis semantik (vektor). Saat diaktifkan dan semua dependensi telah dikonfigurasi, hasil pencarian menampilkan lencana hijau &quot;Pencarian berdasarkan AI (Basis Data Vektor)&quot; dan menggunakan peringkat kesamaan kosinus melalui model embedding. Saat dinonaktifkan, atau ketika dependensi tidak tersedia, pencarian akan secara diam-diam beralih ke pencocokan kata kunci tanpa lencana. Memerlukan Instance Ollama Embedding (atau Endpoint Chat OpenAI sebagai cadangan) dan Model Embedding.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">

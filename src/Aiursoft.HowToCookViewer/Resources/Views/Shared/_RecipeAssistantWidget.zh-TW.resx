@@ -61,7 +61,7 @@
     <value>嗨！關於烹飪，問我任何問題吧。</value>
   </data>
   <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
-    <value>我知道您正在查看哪道食譜，並可在 HowToCook 中查詢食材、步驟和烹飪技巧，且附有經核實的回溯來源。</value>
+    <value>我知道您正在瀏覽的食譜，並能在 HowToCook 中查詢食材、步驟與烹飪技巧，且附有經核實的參考來源。</value>
   </data>
   <data name="I search across indexed recipes, ingredients, and cooking tips and attach clickable recipe references to every answer." xml:space="preserve">
     <value>我會搜尋已索引的食譜、食材與烹飪技巧，並在每個回答中附上可點擊的食譜參考。</value>

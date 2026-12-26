@@ -19,16 +19,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Almost There" xml:space="preserve">
-    <value>Almost There</value>
+    <value>あと少しで作れるレシピ</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
-    <value>Difficulty</value>
+    <value>難易度</value>
   </data>
   <data name="Missing" xml:space="preserve">
-    <value>Missing</value>
+    <value>不足</value>
   </data>
   <data name="No recipes found with the selected ingredients" xml:space="preserve">
-    <value>No recipes found with the selected ingredients</value>
+    <value>選択した食材で作れるレシピは見つかりませんでした</value>
   </data>
   <data name="Showing up to 24 recipes per match group. Refine your ingredients to narrow the results." xml:space="preserve">
     <value>各マッチグループにつき最大24件のレシピを表示しています。結果を絞り込むには、材料を絞り込んでください。</value>

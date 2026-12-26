@@ -46,7 +46,7 @@
     <value>Скасувати</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Закрити</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Підтвердити перезапуск додатку</value>
@@ -73,7 +73,7 @@
     <value>Середовище</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>Память GC</value>
+    <value>Пам'ять GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
     <value>Режим GC</value>
@@ -109,7 +109,7 @@
     <value>Шлях</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Очікувані: {0}</value>
+    <value>Очікуються: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Архітектура процесу</value>

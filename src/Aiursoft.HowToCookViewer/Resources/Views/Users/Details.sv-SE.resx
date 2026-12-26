@@ -43,7 +43,7 @@
     <value>Skapad</value>
   </data>
   <data name="Delete" xml:space="preserve">
-    <value>Radera</value>
+    <value>Ta bort</value>
   </data>
   <data name="Delete this User" xml:space="preserve">
     <value>Ta bort den här användaren</value>

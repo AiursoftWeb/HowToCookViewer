@@ -49,7 +49,7 @@
     <value>Não configurado</value>
   </data>
   <data name="Reset" xml:space="preserve">
-    <value>Reiniciar</value>
+    <value>Repor</value>
   </data>
   <data name="Reset to default" xml:space="preserve">
     <value>Repor para predefinição</value>
@@ -64,7 +64,7 @@
     <value>Configuração do Sistema</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Esta configuração é substituída pela configuração.</value>
+    <value>Esta definição é substituída pela configuração.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Valor</value>

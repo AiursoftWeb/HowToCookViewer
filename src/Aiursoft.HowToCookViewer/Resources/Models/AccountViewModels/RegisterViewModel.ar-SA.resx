@@ -22,7 +22,7 @@
     <value>تأكيد كلمة المرور</value>
   </data>
   <data name="Email Address (For login)" xml:space="preserve">
-    <value>عنوان البريد الإلكتروني (للتسجيل)</value>
+    <value>عنوان البريد الإلكتروني (لتسجيل الدخول)</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>كلمة المرور</value>

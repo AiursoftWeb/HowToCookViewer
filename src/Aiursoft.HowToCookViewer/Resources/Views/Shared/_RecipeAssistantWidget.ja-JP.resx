@@ -37,7 +37,7 @@
     <value>自動AIアシスタント — 回答は不正確である場合があります。重要な詳細は出典で確認してください。</value>
   </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
-    <value>レシピ全体を検索範囲を広げている…</value>
+    <value>レシピ全体へ検索範囲を拡大中…</value>
   </data>
   <data name="Connection interrupted. Reconnecting…" xml:space="preserve">
     <value>接続が中断されました。再接続中…</value>
@@ -46,7 +46,7 @@
     <value>料理アシスタント</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>現在の</value>
+    <value>現在</value>
   </data>
   <data name="Find similar dishes I can cook" xml:space="preserve">
     <value>作れる似た料理を探す</value>
@@ -112,7 +112,7 @@
     <value>質問を送信</value>
   </data>
   <data name="Sign in" xml:space="preserve">
-    <value>サインイン</value>
+    <value>ログイン</value>
   </data>
   <data name="Sources" xml:space="preserve">
     <value>ソース</value>

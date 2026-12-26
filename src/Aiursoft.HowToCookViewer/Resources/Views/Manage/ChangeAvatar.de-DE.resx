@@ -31,19 +31,19 @@
     <value>Ändere deinen Avatar</value>
   </data>
   <data name="Current Avatar" xml:space="preserve">
-    <value>Aktuelles Avatar</value>
+    <value>Aktueller Avatar</value>
   </data>
   <data name="For best results, use a square image in .jpg or .png format." xml:space="preserve">
     <value>Für optimale Ergebnisse verwenden Sie ein quadratisches Bild im .jpg- oder .png-Format.</value>
   </data>
   <data name="For best results, use a square image in .jpg, .jpeg, or .png format." xml:space="preserve">
-    <value>Für beste Ergebnisse verwenden Sie ein quadratisches Bild im Format .jpg, .jpeg oder .png.</value>
+    <value>Für optimale Ergebnisse verwenden Sie ein quadratisches Bild im Format .jpg, .jpeg oder .png.</value>
   </data>
   <data name="New avatar file" xml:space="preserve">
     <value>Neue Avatar-Datei</value>
   </data>
   <data name="Save New Avatar" xml:space="preserve">
-    <value>Neues Avatar speichern</value>
+    <value>Neuen Avatar speichern</value>
   </data>
   <data name="Save the avatar" xml:space="preserve">
     <value>Avatar speichern</value>

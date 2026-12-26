@@ -73,7 +73,7 @@
     <value>Anduin Xue</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
-    <value>Штучний інтелект переклад</value>
+    <value>Переклад за допомогою штучного інтелекту</value>
   </data>
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
@@ -85,7 +85,7 @@
     <value>Автоматичне стиснення та конфіденційність</value>
   </data>
   <data name="Automatic AI translation into 28 languages." xml:space="preserve">
-    <value>Автоматична штучна інтелект-переклад на 28 мов.</value>
+    <value>Автоматичний переклад на 28 мов за допомогою ШІ.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Автоматичний темний режим</value>
@@ -142,13 +142,13 @@
     <value>Створіть свою наступну велику річ,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>Розроблено для інженерів, які турбуються якістю.</value>
+    <value>Розроблено для інженерів, які дбають про якість.</value>
   </data>
   <data name="Built with Aiursoft Template" xml:space="preserve">
     <value>Створено з використанням шаблону Aiursoft</value>
   </data>
   <data name="Built with enterprise-grade yet easy-to-learn native C#." xml:space="preserve">
-    <value>Створено з високоякісним, але легким у вивченні вбудованим C#.</value>
+    <value>Створено на нативному C# корпоративного рівня, легкому у вивченні.</value>
   </data>
   <data name="Built-in" xml:space="preserve">
     <value>Вбудований</value>
@@ -169,7 +169,7 @@
     <value>Скасувати</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Закрити</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Містить підтримку Docker для спрощення та узгодження розгортання.</value>
@@ -274,7 +274,7 @@
     <value>Підготовлено для розгортання в Docker</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Готово для легкого розгортання в Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Динамічна навігаційна панель</value>
@@ -283,7 +283,7 @@
     <value>Легко переключатися між постачальниками баз даних, включаючи SQLite, MySQL, SQL Server та ін-меморі базу даних для тестування.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та оперативною пам&apos;яттю для тестування.</value>
+    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та базою даних у пам'яті для тестування.</value>
   </data>
   <data name="Edit on GitHub" xml:space="preserve">
     <value>Редагувати на GitHub</value>
@@ -292,7 +292,7 @@
     <value>Легко створюйте інтеграційні тести, використовуючи бази даних у пам&apos;яті, тимчасові файлові системи, вбудоване мокування та симуляцію реальних HTTP-запитів.</value>
   </data>
   <data name="Enforced" xml:space="preserve">
-    <value>Вимушене</value>
+    <value>Обов'язково</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Обов&apos;язковий контроль якості</value>
@@ -307,7 +307,7 @@
     <value>Готовий до використання в корпоративних середовищах</value>
   </data>
   <data name="Enterprise Security" xml:space="preserve">
-    <value>Підприємницька безпека</value>
+    <value>Корпоративна безпека</value>
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>Entity Framework Core включено</value>
@@ -370,10 +370,10 @@
     <value>Повний RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Повна стека відкритого коду</value>
+    <value>Повний стек з відкритим кодом</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
-    <value>Повна стекова відкрита програма. Зовсім безкоштовний софтвер, без платних функцій. Створено повністю на відкритих стандартах.</value>
+    <value>Повний стек з відкритим кодом. Повністю вільне програмне забезпечення, без платних функцій. Створено виключно на відкритих стандартах.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
     <value>Повністю автономно</value>
@@ -397,7 +397,7 @@
     <value>GitLab CI/CD Native</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>Світова мірка</value>
+    <value>Глобальний масштаб</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Перейдіть на світовий ринок без додаткових зусиль.</value>
@@ -442,7 +442,7 @@
     <value>Інфраструктура HowToCook розміщена на Vultr.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Я створив шаблон Aiursoft, бо втомився налаштовувати одні й ті самі системи Auth, Log та CI/CD для кожного нового корпоративного проекту. Це не просто шаблон; це концентровані найкращі практики, набуті протягом років роботи в умовах високої конкуренції в продакшн-середовищах. Це дозволяє моїй команді пропустити нудну налагодження та відразу перейти до бізнес-логіки.</value>
+    <value>Я створив шаблон Aiursoft, бо втомився налаштовувати одні й ті самі пайплайни Auth, Log та CI/CD для кожного нового корпоративного проєкту. Це не просто шаблон; це кристалізовані найкращі практики, набуті за роки роботи у високонавантажених продакшн-середовищах. Це дозволяє моїй команді пропустити нудне налаштування та одразу перейти до бізнес-логіки.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>Підтримка IDE</value>
@@ -475,7 +475,7 @@
     <value>Приєднуйтесь до нашої спільноти та почніть створювати вже сьогодні!</value>
   </data>
   <data name="Join our growing community of developers building the next generation of web applications." xml:space="preserve">
-    <value>Приєднуйтесь до нашої ростучої спільноти розробників, які створюють наступне покоління веб-додатків.</value>
+    <value>Приєднуйтесь до нашої спільноти розробників, що зростає та створює наступне покоління вебзастосунків.</value>
   </data>
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>Готовність до K8s / Swarm</value>
@@ -487,7 +487,7 @@
     <value>Перевірка лінтів</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
-    <value>Ліцензія MIT</value>
+    <value>MIT License</value>
   </data>
   <data name="MIT License" xml:space="preserve">
     <value>Ліцензія MIT</value>
@@ -529,7 +529,7 @@
     <value>Потрібні Celery + Flower</value>
   </data>
   <data name="Needs ESLint/Prettier setup" xml:space="preserve">
-    <value>Потрібна налаштування ESLint/Prettier</value>
+    <value>Потрібне налаштування ESLint/Prettier</value>
   </data>
   <data name="Needs Jetstream or Filament" xml:space="preserve">
     <value>Потрібно Jetstream або Filament</value>
@@ -598,16 +598,16 @@
     <value>Потужний пошук</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>Запередньо налаштовані CI/CD-пайплайни, спеціально для GitLab.</value>
+    <value>Попередньо налаштовані CI/CD-пайплайни спеціально для GitLab.</value>
   </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>Налаштовано та протестовано</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
-    <value>Заблаговідні конвеєри для dev/prod</value>
+    <value>Попередньо налаштовані конвеєри для dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Якість</value>
+    <value>Контроль якості</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Авторизація RBAC</value>
@@ -664,7 +664,7 @@
     <value>Просто та легко</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Single Container</value>
+    <value>Один контейнер</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Розумні перевизначення конфігурації</value>
@@ -700,7 +700,7 @@
     <value>Запускається без налаштувань</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Перестань писати шаблонний код.</value>
+    <value>Перестаньте писати шаблонний код.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Строгі правила лінтингу</value>
@@ -721,7 +721,7 @@
     <value>Підтримує JetBrains Rider для легких виправлень стилю коду.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Підтримує як змінні середовища, так і налаштування, зберігаються у базі даних, з автоматичним пріоритетом для змінних середовища для безперервного перекриття.</value>
+    <value>Підтримує як змінні середовища, так і налаштування, що зберігаються в базі даних, з автоматичним пріоритетом для змінних середовища для безшовного перевизначення.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Планувальник завдань</value>
@@ -757,13 +757,13 @@
     <value>Поля з урахуванням часових поясів</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Надійний для продуктивних додатків, зокрема AnduinOS, StatHub та Warp. Ми не просто ділимося цим кодом; ми використовуємо його для всієї своєї діяльності.</value>
+    <value>Йому довіряють продакшн-застосунки, зокрема AnduinOS, StatHub та Warp. Ми не просто ділимося цим кодом; на ньому працює весь наш бізнес.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
-    <value>Уніфікований середовище</value>
+    <value>Уніфіковане середовище</value>
   </data>
   <data name="Unified Identity" xml:space="preserve">
-    <value>Єдиний ідентифікатор</value>
+    <value>Єдина система ідентифікації</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Використання</value>
@@ -790,7 +790,7 @@
     <value>Що кажуть наші розробники</value>
   </data>
   <data name="Why choose Aiursoft Template?" xml:space="preserve">
-    <value>Чому обрати Aiursoft Template?</value>
+    <value>Чому варто обрати Aiursoft Template?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Чому варто використовувати шаблон Aiursoft?</value>
@@ -802,7 +802,7 @@
     <value>Так, Aiursoft Template є повністю безкоштовним та відкритим програмним забезпеченням з ліцензією MIT. Ви можете використовувати його для особистих та комерційних проектів без будь-якої плати.</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
-    <value>Ви можете отримати підтримку спільноти через GitHub Discussions. Будь ласка, відвідайте наш</value>
+    <value>Ви можете отримати підтримку спільноти через GitHub Discussions. Будь ласка, відвідайте нашу</value>
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Вам знадобиться .NET 10 SDK, npm та ваше улюблене середовище розробки, наприклад Visual Studio або JetBrains Rider. Повний посібник із налаштування ви знайдете в нашій документації.</value>

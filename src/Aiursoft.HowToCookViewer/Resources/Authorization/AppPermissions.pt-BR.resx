@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Add New Roles" xml:space="preserve">
-    <value>Adicionar Novos Papéis</value>
+    <value>Adicionar Novas Funções</value>
   </data>
   <data name="Add New Users" xml:space="preserve">
     <value>Adicionar Novos Usuários</value>
@@ -73,7 +73,7 @@
     <value>Editar Informações do Usuário</value>
   </data>
   <data name="Grants permission to create new roles." xml:space="preserve">
-    <value>Concede permissão para criar novos cargos.</value>
+    <value>Concede permissão para criar novas funções.</value>
   </data>
   <data name="Grants permission to create new user accounts." xml:space="preserve">
     <value>Concede permissão para criar novas contas de usuário.</value>

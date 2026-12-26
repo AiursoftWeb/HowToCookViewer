@@ -25,7 +25,7 @@
     <value>Απάντηση</value>
   </data>
   <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
-    <value>Ρωτήστε ερωτήσεις σχετικά με τα καταγεγραμμένα συνταγές, τα υλικά ή τις συμβουλές μαγειρικής. Οι απαντήσεις περιλαμβάνουν αναφορές σε συνταγές· επιβεβαιώστε τις λεπτομέρειες στις αρχικές συνταγές.</value>
+    <value>Κάντε μια ερώτηση σχετικά με τις ευρετηριασμένες συνταγές, τα υλικά ή τις συμβουλές μαγειρικής. Οι απαντήσεις περιλαμβάνουν αναφορές σε συνταγές· επιβεβαιώστε τις λεπτομέρειες στις αρχικές συνταγές.</value>
   </data>
   <data name="Ask the recipes" xml:space="preserve">
     <value>Ρώτα τις συνταγές</value>
@@ -43,7 +43,7 @@
     <value>Λειτουργία επισκέπτη: έως 4 ερωτήσεις κάθε 15 λεπτά.</value>
   </data>
   <data name="Matching recipes" xml:space="preserve">
-    <value>Συμπαθητικά συνταγές</value>
+    <value>Σχετικές συνταγές</value>
   </data>
   <data name="New conversation" xml:space="preserve">
     <value>Νέα συζήτηση</value>
@@ -58,7 +58,7 @@
     <value>Ερώτηση</value>
   </data>
   <data name="Ready for a follow-up question." xml:space="preserve">
-    <value>Έτοιμο για ερώτηση συνέχεια.</value>
+    <value>Έτοιμος για επόμενη ερώτηση.</value>
   </data>
   <data name="Recipe search completed" xml:space="preserve">
     <value>Ολοκληρώθηκε η αναζήτηση συνταγών</value>
@@ -82,7 +82,7 @@
     <value>Πηγές</value>
   </data>
   <data name="Stop" xml:space="preserve">
-    <value>Στάμα</value>
+    <value>Διακοπή</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
     <value>Διακοπή της τρέχουσας απάντησης…</value>
@@ -91,7 +91,7 @@
     <value>Ο βοηθός δεν έχει ρυθμιστεί. Ένας διαχειριστής πρέπει να ρυθμίσει το Recipe Agent Endpoint και το Recipe Agent Model.</value>
   </data>
   <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
-    <value>Η συνομιλία λήγει ή δεν είναι πλέον διαθέσιμη. Ξεκινήστε μια νέα συνομιλία.</value>
+    <value>Η συνομιλία έληξε ή δεν είναι πλέον διαθέσιμη. Ξεκινήστε μια νέα συνομιλία.</value>
   </data>
   <data name="The request failed. Please try again." xml:space="preserve">
     <value>Η αίτηση απέτυχε. Προσπαθήστε ξανά.</value>

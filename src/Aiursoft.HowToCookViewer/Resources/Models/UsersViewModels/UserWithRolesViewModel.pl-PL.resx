@@ -31,7 +31,7 @@
     <value>Imię</value>
   </data>
   <data name="Roles" xml:space="preserve">
-    <value>Rola</value>
+    <value>Role</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>Nazwa użytkownika</value>

@@ -25,7 +25,7 @@
     <value>Toutes les recettes</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>Aquatique</value>
+    <value>Fruits de mer</value>
   </data>
   <data name="Breakfast" xml:space="preserve">
     <value>Petit-déjeuner</value>
@@ -100,7 +100,7 @@
     <value>Modèles</value>
   </data>
   <data name="Vegetable Dishes" xml:space="preserve">
-    <value>Plats végétaux</value>
+    <value>Plats de légumes</value>
   </data>
 
 </root>

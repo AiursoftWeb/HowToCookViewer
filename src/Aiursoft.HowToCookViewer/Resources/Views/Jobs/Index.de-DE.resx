@@ -31,7 +31,7 @@
     <value>Abgebrochen</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Erstellt Testjobs in verschiedenen Queues (15-30 Sekunden Schlaf, 10 % Fehlerquote). Jobs in verschiedenen Queues werden parallel ausgeführt.</value>
+    <value>Erstellt Testjobs in verschiedenen Warteschlangen (15–30 s Pause, 10 % Fehlerquote). Jobs in verschiedenen Warteschlangen werden parallel ausgeführt.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Fehlgeschlagen</value>
@@ -43,7 +43,7 @@
     <value>JOB</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Auftrag Name</value>
+    <value>Auftragsname</value>
   </data>
   <data name="Last run" xml:space="preserve">
     <value>Letzte Ausführung</value>
@@ -85,7 +85,7 @@
     <value>Warteschlangenname</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>Warteschlange am</value>
+    <value>Eingereiht am</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>Letzte Ausführungshistorie</value>

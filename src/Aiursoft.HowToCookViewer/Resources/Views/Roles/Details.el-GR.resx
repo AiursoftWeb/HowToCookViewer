@@ -37,7 +37,7 @@
     <value>Δεν υπάρχουν χρήστες που να έχουν ανατεθεί σε αυτόν τον ρόλο αυτήν τη στιγμή.</value>
   </data>
   <data name="Permissions Granted" xml:space="preserve">
-    <value>Δικαιώματα που Εχουν Παραχωρηθεί</value>
+    <value>Δικαιώματα που Έχουν Παραχωρηθεί</value>
   </data>
   <data name="Permissions Granted by this Role" xml:space="preserve">
     <value>Δικαιώματα που Παραχωρούνται από αυτόν τον Ρόλο</value>

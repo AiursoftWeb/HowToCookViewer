@@ -22,10 +22,10 @@
     <value>El enlace a la página principal de la marca.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Una opción de prueba para pruebas.</value>
+    <value>Una opción ficticia para pruebas.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Un número de prueba para pruebas.</value>
+    <value>Un número ficticio para pruebas.</value>
   </data>
   <data name="Allow Anonymous Agent" xml:space="preserve">
     <value>Permitir agente anónimo</value>
@@ -37,7 +37,7 @@
     <value>Permitir a los usuarios ajustar su apodo en la página de gestión de perfil.</value>
   </data>
   <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
-    <value>Permitir que los visitantes que no estén iniciados utilicen el Asistente de Recetas con límites de frecuencia más estrictos (máximo 4 preguntas por cada 15 minutos por IP y un presupuesto anónimo a nivel de sitio).</value>
+    <value>Permitir que los visitantes que no hayan iniciado sesión utilicen el Asistente de Recetas con límites de velocidad más estrictos (hasta 4 preguntas cada 15 minutos por IP y un presupuesto anónimo para todo el sitio).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL de inicio de la marca</value>
@@ -102,8 +102,8 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Modelo de localización</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
-    <value>Interruptor principal para la búsqueda de recetas semántica (basada en vectores). Cuando está activado y todas las dependencias están configuradas, los resultados de la búsqueda muestran una insignia verde \&quot;Búsqueda basada en IA (Base de datos vectorial)\&quot; y utilizan el ranking por similitud cosénica a través del modelo de incrustación. Cuando está desactivado, o cuando faltan las dependencias, la búsqueda vuelve silenciosamente a la coincidencia de palabras clave sin la insignia. Requiere la instancia de Ollama de incrustación (o el punto de conexión de chat de OpenAI como alternativa) y el modelo de incrustación.</value>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>Interruptor principal para la búsqueda de recetas semántica (basada en vectores). Cuando está activado y todas las dependencias están configuradas, los resultados de la búsqueda muestran una insignia verde &quot;Búsqueda basada en IA (Base de datos vectorial)&quot; y utilizan el ranking por similitud cosénica a través del modelo de incrustación. Cuando está desactivado, o cuando faltan las dependencias, la búsqueda vuelve silenciosamente a la coincidencia de palabras clave sin la insignia. Requiere la instancia de Ollama de incrustación (o el punto de conexión de chat de OpenAI como alternativa) y el modelo de incrustación.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Máximo de comentarios por día por usuario</value>
@@ -169,13 +169,13 @@
     <value>URL del repositorio Git desde el cual sincronizar las recetas de HowToCook.</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>El número de licencia ICP para usuarios de la región principal de China. Deje en blanco para ocultarlo.</value>
+    <value>El número de licencia ICP para usuarios de China continental. Déjelo en blanco para ocultarlo.</value>
   </data>
   <data name="The LLM model name used for recipe translation and ingredient extraction, e.g. qwen3.5:27b-q8_0. Must be available at the OpenAI Chat Endpoint above. Unrelated to embedding/vector search." xml:space="preserve">
     <value>Nombre del modelo LLM utilizado para la traducción de recetas y la extracción de ingredientes, por ejemplo, qwen3.5:27b-q8_0. Debe estar disponible en el extremo de chat de OpenAI anterior. No está relacionado con la búsqueda de embeddings/por vectores.</value>
   </data>
   <data name="The Ollama API base URL used specifically for generating recipe and query embeddings (vector search). Only the host is used — /api/embed is appended automatically. Falls back to OpenAI Chat Endpoint when empty. E.g. https://ollama.example.com" xml:space="preserve">
-    <value>La URL base de la API de Ollama utilizada específicamente para generar incrustaciones de recetas y consultas (búsqueda vectorial). Solo se utiliza el host; se añade automáticamente /api/embed. Si está vacío, se vuelve a la Endpoint de Chat de OpenAI. Por ejemplo, https://ollama.example.com</value>
+    <value>URL base de la API de Ollama utilizada específicamente para generar embeddings de recetas y consultas (búsqueda vectorial). Solo se usa el host; /api/embed se añade automáticamente. Si está vacío, se utiliza el Punto de conexión de chat de OpenAI como alternativa. Ej.: https://ollama.example.com</value>
   </data>
   <data name="The Ollama API endpoint used specifically for embedding (vector search). Falls back to Ollama API Endpoint when empty." xml:space="preserve">
     <value>Punto final de la API de Ollama utilizado específicamente para la incrustación (búsqueda vectorial). Si está vacío, se utiliza el punto final de la API de Ollama.</value>

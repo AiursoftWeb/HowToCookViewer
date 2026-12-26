@@ -85,7 +85,7 @@
     <value>Διαχείριση Γενικών Ρυθμίσεων</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Διαβάστε Δικαιώματα</value>
+    <value>Ανάγνωση Δικαιωμάτων</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ανάγνωση Ρόλων</value>
@@ -100,7 +100,7 @@
     <value>Προβολή Εργασιών Παρασκηνίου</value>
   </data>
   <data name="View System Context" xml:space="preserve">
-    <value>Προβολή Συστημικού Περιεχομένου</value>
+    <value>Προβολή Πλαισίου Συστήματος</value>
   </data>
 
 </root>

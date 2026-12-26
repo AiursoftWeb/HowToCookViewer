@@ -40,7 +40,7 @@
     <value>Brisanje računa</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Izbriši podatke računa</value>
+    <value>Obriši podatke računa</value>
   </data>
   <data name="This action is irreversible. Everything associated with your account will be permanently removed:" xml:space="preserve">
     <value>Ova radnja je nepovratna. Sve što je povezano s vašim računatom bit će trajno uklonjeno:</value>

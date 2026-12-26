@@ -25,7 +25,7 @@
     <value>HowToCook में कोई भी स्वतंत्र रूप से रेसिपी जोड़ या संपादित कर सकता है — बस GitHub पर रिपॉजिटरी को फॉक करें, अपनी बदलाव करें, और एक पुल रिक्वेस्ट सबमिट करें। आपकी रेसिपी सभी के लिए उपलब्ध हो जाएगी!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>बंद करें</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>कठिनाई</value>
@@ -49,7 +49,7 @@
     <value>Total {0} recipes</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>पुनः प्रयास करें</value>
+    <value>फिर से प्रयास करें</value>
   </data>
 
 </root>

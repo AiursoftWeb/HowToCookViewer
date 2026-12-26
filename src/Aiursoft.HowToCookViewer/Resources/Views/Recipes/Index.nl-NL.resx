@@ -25,7 +25,7 @@
     <value>Iedereen kan vrij recepten toevoegen of bewerken in HowToCook — fork gewoon de repository op GitHub, maak je wijzigingen en dien een pull request in. Je recept zal voor iedereen beschikbaar zijn!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Sluiten</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>Moeilijkheidsgraad</value>
@@ -49,7 +49,7 @@
     <value>Total {0} recipes</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>Probeer het opnieuw</value>
+    <value>Opnieuw proberen</value>
   </data>
 
 </root>

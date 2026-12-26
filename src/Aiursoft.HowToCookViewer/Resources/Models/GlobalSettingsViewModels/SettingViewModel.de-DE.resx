@@ -31,7 +31,7 @@
     <value>Beschreibung</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Konfiguriert</value>
+    <value>Ist konfiguriert</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>Wird durch Konfiguration überschrieben</value>

@@ -22,10 +22,10 @@
     <value>Liên kết đến trang chủ của thương hiệu.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Một lựa chọn giả mạo để kiểm thử.</value>
+    <value>Một lựa chọn mẫu để kiểm thử.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Một số giả mạo để kiểm thử.</value>
+    <value>Một số mẫu để kiểm thử.</value>
   </data>
   <data name="Allow Anonymous Agent" xml:space="preserve">
     <value>Cho phép Tác nhân ẩn danh</value>
@@ -61,7 +61,7 @@
     <value>Lựa chọn giả</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Số giả mạo</value>
+    <value>Số mẫu</value>
   </data>
   <data name="Embedding API Token" xml:space="preserve">
     <value>Mã thông báo API Nhúng</value>
@@ -102,14 +102,14 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Mô hình Bản địa hóa</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Công tắc chính để tìm kiếm công thức theo ngữ nghĩa (dựa trên vector). Khi được bật và tất cả các phụ thuộc đã được cấu hình, kết quả tìm kiếm sẽ hiển thị huy hiệu màu xanh lá cây &quot;Tìm kiếm dựa trên AI (Cơ sở dữ liệu Vector)&quot; và sử dụng xếp hạng tương đồng cosine thông qua mô hình nhúng. Khi bị tắt, hoặc khi thiếu các phụ thuộc, tìm kiếm sẽ tự động chuyển sang khớp từ khóa mà không có huy hiệu. Yêu cầu có Instance Ollama Nhúng (hoặc Điểm cuối Chat OpenAI làm dự phòng) và Mô hình Nhúng.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Số nhận xét tối đa mỗi ngày cho mỗi người dùng</value>
   </data>
   <data name="Maximum number of cached query embeddings in the database. When exceeded, the least recently accessed entries are evicted (LRU). Default 2000. Adjust based on your database capacity and expected query diversity." xml:space="preserve">
-    <value>Số lượng tối đa các embedding truy vấn được lưu trong cơ sở dữ liệu. Khi vượt quá, các mục ít được truy cập gần nhất sẽ bị xóa (LRU). Mặc định là 2000. Điều chỉnh dựa trên dung lượng cơ sở dữ liệu và mức độ đa dạng dự kiến của các truy vấn.</value>
+    <value>Số lượng tối đa các query embedding được lưu trong bộ nhớ đệm của cơ sở dữ liệu. Khi vượt quá giới hạn, các mục lâu không được truy cập nhất sẽ bị xóa (LRU). Mặc định là 2000. Hãy điều chỉnh tùy theo dung lượng cơ sở dữ liệu và độ đa dạng truy vấn dự kiến.</value>
   </data>
   <data name="Ollama API Endpoint" xml:space="preserve">
     <value>Điểm cuối API Ollama</value>

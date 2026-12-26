@@ -40,10 +40,10 @@
     <value>Prijavite se na svoj račun za nastavak</value>
   </data>
   <data name="Sign up" xml:space="preserve">
-    <value>Prijavite se</value>
+    <value>Registriraj se</value>
   </data>
   <data name="Welcome back!" xml:space="preserve">
-    <value>Dobrodošli natrag!</value>
+    <value>Dobro došli natrag!</value>
   </data>
 
 </root>

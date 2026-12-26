@@ -28,7 +28,7 @@
     <value>登入嘗試無效。</value>
   </data>
   <data name="Invalid login attempt. Please check username and password." xml:space="preserve">
-    <value>登入嘗試無效。請檢查使用者名稱同密碼。</value>
+    <value>登入嘗試無效。請檢查用戶名稱及密碼。</value>
   </data>
   <data name="Local login is disabled when OIDC authentication is enabled." xml:space="preserve">
     <value>啟用 OIDC 認證時，本地登錄已禁用。</value>

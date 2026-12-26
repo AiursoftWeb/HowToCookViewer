@@ -46,7 +46,7 @@
     <value>रद्द करें</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>बंद करें</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>एप्लिकेशन पुनरारंभ की पुष्टि करें</value>
@@ -79,7 +79,7 @@
     <value>जीसी मोड</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>हैंडल की संख्या</value>
+    <value>हैंडल गिनती</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>शीर्षक</value>
@@ -103,7 +103,7 @@
     <value>विधि</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>प्रवास</value>
+    <value>माइग्रेशन</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>पथ</value>
@@ -115,7 +115,7 @@
     <value>प्रक्रिया वास्तुकला</value>
   </data>
   <data name="Property" xml:space="preserve">
-    <value>संपत्ति</value>
+    <value>गुण</value>
   </data>
   <data name="Protocol" xml:space="preserve">
     <value>प्रोटोकॉल</value>

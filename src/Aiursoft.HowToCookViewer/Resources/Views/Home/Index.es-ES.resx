@@ -169,7 +169,7 @@
     <value>Cancelar</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Cerrar</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Viene con soporte para Docker para despliegues simplificados y consistentes.</value>
@@ -268,7 +268,7 @@
     <value>Página de Discusiones</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native de Docker</value>
+    <value>Nativo de Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockerizado para despliegue</value>
@@ -346,7 +346,7 @@
     <value>Fundador y Arquitecto de Aiursoft</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
-    <value>Marco vs. Solución</value>
+    <value>Framework vs. Solución</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratis</value>
@@ -607,7 +607,7 @@
     <value>Pipelines preconfigurados para dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Puerta de calidad</value>
+    <value>Control de calidad</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Autorización RBAC</value>
@@ -736,7 +736,7 @@
     <value>La Filosofía</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>La fundación empresarial .NET definitiva y comprobada en combate. Desde la autenticación hasta la inteligencia artificial, hemos resuelto las partes difíciles para que tú no tengas que hacerlo.</value>
+    <value>La base empresarial .NET definitiva y probada en producción. Desde la autenticación hasta la inteligencia artificial, hemos resuelto las partes difíciles para que tú no tengas que hacerlo.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>La barra de navegación se ajusta automáticamente en función de los roles y permisos del usuario.</value>
@@ -757,7 +757,7 @@
     <value>Campos sensibles a la zona horaria</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Confiable para aplicaciones de producción, incluyendo AnduinOS, StatHub y Warp. No solo compartimos este código; operamos toda nuestra empresa con él.</value>
+    <value>Respaldado por aplicaciones en producción, incluyendo AnduinOS, StatHub y Warp. No solo compartimos este código; operamos toda nuestra empresa con él.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Entorno unificado</value>
@@ -802,7 +802,7 @@
     <value>Sí, Aiursoft Template es completamente gratuito y de código abierto bajo la Licencia MIT. Puedes usarlo para proyectos personales y comerciales sin ningún coste.</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
-    <value>Puede obtener soporte de la comunidad a través de GitHub Discussions. Por favor, visite nuestra</value>
+    <value>Puedes obtener soporte de la comunidad a través de GitHub Discussions. Visita nuestra</value>
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Necesitarás el SDK de .NET 10, npm y tu IDE favorito, como Visual Studio o JetBrains Rider. Puedes encontrar la guía de configuración completa en nuestra documentación.</value>

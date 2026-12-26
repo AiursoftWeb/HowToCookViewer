@@ -25,7 +25,7 @@
     <value>요청 ID</value>
   </data>
   <data name="Return URL" xml:space="preserve">
-    <value>귀속 URL</value>
+    <value>반환 URL</value>
   </data>
 
 </root>

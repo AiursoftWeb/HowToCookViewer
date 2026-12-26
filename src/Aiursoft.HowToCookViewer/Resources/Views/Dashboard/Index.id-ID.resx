@@ -70,7 +70,7 @@
     <value>Hapus</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Datang dengan dukungan Docker untuk penyebaran yang disederhanakan dan konsisten.</value>
+    <value>Dilengkapi dukungan Docker untuk deployment yang sederhana dan konsisten.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Dilengkapi dengan dukungan Docker penuh untuk penyebaran yang disederhanakan, konsisten, dan andal.</value>
@@ -88,7 +88,7 @@
     <value>Terdockerisasi untuk Deployment</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized untuk Deploi yang Mudah</value>
+    <value>Terkontainerisasi Docker untuk Deployment yang Mudah</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Bilah Navigasi Dinamis</value>
@@ -226,7 +226,7 @@
     <value>Selamat datang</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Menggunakan Template Aiursoft?</value>
+    <value>Mengapa menggunakan Aiursoft Template?</value>
   </data>
   <data name="and discover something new to cook today." xml:space="preserve">
     <value>dan temukan sesuatu yang baru untuk dimasak hari ini.</value>

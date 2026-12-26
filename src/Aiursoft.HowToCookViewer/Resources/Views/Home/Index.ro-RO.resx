@@ -58,7 +58,7 @@
     <value>Aiursoft Template</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Template este alegerea noastră definitivă pentru proiectele enterprise! Este construit pentru dezvoltatori și este ușor, dar puternic. Putem sărim peste toate secțiunile repetitive pentru autentificare și managementul utilizatorilor.</value>
+    <value>Aiursoft Template este alegerea noastră definitivă pentru proiectele enterprise! Este construit pentru dezvoltatori și este ușor, dar puternic. Putem sări peste tot codul repetitiv pentru autentificare și gestionarea utilizatorilor.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Toate dependențele sunt înregistrate automat și sunt întotdeauna disponibile prin injectare în constructor.</value>
@@ -109,7 +109,7 @@
     <value>Traducere automată, alimentată de inteligență artificială, în 28 de limbi.</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
-    <value>Deplasare automată în clusteruri Docker Swarm sau Kubernetes.</value>
+    <value>Implementare automată în clustere Docker Swarm sau Kubernetes.</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
     <value>Sincronizare automată a rolurilor OpenID. Gestionează reguli unificate.</value>
@@ -142,7 +142,7 @@
     <value>Construiește-ți următorul proiect important,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>Construit pentru ingineri care se îngrijorează de calitate.</value>
+    <value>Construit pentru ingineri cărora le pasă de calitate.</value>
   </data>
   <data name="Built with Aiursoft Template" xml:space="preserve">
     <value>Creat cu șablonul Aiursoft</value>
@@ -166,10 +166,10 @@
     <value>Panou de administrare integrat</value>
   </data>
   <data name="Cancel" xml:space="preserve">
-    <value>Anulare</value>
+    <value>Anulează</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Închide</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Include suport pentru Docker pentru implementări simplificate și consistente.</value>
@@ -199,7 +199,7 @@
     <value>Documentație Concisă</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>Validare de coerentă</value>
+    <value>Validare de consistență</value>
   </data>
   <data name="Continue to Vultr" xml:space="preserve">
     <value>Continuă la Vultr</value>
@@ -217,7 +217,7 @@
     <value>Raport acoperire</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
-    <value>Platform Cruce</value>
+    <value>Multiplatformă</value>
   </data>
   <data name="Custom dev required" xml:space="preserve">
     <value>Se cere dezvoltare personalizată</value>
@@ -250,13 +250,13 @@
     <value>Creat pentru toți, de la începători până la experți.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Creat pentru era containerelor. Include pipe CI/CD preconfigurate pentru GitLab. Încărcați codul, treceți verificarea strictă de linting, testare automată și implementare automată în Docker Swarm sau Kubernetes.</value>
+    <value>Creat pentru era containerelor. Include pipeline-uri CI/CD preconfigurate pentru GitLab. Trimiteți codul, treceți verificarea strictă de linting, rulați testele automate și implementați automat în Docker Swarm sau Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
-    <value>Native DevOps</value>
+    <value>DevOps nativ</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Dezvoltați exclusiv în UTC, în timp ce sistemul convertește automat și afișează datele în fusul orar local al utilizatorului.</value>
@@ -268,7 +268,7 @@
     <value>Pagina de discuții</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker nativ</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Containerizat pentru Implementare</value>
@@ -280,7 +280,7 @@
     <value>Bara de Navigare Dinamică</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Schimba ușor între furnizorii de baze de date, inclusiv SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
+    <value>Schimbă ușor între furnizorii de baze de date, inclusiv SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Comută cu ușurință între furnizori precum SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
@@ -328,7 +328,7 @@
     <value>Funcționalități</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Oferește un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarurilor și protecție a confidențialității.</value>
+    <value>Oferă un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarurilor și protecție a confidențialității.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Include un sistem integrat de gestionare a fișierelor cu compresie automată a avatarurilor.</value>
@@ -340,10 +340,10 @@
     <value>RBAC cu granulație fină</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
-    <value>API flexibilă</value>
+    <value>API flexibil</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>Founder &amp; Architect la Aiursoft</value>
+    <value>Fondator și Arhitect la Aiursoft</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>Framework vs. Soluție</value>
@@ -355,7 +355,7 @@
     <value>Gratuit pentru totdeauna</value>
   </data>
   <data name="Free Software" xml:space="preserve">
-    <value>Software Liber</value>
+    <value>Software Gratuit</value>
   </data>
   <data name="Free for Commercial Use" xml:space="preserve">
     <value>Gratuit pentru utilizare comercială</value>
@@ -442,7 +442,7 @@
     <value>Infrastructura HowToCook este găzduită pe Vultr.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Am construit Aiursoft Template pentru că eram obosit să setez aceleași pipeline de Auth, Log și CI/CD pentru fiecare proiect enterprise nou. Acesta nu este doar un template; este practica optimă cristalizată din ani de medii de producție cu concurență ridicată. Îmi permite echipei să sară peste configurarea plictisitoare și să treacă direct la logică de afaceri.</value>
+    <value>Am construit Aiursoft Template pentru că m-am săturat să configurez aceleași pipeline-uri de autentificare, logare și CI/CD pentru fiecare proiect enterprise nou. Acesta nu este doar un șablon; reprezintă cele mai bune practici cristalizate din ani de medii de producție cu concurență ridicată. Permite echipei mele să sară peste configurarea plictisitoare și să treacă direct la logica de afaceri.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>Suport pentru IDE</value>
@@ -511,7 +511,7 @@
     <value>Gestionarea multiplelor fuse orare</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Suport pentru mai multe furnizori de baze de date</value>
+    <value>Suport pentru mai mulți furnizori de baze de date</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Suport pentru Multiple Baze de Date</value>
@@ -577,7 +577,7 @@
     <value>Capabil offline</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>Un Click Start</value>
+    <value>Pornire cu un singur clic</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Open Source</value>
@@ -607,7 +607,7 @@
     <value>Pipelines preconfigurate pentru dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Portocală de Calitate</value>
+    <value>Poartă de calitate</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Autorizare RBAC</value>
@@ -667,7 +667,7 @@
     <value>Container unic</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Supraîncărcări de Configurații Inteligente</value>
+    <value>Suprascrieri inteligente de configurare</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mod întunecat inteligent care se adaptează la setările sistemului utilizatorului.</value>
@@ -736,7 +736,7 @@
     <value>Filosofia</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>Fundamentul definitiv, testat în practică pentru întreprinderi în .NET. De la Autentificare până la Inteligență Artificială, am rezolvat părțile dificile, astfel încât să nu aibă nevoie să le rezolvi tu.</value>
+    <value>Fundamentul definitiv, testat în practică pentru aplicații enterprise .NET. De la autentificare până la inteligență artificială, am rezolvat părțile dificile, astfel încât să nu fii nevoit să le rezolvi tu.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Bara de navigare se ajustează automat în funcție de rolurile și permisiunile utilizatorului.</value>
@@ -757,7 +757,7 @@
     <value>Câmpuri conștiente de fusul orar</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Încrederea aplicațiilor de tip producție, inclusiv AnduinOS, StatHub și Warp. Nu doar împărtășim acest cod; îi folosim pentru întreaga noastră afacere.</value>
+    <value>De încredere pentru aplicații de producție, inclusiv AnduinOS, StatHub și Warp. Nu doar împărtășim acest cod; îl folosim pentru întreaga noastră afacere.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Mediu unitar</value>

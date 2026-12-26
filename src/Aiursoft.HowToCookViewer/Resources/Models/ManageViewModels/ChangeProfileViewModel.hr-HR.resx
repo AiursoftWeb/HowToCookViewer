@@ -28,7 +28,7 @@
     <value>{0} mora imati barem {1} znakova.</value>
   </data>
   <data name="The {0} must be at max {1} characters long." xml:space="preserve">
-    <value>{0} smije imati najviše {1} znakova.</value>
+    <value>{0} može imati najviše {1} znakova.</value>
   </data>
 
 </root>

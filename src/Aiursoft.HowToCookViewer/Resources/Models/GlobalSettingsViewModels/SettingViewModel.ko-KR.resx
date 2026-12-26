@@ -52,7 +52,7 @@
     <value>하위 폴더</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0}은(는) 필수 항목입니다.</value>
+    <value>{0}은(는) 필수입니다.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>유형</value>

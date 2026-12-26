@@ -31,7 +31,7 @@
     <value>Deskripsi</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Terkonfigurasi</value>
+    <value>Sudah Dikonfigurasi</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>Ditimpa oleh konfigurasi</value>
@@ -40,7 +40,7 @@
     <value>Kunci</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Ukuran Maks (MB)</value>
+    <value>Ukuran Maksimum (MB)</value>
   </data>
   <data name="Max size in MB" xml:space="preserve">
     <value>Ukuran maksimum dalam MB</value>

@@ -28,7 +28,7 @@
     <value>{0}이(가) 필요합니다.</value>
   </data>
   <data name="The {0} must be at least {1} characters long." xml:space="preserve">
-    <value>{0}(으)는 최소 {1}자 이상이어야 합니다.</value>
+    <value>{0}은(는) 최소 {1}자 이상이어야 합니다.</value>
   </data>
   <data name="The {0} must be at max {1} characters long." xml:space="preserve">
     <value>{0}는(은) 최대 {1}자 이내여야 합니다.</value>

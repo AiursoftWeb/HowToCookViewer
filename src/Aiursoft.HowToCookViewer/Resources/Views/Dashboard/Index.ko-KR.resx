@@ -151,7 +151,7 @@
     <value>Page navigation</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC 인증</value>
+    <value>RBAC 권한 부여</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>문서 읽기</value>
@@ -178,7 +178,7 @@
     <value>레시피 검색</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook</value>
+    <value>HowToCook의 &lt;strong class="text-white"&gt;{0}&lt;/strong&gt;개 레시피에서 검색</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>AI(벡터 데이터베이스) 기반 검색</value>
@@ -217,7 +217,7 @@
     <value>더 짧은 이름을 시도하거나 철자를 확인하세요.</value>
   </data>
   <data name="Type a recipe name above to search across all recipes with intelligent relevance ranking." xml:space="preserve">
-    <value>인기 검색 순서로 모든 레시피를 검색하려면 위에 레시피 이름을 입력하세요.</value>
+    <value>관련도 순으로 모든 레시피를 검색하려면 위에 레시피 이름을 입력하세요.</value>
   </data>
   <data name="Use the sidebar to browse recipes by category or difficulty level." xml:space="preserve">
     <value>사이드바를 사용하여 카테고리 또는 난이도별로 레시피를 찾아보세요.</value>
@@ -232,10 +232,10 @@
     <value>오늘 요리할 새로운 레시피를 발견해보세요.</value>
   </data>
   <data name="result for" xml:space="preserve">
-    <value>result for</value>
+    <value>개의 검색 결과:</value>
   </data>
   <data name="results for" xml:space="preserve">
-    <value>results for</value>
+    <value>개의 검색 결과:</value>
   </data>
   <data name="{0} recipes with photos" xml:space="preserve">
     <value>사진이 있는 {0}개의 레시피</value>

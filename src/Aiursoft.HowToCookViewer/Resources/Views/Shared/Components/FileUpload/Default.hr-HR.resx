@@ -40,16 +40,16 @@
     <value>Format slike nije dopušten (samo {{ value }}).</value>
   </data>
   <data name="The image height is too big ({{ value }}px max)." xml:space="preserve">
-    <value>Visina slike je prevelika (maks. {{ value }}px).</value>
+    <value>Visina slike je prevelika ({{ value }}px max).</value>
   </data>
   <data name="The image height is too small ({{ value }}px min)." xml:space="preserve">
     <value>Visina slike je premala ({{ value }}px min).</value>
   </data>
   <data name="The image width is too big ({{ value }}px max)." xml:space="preserve">
-    <value>Širina slike je prevelika ({{ value }}px max).</value>
+    <value>Širina slike je prevelika (maks. {{ value }} px).</value>
   </data>
   <data name="The image width is too small ({{ value }}px min)." xml:space="preserve">
-    <value>Širina slike je premala (min. {{ value }}px).</value>
+    <value>Širina slike je premala ({{ value }}px min).</value>
   </data>
 
 </root>

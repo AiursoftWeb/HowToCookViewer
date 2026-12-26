@@ -64,7 +64,7 @@
     <value>Configuração do Sistema</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Esta configuração é substituída pela configuração.</value>
+    <value>Esta definição é sobrescrita pela configuração.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Valor</value>

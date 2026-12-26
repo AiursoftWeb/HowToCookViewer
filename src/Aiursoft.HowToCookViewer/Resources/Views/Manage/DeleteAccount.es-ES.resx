@@ -34,7 +34,7 @@
     <value>Cancelar</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Zona de peligro</value>
+    <value>Zona de Peligro</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Eliminar cuenta</value>
@@ -46,7 +46,7 @@
     <value>Esta acción es irreversible. Todo lo asociado a su cuenta se eliminará de forma permanente:</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Sí, elimina mi cuenta</value>
+    <value>Sí, eliminar mi cuenta</value>
   </data>
   <data name="You will be signed out immediately and redirected to the home page." xml:space="preserve">
     <value>Se cerrará tu sesión inmediatamente y serás redirigido a la página de inicio.</value>

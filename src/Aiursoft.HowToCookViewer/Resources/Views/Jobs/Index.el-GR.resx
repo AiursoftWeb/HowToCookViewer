@@ -22,7 +22,7 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Εργασίες Με Hintergrund</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -31,7 +31,7 @@
     <value>Ακυρώθηκε</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Δημιουργεί δοκιμαστικές εργασίες σε διαφορετικές ουρές (15-30s ύπνος, 10% ρυθμός αποτυχίας). Οι εργασίες σε διαφορετικές ουρές εκτελούνται παράλληλα.</value>
+    <value>Δημιουργεί δοκιμαστικές εργασίες σε διαφορετικές ουρές (αναμονή 15-30 δευτ., ποσοστό αποτυχίας 10%). Οι εργασίες σε διαφορετικές ουρές εκτελούνται παράλληλα.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Απέτυχε</value>
@@ -67,7 +67,7 @@
     <value>Δεν έχουν καταχωρηθεί εργασίες παρασκηνίου. Προσθέστε εργασίες χρησιμοποιώντας τις services.AddBackgroundJob&lt;TJob&gt;() στο Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
-    <value>Κανένα εργασίες</value>
+    <value>Καμία εργασία</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
     <value>Δεν έχουν εκτελεστεί εργασίες την τελευταία ώρα.</value>
@@ -85,10 +85,10 @@
     <value>Όνομα Ουράς</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>Ουράστηκε Στις</value>
+    <value>Προστέθηκε στην Ουρά Στις</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Πρόσφατη Ιστορική Εκτέλεση</value>
+    <value>Πρόσφατο Ιστορικό Εκτελέσεων</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Εγγεγραμμένες Εργασίες</value>

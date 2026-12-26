@@ -40,13 +40,13 @@
     <value>Excluir Conta</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Excluir dados da conta</value>
+    <value>Excluir Dados da Conta</value>
   </data>
   <data name="This action is irreversible. Everything associated with your account will be permanently removed:" xml:space="preserve">
     <value>Esta ação é irreversível. Tudo associado à sua conta será removido permanentemente:</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Sim, exclua minha conta</value>
+    <value>Sim, excluir minha conta</value>
   </data>
   <data name="You will be signed out immediately and redirected to the home page." xml:space="preserve">
     <value>Você será desconectado imediatamente e redirecionado para a página inicial.</value>

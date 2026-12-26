@@ -37,10 +37,10 @@
     <value>Profilinizi değiştirin</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Kapat</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Tehlikeli Bölge</value>
+    <value>Tehlike Bölgesi</value>
   </data>
   <data name="Delete your account" xml:space="preserve">
     <value>Hesabınızı silin</value>

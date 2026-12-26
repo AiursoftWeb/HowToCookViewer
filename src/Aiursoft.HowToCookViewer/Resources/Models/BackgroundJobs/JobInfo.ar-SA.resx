@@ -34,7 +34,7 @@
     <value>اسم الطابور</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>مُرتّب في</value>
+    <value>أُضيف إلى الطابور في</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>نوع الخدمة</value>

@@ -28,7 +28,7 @@
     <value>Lozinka</value>
   </data>
   <data name="The password and confirmation password do not match." xml:space="preserve">
-    <value>Lozinka i potvrda lozinke ne odgovaraju.</value>
+    <value>Lozinka i potvrda lozinke se ne podudaraju.</value>
   </data>
   <data name="The {0} is not a valid email address." xml:space="preserve">
     <value>{0} nije valjana adresa e-pošte.</value>
@@ -37,7 +37,7 @@
     <value>{0} je obavezno.</value>
   </data>
   <data name="The {0} must be at least {2} and at max {1} characters long." xml:space="preserve">
-    <value>{0} mora imati najmanje {2} i najviše {1} znakova.</value>
+    <value>{0} mora imati barem {2} i najviše {1} znakova.</value>
   </data>
 
 </root>

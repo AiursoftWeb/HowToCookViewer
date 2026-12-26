@@ -46,7 +46,7 @@
     <value>Avbryt</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Stäng</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Bekräfta omstart av applikation</value>

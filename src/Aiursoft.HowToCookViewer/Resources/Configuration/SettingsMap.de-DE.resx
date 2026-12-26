@@ -37,10 +37,10 @@
     <value>Benutzern erlauben, ihren Spitznamen auf der Seite zur Profilverwaltung anzupassen.</value>
   </data>
   <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
-    <value>Erlaubt Besuchern, die nicht angemeldet sind, den Recipe Assistant mit strengeren Ratenlimits zu verwenden (max. 4 Fragen pro 15 Minuten pro IP und ein sitzendweites anonymes Budget).</value>
+    <value>Erlaubt nicht angemeldeten Besuchern die Nutzung des Rezeptassistenten mit strengeren Ratenbegrenzungen (bis zu 4 Fragen pro 15 Minuten pro IP und ein seitenweites anonymes Budget).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand-Startseite-URL</value>
+    <value>Marken-Startseiten-URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Markenname</value>
@@ -52,7 +52,7 @@
     <value>Schwellenwert für die Kosinus-Ähnlichkeit (0-100) zum Zusammenfassen ähnlicher Zutatenbezeichnungen in Gruppen. 100 bedeutet, dass nur identische Vektoren übereinstimmen, niedrigere Werte führen zu einem aggressiveren Zusammenfassen. Standardwert: 83.</value>
   </data>
   <data name="Display a promotion banner on the home page thanking Voxihost for sponsoring the server." xml:space="preserve">
-    <value>Zeigen Sie einen Werbebanner auf der Startseite, der sich bei Voxihost für die Sponsoring des Servers bedankt.</value>
+    <value>Zeigt auf der Startseite ein Werbebanner an, das sich bei Voxihost für das Sponsoring des Servers bedankt.</value>
   </data>
   <data name="Display the Vultr promotion banner on the home page." xml:space="preserve">
     <value>Vultr-Promotionsbanner auf der Startseite anzeigen.</value>
@@ -102,14 +102,14 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Lokalisierungsmodell</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Hauptschalter für die semantische (vektorbasierte) Rezeptsuche. Wenn aktiviert und alle Abhängigkeiten konfiguriert sind, zeigen die Suchergebnisse ein grünes Badge „Suche basierend auf KI (Vektordatenbank)“ an und verwenden das Cosine-Similarity-Ranking über das Embedding-Modell. Wenn deaktiviert oder wenn Abhängigkeiten fehlen, fällt die Suche automatisch auf die Schlüsselwortübereinstimmung ohne Badge zurück. Erfordert eine Embedding-Ollama-Instanz (oder OpenAI-Chat-Endpunkt als Fallback) und ein Embedding-Modell.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Maximale Anzahl an Kommentaren pro Tag und Benutzer</value>
   </data>
   <data name="Maximum number of cached query embeddings in the database. When exceeded, the least recently accessed entries are evicted (LRU). Default 2000. Adjust based on your database capacity and expected query diversity." xml:space="preserve">
-    <value>Maximale Anzahl zwischengespeicherter Query-Embeddings in der Datenbank. Bei Überschreitung werden die am wenigsten zuletzt zugreifbaren Einträge verworfen (LRU). Standardwert: 2000. Anpassen basierend auf der Datenbankkapazität und der erwarteten Query-Vielfalt.</value>
+    <value>Maximale Anzahl zwischengespeicherter Abfrage-Embeddings in der Datenbank. Bei Überschreitung werden die am längsten nicht mehr abgerufenen Einträge verworfen (LRU). Standard: 2000. Passen Sie diesen Wert an Ihre Datenbankkapazität und die erwartete Abfragevielfalt an.</value>
   </data>
   <data name="Ollama API Endpoint" xml:space="preserve">
     <value>Ollama-API-Endpunkt</value>
@@ -181,7 +181,7 @@
     <value>Der für das Einbetten (Vektorsuche) spezifisch verwendete Ollama-API-Endpunkt. Bei leerer Eingabe wird der Ollama-API-Endpunkt als Fallback verwendet.</value>
   </data>
   <data name="The OpenAI-compatible chat completions endpoint dedicated to the interactive Recipe Assistant. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to translation or embedding." xml:space="preserve">
-    <value>Der OpenAI-kompatible Chat-Completions-Endpunkt, der dem interaktiven Rezeptassistenten gewidmet ist. Z. B. https://ollama.example.com/v1/chat/completions. Unbezieht sich nicht auf Übersetzung oder Embedding.</value>
+    <value>Der OpenAI-kompatible Chat-Completions-Endpunkt speziell für den interaktiven Rezeptassistenten. Z. B. https://ollama.example.com/v1/chat/completions. Unabhängig von Übersetzung oder Embedding.</value>
   </data>
   <data name="The OpenAI-compatible chat completions endpoint for recipe translation, e.g. https://ollama.example.com/api/chat/completions" xml:space="preserve">
     <value>Der OpenAI-kompatible Endpunkt für Chat-Vervollständigungen zur Rezeptübersetzung, z. B. https://ollama.example.com/api/chat/completions</value>
