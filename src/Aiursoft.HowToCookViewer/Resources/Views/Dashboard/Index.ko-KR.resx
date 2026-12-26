@@ -178,7 +178,7 @@
     <value>레시피 검색</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>HowToCook의 &lt;strong class="text-white"&gt;{0}&lt;/strong&gt;개 레시피에서 검색</value>
+    <value>HowToCook의 &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt;개 레시피에서 검색</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>AI(벡터 데이터베이스) 기반 검색</value>

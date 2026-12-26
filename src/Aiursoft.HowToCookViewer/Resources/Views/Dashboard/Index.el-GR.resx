@@ -178,7 +178,7 @@
     <value>Αναζήτηση Συνταγών</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Αναζήτηση σε &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; συνταγές από το HowToCook</value>
+    <value>Αναζήτηση σε &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; συνταγές από το HowToCook</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>Αναζήτηση με βάση την Τεχνητή Νοημοσύνη (Βάση Δεδομένων Διανυσμάτων)</value>

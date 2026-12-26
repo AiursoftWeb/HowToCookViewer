@@ -169,7 +169,7 @@
     <value>Table</value>
   </data>
   <data name="This will gracefully shut down the application. A process manager is expected to restart it." xml:space="preserve">
-    <value>Cela arrêtera l'application proprement. Un gestionnaire de processus est censé la redémarrer.</value>
+    <value>Cela arrêtera l&apos;application proprement. Un gestionnaire de processus est censé la redémarrer.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
     <value>Nombre de threads</value>

@@ -105,6 +105,9 @@
   <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Anlamsal (vektör tabanlı) tarif arama için ana anahtar. Etkinleştirildiğinde ve tüm bağımlılıklar yapılandırıldığında, arama sonuçları yeşil bir &quot;Yapay Zeka (Vektör Veritabanı) Tabanlı Arama&quot; rozeti gösterir ve gömme modeli aracılığıyla kosinüs benzerliği sıralaması kullanır. Devre dışı bırakıldığında veya bağımlılıklar eksik olduğunda, arama rozet olmadan anahtar kelime eşlemesine sessizce düşer. Gömme Ollama Örneği (yedekleme olarak OpenAI Sohbet Uç Noktası) ve Gömme Modeli gerektirir.</value>
   </data>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>Anlamsal (vektör tabanlı) tarif araması için ana anahtar. Etkinleştirildiğinde ve tüm bağımlılıklar yapılandırıldığında, arama sonuçları yeşil bir &quot;Yapay Zekâ Tabanlı Arama (Vektör Veritabanı)&quot; rozeti gösterir ve gömme modeli aracılığıyla kosinüs benzerliği sıralaması kullanır. Devre dışı bırakıldığında veya bağımlılıklar eksik olduğunda, arama rozet olmadan sessizce anahtar kelime eşleştirmesine geri döner. Gömme Ollama Örneği (veya yedek olarak OpenAI Sohbet Uç Noktası) ve Gömme Modeli gerektirir.</value>
+  </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Kullanıcı Başına Günde Maksimum Yorum Sayısı</value>
   </data>
@@ -226,7 +229,7 @@
     <value>Bir kullanıcının günde gönderebileceği maksimum yorum sayısı.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Frontend'de görüntülenen proje adı.</value>
+    <value>Frontend&apos;de görüntülenen proje adı.</value>
   </data>
   <data name="Use AI Search" xml:space="preserve">
     <value>AI Aramasını Kullan</value>

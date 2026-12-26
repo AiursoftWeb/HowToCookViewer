@@ -178,7 +178,7 @@
     <value>Buscar recetas</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Busca entre &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; recetas de HowToCook</value>
+    <value>Busca entre &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recetas de HowToCook</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>Búsqueda basada en IA (Base de datos vectorial)</value>

@@ -442,7 +442,7 @@
     <value>HowToCook altyapısı Vultr üzerinde barındırılmaktadır.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Aiursoft Template'ı her yeni kurumsal proje için aynı Auth, Log ve CI/CD işlem hatlarını kurmaktan bıktığım için oluşturdum. Bu sadece bir şablon değil; yüksek eşzamanlılıklı üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Ekibimin sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
+    <value>Aiursoft Template&apos;ı her yeni kurumsal proje için aynı Auth, Log ve CI/CD işlem hatlarını kurmaktan bıktığım için oluşturdum. Bu sadece bir şablon değil; yüksek eşzamanlılıklı üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Ekibimin sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE Desteği</value>
@@ -571,7 +571,7 @@
     <value>OIDC &amp; SSO</value>
   </data>
   <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>ORM ve Migration'lar</value>
+    <value>ORM ve Migration&apos;lar</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Çevrimdışı Kullanım Destekli</value>
