@@ -28,7 +28,7 @@
     <value>Κάντε μια ερώτηση σχετικά με τις ευρετηριασμένες συνταγές, τα υλικά ή τις συμβουλές μαγειρικής. Οι απαντήσεις περιλαμβάνουν αναφορές σε συνταγές· επιβεβαιώστε τις λεπτομέρειες στις αρχικές συνταγές.</value>
   </data>
   <data name="Ask the recipes" xml:space="preserve">
-    <value>Ρώτα τις συνταγές</value>
+    <value>Ρωτήστε για τις συνταγές</value>
   </data>
   <data name="Assistant" xml:space="preserve">
     <value>Βοηθός</value>
@@ -97,13 +97,13 @@
     <value>Η αίτηση απέτυχε. Προσπαθήστε ξανά.</value>
   </data>
   <data name="The turn was cancelled." xml:space="preserve">
-    <value>Η σειρά ακυρώθηκε.</value>
+    <value>Η απάντηση ακυρώθηκε.</value>
   </data>
   <data name="Tool call" xml:space="preserve">
     <value>Κλήση εργαλείου</value>
   </data>
   <data name="View agent activity" xml:space="preserve">
-    <value>Προβολή δραστηριότητας πράκτορα</value>
+    <value>Προβολή δραστηριότητας βοηθού</value>
   </data>
 
 </root>

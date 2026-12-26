@@ -25,7 +25,7 @@
     <value>สูตรทั้งหมด</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>อาหารจากสัตว์น้ำ</value>
+    <value>อาหารทะเล</value>
   </data>
   <data name="Breakfast" xml:space="preserve">
     <value>อาหารเช้า</value>
@@ -61,13 +61,13 @@
     <value>วัตถุดิบและอุปกรณ์</value>
   </data>
   <data name="Least Commented" xml:space="preserve">
-    <value>แสดงความคิดเห็นน้อยที่สุด</value>
+    <value>ความคิดเห็นน้อยที่สุด</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>มีรายการโปรดน้อยที่สุด</value>
+    <value>อยู่ในรายการโปรดน้อยที่สุด</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>ชื่นชอบน้อยที่สุด</value>
+    <value>ถูกใจน้อยที่สุด</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
     <value>แคลอรี่ต่ำสุด</value>
@@ -76,10 +76,10 @@
     <value>อาหารเนื้อ</value>
   </data>
   <data name="Most Commented" xml:space="preserve">
-    <value>แสดงความคิดเห็นมากที่สุด</value>
+    <value>ความคิดเห็นมากที่สุด</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>ที่ชื่นชอบมากที่สุด</value>
+    <value>อยู่ในรายการโปรดมากที่สุด</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
     <value>ยอดนิยม</value>

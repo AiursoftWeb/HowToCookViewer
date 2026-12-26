@@ -37,7 +37,7 @@
     <value>计算</value>
   </data>
   <data name="Condiments" xml:space="preserve">
-    <value>调味品</value>
+    <value>酱料</value>
   </data>
   <data name="Desserts" xml:space="preserve">
     <value>甜点</value>
@@ -73,7 +73,7 @@
     <value>最低卡路里</value>
   </data>
   <data name="Meat Dishes" xml:space="preserve">
-    <value>肉类菜肴</value>
+    <value>荤菜</value>
   </data>
   <data name="Most Commented" xml:space="preserve">
     <value>评论最多</value>

@@ -40,7 +40,7 @@
     <value>구성 파일 경로</value>
   </data>
   <data name="Container Context" xml:space="preserve">
-    <value>컨텍스트 컨테이너</value>
+    <value>컨테이너 컨텍스트</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>기여하기</value>
@@ -151,13 +151,13 @@
     <value>http://localhost:5000에 접속하세요.</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>피드백에 관심을 가지고 있습니다! 이슈 트래커를 통해 제안이나 기능 요청을 제출할 수 있습니다.</value>
+    <value>소중한 피드백을 기다리고 있습니다! 이슈 트래커를 통해 제안이나 기능 요청을 제출할 수 있습니다.</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>기본 비밀번호는:</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>이동 경로</value>
   </data>
 
 </root>

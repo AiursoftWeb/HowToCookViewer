@@ -94,7 +94,7 @@
     <value>Последнее обновление:</value>
   </data>
   <data name="Light" xml:space="preserve">
-    <value>Лёгкий</value>
+    <value>Лёгкое</value>
   </data>
   <data name="Like" xml:space="preserve">
     <value>Нравится</value>
@@ -106,7 +106,7 @@
     <value>Войдите, чтобы оставить комментарий</value>
   </data>
   <data name="Moderate" xml:space="preserve">
-    <value>Умеренный</value>
+    <value>Умеренное</value>
   </data>
   <data name="No comments yet. Be the first to leave one!" xml:space="preserve">
     <value>Комментариев пока нет. Будьте первым, кто оставит свой комментарий!</value>

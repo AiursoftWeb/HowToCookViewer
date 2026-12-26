@@ -28,13 +28,13 @@
     <value>找不到相似的食譜。</value>
   </data>
   <data name="Similar Recipes" xml:space="preserve">
-    <value>相若食譜</value>
+    <value>類似食譜</value>
   </data>
   <data name="Source Recipe" xml:space="preserve">
     <value>來源食譜</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>麵包屑</value>
+    <value>麵包屑導航</value>
   </data>
 
 </root>

@@ -148,7 +148,7 @@
     <value>OpenID Connect連携</value>
   </data>
   <data name="Page navigation" xml:space="preserve">
-    <value>Page navigation</value>
+    <value>ページナビゲーション</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC認可</value>
@@ -241,7 +241,7 @@
     <value>写真付きレシピ {0} 件</value>
   </data>
   <data name="‹ Prev" xml:space="preserve">
-    <value>‹ 前</value>
+    <value>‹ 前へ</value>
   </data>
 
 </root>

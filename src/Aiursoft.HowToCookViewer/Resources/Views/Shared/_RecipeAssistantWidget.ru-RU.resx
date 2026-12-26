@@ -58,7 +58,7 @@
     <value>Гостевой режим: не более 4 вопросов каждые 15 минут.</value>
   </data>
   <data name="Hi! Ask me anything about cooking." xml:space="preserve">
-    <value>Привет! Спроси меня о чём угодно, что касается готовки.</value>
+    <value>Привет! Спросите меня о чём угодно, что касается готовки.</value>
   </data>
   <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
     <value>Я знаю, какой рецепт вы просматриваете, и могу найти ингредиенты, этапы приготовления и советы по всему HowToCook с проверенными ссылками.</value>
@@ -124,7 +124,7 @@
     <value>Генерация остановлена.</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>Остановка текущего хода…</value>
+    <value>Остановка текущего ответа…</value>
   </data>
   <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
     <value>Опишите основные ингредиенты и шаги этого рецепта</value>
@@ -136,7 +136,7 @@
     <value>Срок действия этого диалога истёк. Начните новый диалог, чтобы продолжить.</value>
   </data>
   <data name="Understanding your question with this recipe…" xml:space="preserve">
-    <value>Понимаю ваш вопрос по этому рецепту…</value>
+    <value>Анализ вашего вопроса по этому рецепту…</value>
   </data>
   <data name="Up to 2 recent chats" xml:space="preserve">
     <value>До 2 последних чатов</value>
@@ -151,7 +151,7 @@
     <value>Какие советы или типичные ошибки мне нужно учитывать при приготовлении этого блюда?</value>
   </data>
   <data name="turns" xml:space="preserve">
-    <value>ходов</value>
+    <value>сообщений</value>
   </data>
 
 </root>

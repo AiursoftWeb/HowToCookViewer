@@ -85,7 +85,7 @@
     <value>중지</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>현재 턴을 중지하는 중…</value>
+    <value>현재 처리를 중지하는 중…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
     <value>어시스턴트가 구성되지 않았습니다. 관리자가 레시피 에이전트 엔드포인트와 레시피 에이전트 모델을 구성해야 합니다.</value>

@@ -37,7 +37,7 @@
     <value>ผู้ช่วย AI อัตโนมัติ — คำตอบอาจไม่ถูกต้อง กรุณาตรวจสอบรายละเอียดสำคัญจากแหล่งที่มา</value>
   </data>
   <data name="Broadening search across recipes…" xml:space="preserve">
-    <value>กำลังขยายขอบเขตการค้นหาข้ามสูตรอาหาร…</value>
+    <value>กำลังขยายขอบเขตการค้นหาในสูตรอาหารทั้งหมด…</value>
   </data>
   <data name="Connection interrupted. Reconnecting…" xml:space="preserve">
     <value>การเชื่อมต่อถูกตัดขาด กำลังเชื่อมต่อใหม่…</value>
@@ -103,7 +103,7 @@
     <value>คำค้น</value>
   </data>
   <data name="Searched recipes" xml:space="preserve">
-    <value>ค้นพบสูตรอาหาร</value>
+    <value>ค้นหาสูตรอาหารแล้ว</value>
   </data>
   <data name="Searching recipes and cooking tips…" xml:space="preserve">
     <value>กำลังค้นหาสูตรอาหารและเคล็ดลับการทำอาหาร…</value>

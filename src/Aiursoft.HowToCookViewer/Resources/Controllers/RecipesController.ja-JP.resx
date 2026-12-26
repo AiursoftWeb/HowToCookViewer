@@ -25,7 +25,7 @@
     <value>すべてのレシピ</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>水産</value>
+    <value>魚介料理</value>
   </data>
   <data name="Breakfast" xml:space="preserve">
     <value>朝食</value>
@@ -52,7 +52,7 @@
     <value>推定カロリー</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
-    <value>カロリー最高</value>
+    <value>カロリーが高い順</value>
   </data>
   <data name="Images" xml:space="preserve">
     <value>画像</value>
@@ -64,13 +64,13 @@
     <value>コメントが少ない順</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>お気に入り最少</value>
+    <value>お気に入りが少ない順</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
     <value>いいねが少ない順</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
-    <value>カロリー最少</value>
+    <value>カロリーが低い順</value>
   </data>
   <data name="Meat Dishes" xml:space="preserve">
     <value>肉料理</value>

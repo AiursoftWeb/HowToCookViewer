@@ -124,7 +124,7 @@
     <value>Двуязычные руководства</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
-    <value>И рецепты, и этот просмотрщик являются открытым исходным кодом. Прозрачность, совместная работа и бесплатно навсегда.</value>
+    <value>И рецепты, и этот сайт имеют открытый исходный код. Прозрачно, совместно и бесплатно навсегда.</value>
   </data>
   <data name="Browse All Recipes" xml:space="preserve">
     <value>Просмотреть все рецепты</value>
@@ -652,7 +652,7 @@
     <value>Поиск рецептов (например, помидоры, яйца, тофу…)</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Разверни сам</value>
+    <value>Развернуть у себя</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Переходите с уверенностью</value>

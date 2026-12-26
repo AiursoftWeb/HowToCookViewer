@@ -505,7 +505,7 @@
     <value>Los modelos se validan en ambos lados, cliente y servidor, basándose en las anotaciones de datos.</value>
   </data>
   <data name="Most Loved Recipes" xml:space="preserve">
-    <value>Recetas más queridas</value>
+    <value>Recetas más populares</value>
   </data>
   <data name="Multi-timezone Handling" xml:space="preserve">
     <value>Gestión de múltiples zonas horarias</value>
@@ -745,7 +745,7 @@
     <value>La plantilla está diseñada para una implementación sencilla. Incluye soporte completo para Docker, por lo que puedes containerizar tu aplicación y ejecutarla en cualquier lugar. También puedes implementarla directamente en IIS, Azure App Service o cualquier servidor que admita ASP.NET Core.</value>
   </data>
   <data name="This is a referral link. If you become a paying Vultr customer, we may receive a referral reward at no additional cost to you." xml:space="preserve">
-    <value>Este es un enlace de referencia. Si se convierte en un cliente de pago de Vultr, podemos recibir una recompensa por la referencia sin ningún costo adicional para usted.</value>
+    <value>Este es un enlace de referido. Si te conviertes en cliente de pago de Vultr, podemos recibir una recompensa sin ningún coste adicional para ti.</value>
   </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Este es un proyecto de plantilla</value>

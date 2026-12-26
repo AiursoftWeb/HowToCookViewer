@@ -124,7 +124,7 @@
     <value>Διγλωσσικά Μαθήματα</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
-    <value>Τόσο οι συνταγές όσο και αυτός ο προβολέας είναι ανοιχτού κώδικα. Διαφανείς, συνεργατικές και δωρεάν για πάντα.</value>
+    <value>Τόσο οι συνταγές όσο και αυτή η εφαρμογή είναι ανοιχτού κώδικα. Διαφανής, συνεργατική και δωρεάν για πάντα.</value>
   </data>
   <data name="Browse All Recipes" xml:space="preserve">
     <value>Προβολή Όλων των Συνταγών</value>
@@ -181,10 +181,10 @@
     <value>Περιλαμβάνει αυστηρούς δοκιμαστικούς ελέγχους μονάδας, κάνοντας την ανάπτυξη βασισμένη σε δοκιμές εύκολη.</value>
   </data>
   <data name="Community Driven" xml:space="preserve">
-    <value>Οδηγούμενο από την Κοινότητα</value>
+    <value>Με τη δύναμη της κοινότητας</value>
   </data>
   <data name="Community Favourites" xml:space="preserve">
-    <value>Κοινοτικές Αγαπημένες</value>
+    <value>Αγαπημένα της κοινότητας</value>
   </data>
   <data name="Community-sourced, AI-translated, and free forever." xml:space="preserve">
     <value>Προέρχεται από την κοινότητα, μεταφράστηκε με τεχνητή νοημοσύνη και είναι δωρεάν για πάντα.</value>
@@ -646,7 +646,7 @@
     <value>Αναζήτηση</value>
   </data>
   <data name="Search by ingredient, dish name, or category to find exactly what you want to cook today." xml:space="preserve">
-    <value>Αναζητήστε με βάση τη πρώτη ύλη, το όνομα του πιάτου ή την κατηγορία για να βρείτε ακριβώς αυτό που θέλετε να μαγειρέψετε σήμερα.</value>
+    <value>Αναζητήστε με βάση το υλικό, το όνομα του πιάτου ή την κατηγορία για να βρείτε ακριβώς αυτό που θέλετε να μαγειρέψετε σήμερα.</value>
   </data>
   <data name="Search recipes placeholder" xml:space="preserve">
     <value>Αναζήτηση συνταγών (π.χ. ντομάτα, αυγό, τόφου…)</value>
@@ -781,7 +781,7 @@
     <value>Καλώς ήρθατε</value>
   </data>
   <data name="What Makes It Special" xml:space="preserve">
-    <value>Τι το κάνει ειδικό</value>
+    <value>Τι το κάνει ξεχωριστό</value>
   </data>
   <data name="What do I need to get started?" xml:space="preserve">
     <value>Τι χρειάζομαι για να ξεκινήσω;</value>

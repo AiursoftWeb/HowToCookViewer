@@ -136,7 +136,7 @@
     <value>コメントを書く…</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>パンくずリスト</value>
   </data>
   <data name="commits" xml:space="preserve">
     <value>コミット</value>

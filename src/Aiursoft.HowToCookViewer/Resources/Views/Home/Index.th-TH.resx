@@ -91,7 +91,7 @@
     <value>โหมดมืดอัตโนมัติ</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>การฉีดการพึ่งพาอัตโนมัติ</value>
+    <value>Dependency Injection อัตโนมัติ</value>
   </data>
   <data name="Automatic Role Sync" xml:space="preserve">
     <value>การซิงค์บทบาทอัตโนมัติ</value>
@@ -124,7 +124,7 @@
     <value>คู่มือสองภาษา</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
-    <value>ทั้งสูตรอาหารและตัวดูข้อมูลนี้เป็นโอเพนซอร์ส โปร่งใส ร่วมมือกัน และใช้งานฟรีตลอดไป</value>
+    <value>ทั้งสูตรอาหารและเว็บไซต์นี้เป็นโอเพนซอร์ส โปร่งใส ร่วมกันพัฒนาได้ และใช้งานฟรีตลอดไป</value>
   </data>
   <data name="Browse All Recipes" xml:space="preserve">
     <value>ดูสูตรอาหารทั้งหมด</value>
@@ -184,7 +184,7 @@
     <value>ขับเคลื่อนโดยชุมชน</value>
   </data>
   <data name="Community Favourites" xml:space="preserve">
-    <value>ที่ชื่นชอบโดยชุมชน</value>
+    <value>สูตรโปรดของชุมชน</value>
   </data>
   <data name="Community-sourced, AI-translated, and free forever." xml:space="preserve">
     <value>ชุมชนเป็นผู้รวบรวม, แปลโดย AI, และฟรีตลอดไป</value>

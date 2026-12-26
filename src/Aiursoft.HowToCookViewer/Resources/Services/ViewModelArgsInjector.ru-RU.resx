@@ -40,7 +40,7 @@
     <value>Aiursoft Template</value>
   </data>
   <data name="All Recipes" xml:space="preserve">
-    <value>Все рецепты</value>
+    <value>Главная</value>
   </data>
   <data name="Anonymous" xml:space="preserve">
     <value>Аноним</value>
@@ -274,7 +274,7 @@
     <value>Шаблоны</value>
   </data>
   <data name="Tip" xml:space="preserve">
-    <value>Подсказка</value>
+    <value>Совет</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Неавторизованный</value>

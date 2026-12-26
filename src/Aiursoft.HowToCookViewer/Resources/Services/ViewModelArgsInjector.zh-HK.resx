@@ -46,7 +46,7 @@
     <value>匿名</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>水產</value>
+    <value>海鮮</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
     <value>背景工作</value>
@@ -70,7 +70,7 @@
     <value>按收藏數</value>
   </data>
   <data name="By Likes" xml:space="preserve">
-    <value>按點讚數</value>
+    <value>按讚好數</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>更改頭像</value>
@@ -88,7 +88,7 @@
     <value>點擊登入</value>
   </data>
   <data name="Condiments" xml:space="preserve">
-    <value>醬料</value>
+    <value>調味料</value>
   </data>
   <data name="Cooking Assistant" xml:space="preserve">
     <value>烹飪助手</value>
@@ -139,7 +139,7 @@
     <value>全域設定</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
-    <value>最高熱量</value>
+    <value>最高卡路里</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>首頁</value>
@@ -166,7 +166,7 @@
     <value>最少收藏</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>最少點讚</value>
+    <value>最少讚好</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>帳戶暫時停用</value>
@@ -184,7 +184,7 @@
     <value>管理</value>
   </data>
   <data name="Meat Dishes" xml:space="preserve">
-    <value>葷菜</value>
+    <value>肉類菜式</value>
   </data>
   <data name="Most Commented" xml:space="preserve">
     <value>最多評論</value>
@@ -193,7 +193,7 @@
     <value>最多收藏</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
-    <value>最多點讚</value>
+    <value>最多讚好</value>
   </data>
   <data name="My Favorites" xml:space="preserve">
     <value>我的收藏</value>
@@ -241,7 +241,7 @@
     <value>搜尋食譜（如：番茄、雞蛋、豆腐…）</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>自行托管</value>
+    <value>自行託管</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
     <value>半成品</value>
@@ -274,7 +274,7 @@
     <value>模板</value>
   </data>
   <data name="Tip" xml:space="preserve">
-    <value>提示</value>
+    <value>烹飪貼士</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>未獲授權</value>
@@ -286,7 +286,7 @@
     <value>用戶</value>
   </data>
   <data name="Vegetable Dishes" xml:space="preserve">
-    <value>素菜</value>
+    <value>蔬菜菜式</value>
   </data>
 
 </root>

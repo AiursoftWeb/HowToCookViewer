@@ -25,7 +25,7 @@
     <value>所有食譜</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>水產</value>
+    <value>海鮮</value>
   </data>
   <data name="Breakfast" xml:space="preserve">
     <value>早餐</value>
@@ -61,7 +61,7 @@
     <value>材料與工具</value>
   </data>
   <data name="Least Commented" xml:space="preserve">
-    <value>最少評論</value>
+    <value>最少留言</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
     <value>最少收藏</value>
@@ -70,7 +70,7 @@
     <value>最少讚好</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
-    <value>最低熱量</value>
+    <value>最低卡路里</value>
   </data>
   <data name="Meat Dishes" xml:space="preserve">
     <value>肉類菜式</value>
@@ -82,7 +82,7 @@
     <value>最多收藏</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
-    <value>最多人按讚</value>
+    <value>最多讚好</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
     <value>半成品</value>

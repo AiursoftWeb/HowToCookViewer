@@ -124,7 +124,7 @@
     <value>دروس ثنائية اللغة</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
-    <value>كلا الوصفات وهذا المستعرض مفتوح المصدر. شفاف، تعاوني، ومجاني إلى الأبد.</value>
+    <value>كلٌّ من الوصفات وهذا الموقع مفتوح المصدر؛ شفاف وتعاوني ومجاني للأبد.</value>
   </data>
   <data name="Browse All Recipes" xml:space="preserve">
     <value>تصفح جميع الوصفات</value>
@@ -313,7 +313,7 @@
     <value>تضمين Entity Framework Core</value>
   </data>
   <data name="Every recipe is automatically translated into 27 languages using AI, so you can cook in your native language." xml:space="preserve">
-    <value>يتم ترجمة كل وصفة تلقائيًا إلى 27 لغة باستخدام الذكاء الاصطناعي، حتى تتمكن من الطهي بلغتك الأم.</value>
+    <value>تُترجم كل وصفة تلقائيًا إلى 27 لغة باستخدام الذكاء الاصطناعي، حتى تتمكن من الطهي بلغتك الأم.</value>
   </data>
   <data name="Explore Thousands of Free, Community-Sourced Recipes" xml:space="preserve">
     <value>استكشف آلاف الوصفات المجانية التي يقدمها المجتمع</value>
@@ -505,7 +505,7 @@
     <value>يتم التحقق من النماذج على الطرفين العميل والخادم بناءً على ملاحظات البيانات.</value>
   </data>
   <data name="Most Loved Recipes" xml:space="preserve">
-    <value>الوصفات الأكثر حبًا</value>
+    <value>الوصفات الأكثر شعبية</value>
   </data>
   <data name="Multi-timezone Handling" xml:space="preserve">
     <value>التعامل مع مناطق زمنية متعددة</value>

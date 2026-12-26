@@ -163,7 +163,7 @@
     <value>มีความคิดเห็นน้อยที่สุด</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>มีรายการโปรดน้อยที่สุด</value>
+    <value>อยู่ในรายการโปรดน้อยที่สุด</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
     <value>ถูกใจน้อยที่สุด</value>
@@ -190,7 +190,7 @@
     <value>มีความคิดเห็นมากที่สุด</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>มีรายการโปรดมากที่สุด</value>
+    <value>อยู่ในรายการโปรดมากที่สุด</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
     <value>ถูกใจมากที่สุด</value>

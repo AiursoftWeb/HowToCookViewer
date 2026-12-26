@@ -58,7 +58,7 @@
     <value>Demasiadas solicitudes. Espera un minuto e inténtalo de nuevo.</value>
   </data>
   <data name="Unable to load recipes. Please try again." xml:space="preserve">
-    <value>No se pudieron cargar las recetas. Inténtelo de nuevo.</value>
+    <value>No se pudieron cargar las recetas. Inténtalo de nuevo.</value>
   </data>
 
 </root>

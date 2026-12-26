@@ -46,7 +46,7 @@
     <value>Chế độ Tối Tự động</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Tiêm phụ thuộc tự động</value>
+    <value>Dependency Injection tự động</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Xử lý múi giờ tự động</value>
@@ -109,7 +109,7 @@
     <value>Tích hợp hệ thống quản lý tập tin với tính năng nén avatar tự động.</value>
   </data>
   <data name="Feeling Lucky?" xml:space="preserve">
-    <value>Cảm thấy may mắn?</value>
+    <value>Thử vận may?</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Xử lý các công việc lặp lại như dọn dẹp và đồng bộ hóa với giao diện người dùng toàn diện để theo dõi lịch sử thực thi và nhật ký.</value>
@@ -148,7 +148,7 @@
     <value>Tích hợp OpenID Connect</value>
   </data>
   <data name="Page navigation" xml:space="preserve">
-    <value>Page navigation</value>
+    <value>Điều hướng trang</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Ủy quyền RBAC</value>

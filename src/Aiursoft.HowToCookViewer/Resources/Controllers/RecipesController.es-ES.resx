@@ -64,10 +64,10 @@
     <value>Menos comentados</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>Menos favoritos</value>
+    <value>Con menos favoritos</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>Menos gustado</value>
+    <value>Con menos «Me gusta»</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
     <value>Menor cantidad de calorías</value>
@@ -79,10 +79,10 @@
     <value>Más comentados</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>Más favoritos</value>
+    <value>Con más favoritos</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
-    <value>Más gustado</value>
+    <value>Con más «Me gusta»</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
     <value>Preparados</value>

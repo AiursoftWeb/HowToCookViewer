@@ -85,7 +85,7 @@
     <value>Favorisiert</value>
   </data>
   <data name="Hearty" xml:space="preserve">
-    <value>Herzhaft</value>
+    <value>Reichhaltig</value>
   </data>
   <data name="Intermediate" xml:space="preserve">
     <value>Mittelstufe</value>
@@ -109,7 +109,7 @@
     <value>Mäßig</value>
   </data>
   <data name="No comments yet. Be the first to leave one!" xml:space="preserve">
-    <value>Noch keine Kommentare. Sei der Erste, der einen hinterlässt!</value>
+    <value>Noch keine Kommentare. Seien Sie der Erste, der einen hinterlässt!</value>
   </data>
   <data name="Post Comment" xml:space="preserve">
     <value>Kommentar absenden</value>
@@ -136,7 +136,7 @@
     <value>Schreiben Sie Ihren Kommentar…</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>Brotkrümelnavigation</value>
   </data>
   <data name="commits" xml:space="preserve">
     <value>Commits</value>

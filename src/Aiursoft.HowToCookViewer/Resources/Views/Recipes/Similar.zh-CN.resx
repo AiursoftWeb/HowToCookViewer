@@ -31,10 +31,10 @@
     <value>相似食谱</value>
   </data>
   <data name="Source Recipe" xml:space="preserve">
-    <value>源菜谱</value>
+    <value>原菜谱</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>面包屑</value>
+    <value>面包屑导航</value>
   </data>
 
 </root>

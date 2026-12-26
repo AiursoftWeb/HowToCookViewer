@@ -124,7 +124,7 @@
     <value>双语教程</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
-    <value>食谱和此查看器均为开源。透明、协作，且永久免费。</value>
+    <value>菜谱和本站程序均完全开源，透明协作、永久免费。</value>
   </data>
   <data name="Browse All Recipes" xml:space="preserve">
     <value>浏览所有菜谱</value>
@@ -652,7 +652,7 @@
     <value>搜索菜谱（如 西红柿、鸡蛋、豆腐…）</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>本地部署菜谱浏览器</value>
+    <value>本地部署</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>无忧迁移</value>
@@ -730,7 +730,7 @@
     <value>技术负责人</value>
   </data>
   <data name="The HowToCook server is proudly sponsored by" xml:space="preserve">
-    <value>The HowToCook 服务器由</value>
+    <value>HowToCook 服务器由</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
     <value>设计理念</value>

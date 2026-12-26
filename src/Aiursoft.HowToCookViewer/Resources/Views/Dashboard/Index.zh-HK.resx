@@ -184,7 +184,7 @@
     <value>基於 AI（向量資料庫）的搜尋</value>
   </data>
   <data name="Search recipes placeholder" xml:space="preserve">
-    <value>搜尋菜譜（如 西紅柿、雞蛋、豆腐…）</value>
+    <value>搜尋食譜（如：番茄、雞蛋、豆腐…）</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智能設定覆蓋</value>
@@ -229,7 +229,7 @@
     <value>為何要使用 Aiursoft 模板？</value>
   </data>
   <data name="and discover something new to cook today." xml:space="preserve">
-    <value>並發現今天可以烹飪的新事物。</value>
+    <value>，發掘今天想做的新菜式。</value>
   </data>
   <data name="result for" xml:space="preserve">
     <value>個搜尋結果：</value>
@@ -238,7 +238,7 @@
     <value>個搜尋結果：</value>
   </data>
   <data name="{0} recipes with photos" xml:space="preserve">
-    <value>{0} 個食譜附照片</value>
+    <value>{0} 道附圖食譜</value>
   </data>
   <data name="‹ Prev" xml:space="preserve">
     <value>‹ 上一頁</value>
