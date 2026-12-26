@@ -130,7 +130,7 @@
     <value>Modelle werden sowohl auf Client- als auch auf Serverseite anhand von Datenannotationen validiert.</value>
   </data>
   <data name="Most Liked Recipes" xml:space="preserve">
-    <value>Meistgeliebte Rezepte</value>
+    <value>Beliebteste Rezepte</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>Unterstützung mehrerer Datenbankanbieter</value>
@@ -142,13 +142,13 @@
     <value>Weiter ›</value>
   </data>
   <data name="No recipes found matching" xml:space="preserve">
-    <value>Keine Rezepte gefunden, die übereinstimmen</value>
+    <value>Keine passenden Rezepte gefunden für</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect-Integration</value>
   </data>
   <data name="Page navigation" xml:space="preserve">
-    <value>Page navigation</value>
+    <value>Seitennavigation</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC-Autorisierung</value>
@@ -178,7 +178,7 @@
     <value>Rezepte suchen</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook</value>
+    <value>Durchsuchen Sie &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; Rezepte aus HowToCook</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>KI-basierte Suche (Vektordatenbank)</value>
@@ -229,13 +229,13 @@
     <value>Warum das Aiursoft Template verwenden?</value>
   </data>
   <data name="and discover something new to cook today." xml:space="preserve">
-    <value>und entdecke heute etwas Neues zum Kochen.</value>
+    <value>und entdecken Sie heute etwas Neues zum Kochen.</value>
   </data>
   <data name="result for" xml:space="preserve">
-    <value>result for</value>
+    <value>Ergebnis für</value>
   </data>
   <data name="results for" xml:space="preserve">
-    <value>results for</value>
+    <value>Ergebnisse für</value>
   </data>
   <data name="{0} recipes with photos" xml:space="preserve">
     <value>{0} Rezepte mit Fotos</value>

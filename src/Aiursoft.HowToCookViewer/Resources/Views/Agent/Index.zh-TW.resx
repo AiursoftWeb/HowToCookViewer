@@ -85,7 +85,7 @@
     <value>停止</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>正在停止目前的回合…</value>
+    <value>正在停止目前的回應…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
     <value>助理尚未設定。管理員必須設定「食譜代理端點」和「食譜代理模型」。</value>
@@ -97,7 +97,7 @@
     <value>請求失敗。請再試一次。</value>
   </data>
   <data name="The turn was cancelled." xml:space="preserve">
-    <value>此輪對話已取消。</value>
+    <value>本次回應已取消。</value>
   </data>
   <data name="Tool call" xml:space="preserve">
     <value>工具呼叫</value>

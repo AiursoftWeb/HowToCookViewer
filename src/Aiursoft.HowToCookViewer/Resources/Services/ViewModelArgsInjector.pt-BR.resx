@@ -259,7 +259,7 @@
     <value>Sopas</value>
   </data>
   <data name="Staple Food" xml:space="preserve">
-    <value>Alimentos básicos</value>
+    <value>Pratos Principais</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Sistema</value>
@@ -286,7 +286,7 @@
     <value>Usuários</value>
   </data>
   <data name="Vegetable Dishes" xml:space="preserve">
-    <value>Pratos vegetarianos</value>
+    <value>Pratos com Legumes e Verduras</value>
   </data>
 
 </root>

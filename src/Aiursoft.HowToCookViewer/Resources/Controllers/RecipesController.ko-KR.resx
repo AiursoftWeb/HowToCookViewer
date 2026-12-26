@@ -25,7 +25,7 @@
     <value>모든 레시피</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>수산물</value>
+    <value>해산물 요리</value>
   </data>
   <data name="Breakfast" xml:space="preserve">
     <value>아침 식사</value>
@@ -52,7 +52,7 @@
     <value>예상 칼로리</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
-    <value>최대 칼로리</value>
+    <value>칼로리 높은 순</value>
   </data>
   <data name="Images" xml:space="preserve">
     <value>이미지</value>
@@ -70,7 +70,7 @@
     <value>좋아요 적은 순</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
-    <value>칼로리 최저순</value>
+    <value>칼로리 낮은 순</value>
   </data>
   <data name="Meat Dishes" xml:space="preserve">
     <value>고기 요리</value>
@@ -79,7 +79,7 @@
     <value>댓글 많은 순</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>가장 많이 찜한</value>
+    <value>즐겨찾기 많은 순</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
     <value>인기순</value>

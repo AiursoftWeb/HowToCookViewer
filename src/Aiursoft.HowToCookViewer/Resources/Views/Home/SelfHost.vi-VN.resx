@@ -76,7 +76,7 @@
     <value>HowToCook Viewer là một công cụ trực quan hóa và trang web của HowToCook.</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>Hình ảnh</value>
+    <value>Image</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
     <value>Demo trực tiếp</value>
@@ -109,7 +109,7 @@
     <value>Thuộc tính</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
-    <value>Yêu cầu kéo</value>
+    <value>Pull Request</value>
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>Được khuyến nghị</value>
@@ -157,7 +157,7 @@
     <value>và mật khẩu mặc định là:</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>thanh điều hướng</value>
   </data>
 
 </root>

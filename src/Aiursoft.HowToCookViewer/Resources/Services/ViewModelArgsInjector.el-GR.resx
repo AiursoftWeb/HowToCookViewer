@@ -139,7 +139,7 @@
     <value>Καθολικές Ρυθμίσεις</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
-    <value>Μεγαλύτερες Θερμίδες</value>
+    <value>Περισσότερες θερμίδες</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Αρχική</value>
@@ -259,7 +259,7 @@
     <value>Σούπες</value>
   </data>
   <data name="Staple Food" xml:space="preserve">
-    <value>Βασική τροφή</value>
+    <value>Βασικά πιάτα</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Σύστημα</value>

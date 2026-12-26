@@ -73,13 +73,13 @@
     <value>HowToCook</value>
   </data>
   <data name="HowToCook Viewer is a visualization and website of HowToCook." xml:space="preserve">
-    <value>HowToCook Viewer คือภาพแสดงและเว็บไซต์ของ HowToCook</value>
+    <value>HowToCook Viewer คือเว็บไซต์สำหรับแสดงผลและเรียกดูสูตรอาหารของ HowToCook</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>ภาพ</value>
+    <value>อิมเมจ</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
-    <value>สาธิตสด</value>
+    <value>ทดลองใช้งานจริง</value>
   </data>
   <data name="MIT licensed" xml:space="preserve">
     <value>MIT licensed</value>
@@ -109,7 +109,7 @@
     <value>คุณสมบัติ</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
-    <value>คำขอดึงข้อมูล</value>
+    <value>Pull Request</value>
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>แนะนำ</value>
@@ -157,7 +157,7 @@
     <value>และรหัสผ่านเริ่มต้นคือ:</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>เส้นทางการนำทาง</value>
   </data>
 
 </root>

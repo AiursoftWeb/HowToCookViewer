@@ -31,7 +31,7 @@
     <value>提交 PR 前，請務必先建立個人 Fork。</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
-    <value>任何地方</value>
+    <value>至任何地方</value>
   </data>
   <data name="Binary path" xml:space="preserve">
     <value>二進位路徑</value>
@@ -79,7 +79,7 @@
     <value>映像</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
-    <value>線上實機</value>
+    <value>線上示範</value>
   </data>
   <data name="MIT licensed" xml:space="preserve">
     <value>MIT 授權</value>
@@ -151,7 +151,7 @@
     <value>前往 http://localhost:5000。</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>我們非常重視您的反饋！您可以透過問題追蹤器提交建議或功能請求。</value>
+    <value>我們非常重視您的意見回饋！您可以透過問題追蹤器提交建議或功能請求。</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>且預設密碼為：</value>

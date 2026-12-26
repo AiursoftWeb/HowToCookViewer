@@ -22,7 +22,7 @@
     <value>.NET 10 SDK</value>
   </data>
   <data name="About HowToCook Viewer" xml:space="preserve">
-    <value>О просмотре HowToCook Viewer</value>
+    <value>О HowToCook Viewer</value>
   </data>
   <data name="Aiursoft" xml:space="preserve">
     <value>Aiursoft</value>
@@ -112,7 +112,7 @@
     <value>Запрос на слияние</value>
   </data>
   <data name="Recommended" xml:space="preserve">
-    <value>Рекомендуемые</value>
+    <value>Рекомендуется</value>
   </data>
   <data name="Report Issue" xml:space="preserve">
     <value>Сообщить об ошибке</value>

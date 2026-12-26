@@ -40,7 +40,7 @@
     <value>Διαδρομή διαμόρφωσης</value>
   </data>
   <data name="Container Context" xml:space="preserve">
-    <value>Πλαίσιο Περιεχομένου</value>
+    <value>Στοιχεία Container</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Συνεισφορά</value>
@@ -109,7 +109,7 @@
     <value>Ιδιότητα</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
-    <value>Παρακαλώ αίτημα έλξης</value>
+    <value>Pull Request</value>
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>Προτεινόμενο</value>
@@ -130,7 +130,7 @@
     <value>Εκτέλεση στο Visual Studio</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Ξεχωριστή Στέγαση</value>
+    <value>Αυτοφιλοξενία</value>
   </data>
   <data name="Test Coverage" xml:space="preserve">
     <value>Test Coverage</value>
@@ -151,7 +151,7 @@
     <value>Επισκεφθείτε το http://localhost:5000.</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>Είμαστε ενδιαφερόμενοι για τα σχόλιά σας! Μπορείτε να υποβάλετε μια πρόταση ή αίτημα νέας λειτουργίας μέσω του συστήματος παρακολούθησης θεμάτων.</value>
+    <value>Μας ενδιαφέρουν τα σχόλιά σας! Μπορείτε να υποβάλετε μια πρόταση ή αίτημα νέας λειτουργίας μέσω του συστήματος παρακολούθησης θεμάτων.</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>και ο προεπιλεγμένος κωδικός πρόσβασης είναι:</value>

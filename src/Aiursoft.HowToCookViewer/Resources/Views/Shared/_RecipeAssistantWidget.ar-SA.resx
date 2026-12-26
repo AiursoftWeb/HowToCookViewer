@@ -97,7 +97,7 @@
     <value>إزالة المحادثة</value>
   </data>
   <data name="Reviewed recipes" xml:space="preserve">
-    <value>الوصفات التي تم مراجعتها</value>
+    <value>الوصفات التي تمت مراجعتها</value>
   </data>
   <data name="Search query" xml:space="preserve">
     <value>استعلام البحث</value>
@@ -124,7 +124,7 @@
     <value>تم إيقاف التوليد.</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>جارٍ إيقاف الجولة الحالية…</value>
+    <value>جارٍ إيقاف الرد الحالي…</value>
   </data>
   <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
     <value>لخص المكونات الأساسية وخطوات هذه الوصفة</value>
@@ -139,7 +139,7 @@
     <value>فهم سؤالك مع هذه الوصفة…</value>
   </data>
   <data name="Up to 2 recent chats" xml:space="preserve">
-    <value>حتى 2 محادثات حديثة</value>
+    <value>حتى محادثتين حديثتين</value>
   </data>
   <data name="Up to 5 recent chats" xml:space="preserve">
     <value>حتى 5 محادثات حديثة</value>
@@ -151,7 +151,7 @@
     <value>ما هي النصائح أو الأخطاء الشائعة التي يجب أن أنتبه إليها في هذا الطبق؟</value>
   </data>
   <data name="turns" xml:space="preserve">
-    <value>جولات</value>
+    <value>ردود</value>
   </data>
 
 </root>

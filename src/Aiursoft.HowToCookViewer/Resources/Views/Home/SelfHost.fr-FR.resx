@@ -142,7 +142,7 @@
     <value>Le nom d&apos;utilisateur par défaut est :</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
-    <value>Le script suivant installera/metttra à jour cette application sur votre serveur Ubuntu. Prend en charge Ubuntu 25.04.</value>
+    <value>Le script suivant installera/mettra à jour cette application sur votre serveur Ubuntu. Prend en charge Ubuntu 25.04.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Valeur</value>
@@ -157,7 +157,7 @@
     <value>et le mot de passe par défaut est :</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>fil d'Ariane</value>
   </data>
 
 </root>

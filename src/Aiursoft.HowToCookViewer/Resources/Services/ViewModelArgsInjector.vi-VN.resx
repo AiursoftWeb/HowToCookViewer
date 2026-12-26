@@ -163,10 +163,10 @@
     <value>Ít bình luận nhất</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>Ít yêu thích nhất</value>
+    <value>Ít lượt yêu thích nhất</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>Ít thích nhất</value>
+    <value>Ít lượt thích nhất</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Khóa tài khoản</value>
@@ -190,10 +190,10 @@
     <value>Nhiều bình luận nhất</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>Nhiều yêu thích nhất</value>
+    <value>Nhiều lượt yêu thích nhất</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
-    <value>Nhiều thích nhất</value>
+    <value>Nhiều lượt thích nhất</value>
   </data>
   <data name="My Favorites" xml:space="preserve">
     <value>Danh sách yêu thích của tôi</value>
@@ -244,7 +244,7 @@
     <value>Tự lưu trữ</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
-    <value>Thực phẩm bán thành phẩm</value>
+    <value>Món bán chế biến</value>
   </data>
   <data name="Settings" xml:space="preserve">
     <value>Cài đặt</value>
@@ -259,7 +259,7 @@
     <value>Canh</value>
   </data>
   <data name="Staple Food" xml:space="preserve">
-    <value>Thức ăn chính</value>
+    <value>Món ăn chính</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Hệ thống</value>
@@ -277,7 +277,7 @@
     <value>Mẹo</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
-    <value>Không được ủy quyền</value>
+    <value>Chưa xác thực</value>
   </data>
   <data name="User Details" xml:space="preserve">
     <value>Thông tin người dùng</value>

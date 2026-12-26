@@ -31,7 +31,7 @@
     <value>ไม่ระบุชื่อ</value>
   </data>
   <data name="Are you sure you want to delete this comment and all its replies?" xml:space="preserve">
-    <value>คุณแน่ใจหรือไม่ว่าต้องการลบความคิดเห็นนี้และคำตอบทั้งหมด?</value>
+    <value>คุณแน่ใจหรือไม่ว่าต้องการลบความคิดเห็นนี้และการตอบกลับทั้งหมด?</value>
   </data>
   <data name="Are you sure you want to delete this reply?" xml:space="preserve">
     <value>คุณแน่ใจหรือไม่ว่าต้องการลบการตอบกลับนี้?</value>
@@ -136,7 +136,7 @@
     <value>พิมพ์ความคิดเห็นของคุณ...</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>เส้นทางการนำทาง</value>
   </data>
   <data name="commits" xml:space="preserve">
     <value>คอมมิต</value>

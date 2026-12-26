@@ -166,7 +166,7 @@
     <value>Am wenigsten als Favorit markiert</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>Am wenigsten gemocht</value>
+    <value>Am wenigsten geliked</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Sperrung</value>
@@ -193,7 +193,7 @@
     <value>Am meisten als Favorit markiert</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
-    <value>Am meisten gemocht</value>
+    <value>Am meisten geliked</value>
   </data>
   <data name="My Favorites" xml:space="preserve">
     <value>Meine Favoriten</value>
@@ -244,7 +244,7 @@
     <value>Selbst gehostet</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
-    <value>Halbfertigprodukte</value>
+    <value>Halbfertiggerichte</value>
   </data>
   <data name="Settings" xml:space="preserve">
     <value>Einstellungen</value>
@@ -259,7 +259,7 @@
     <value>Suppen</value>
   </data>
   <data name="Staple Food" xml:space="preserve">
-    <value>Grundnahrungsmittel</value>
+    <value>Reis, Nudeln &amp; Teigwaren</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>System</value>

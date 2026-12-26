@@ -115,7 +115,7 @@
     <value>ログイン</value>
   </data>
   <data name="Sources" xml:space="preserve">
-    <value>ソース</value>
+    <value>出典</value>
   </data>
   <data name="Stop generating" xml:space="preserve">
     <value>生成を停止</value>
@@ -124,7 +124,7 @@
     <value>生成を停止しました。</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>現在のターンを停止中…</value>
+    <value>現在の応答を停止中…</value>
   </data>
   <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
     <value>このレシピの主な材料と手順を要約してください</value>

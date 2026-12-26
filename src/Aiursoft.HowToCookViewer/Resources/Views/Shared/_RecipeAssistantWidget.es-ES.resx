@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Analyzing your question…" xml:space="preserve">
-    <value>Analizando su pregunta…</value>
+    <value>Analizando tu pregunta…</value>
   </data>
   <data name="Ask Cooking Assistant" xml:space="preserve">
     <value>Preguntar al asistente de cocina</value>
@@ -88,7 +88,7 @@
     <value>Conversaciones recientes</value>
   </data>
   <data name="Recipe &amp; cooking companion" xml:space="preserve">
-    <value>Recetario y acompañante de cocina</value>
+    <value>Compañero de recetas y cocina</value>
   </data>
   <data name="Recommend an easy beginner-friendly dinner recipe" xml:space="preserve">
     <value>Recomienda una receta de cena fácil y apta para principiantes</value>
@@ -136,7 +136,7 @@
     <value>Esta conversación ha caducado. Inicia una nueva conversación para continuar.</value>
   </data>
   <data name="Understanding your question with this recipe…" xml:space="preserve">
-    <value>Comprendiendo su pregunta con esta receta…</value>
+    <value>Analizando tu pregunta sobre esta receta…</value>
   </data>
   <data name="Up to 2 recent chats" xml:space="preserve">
     <value>Hasta 2 chats recientes</value>

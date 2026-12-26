@@ -85,7 +85,7 @@
     <value>停止</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>現在のターンを停止中…</value>
+    <value>現在の応答を停止中…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
     <value>アシスタントが設定されていません。管理者が Recipe Agent Endpoint と Recipe Agent Model を設定する必要があります。</value>
@@ -97,7 +97,7 @@
     <value>リクエストに失敗しました。もう一度お試しください。</value>
   </data>
   <data name="The turn was cancelled." xml:space="preserve">
-    <value>ターンがキャンセルされました。</value>
+    <value>応答がキャンセルされました。</value>
   </data>
   <data name="Tool call" xml:space="preserve">
     <value>ツール呼び出し</value>

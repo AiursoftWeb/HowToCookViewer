@@ -91,7 +91,7 @@
     <value>Chế độ Tối Tự động</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Tiêm phụ thuộc Tự động</value>
+    <value>Dependency Injection tự động</value>
   </data>
   <data name="Automatic Role Sync" xml:space="preserve">
     <value>Đồng bộ vai trò tự động</value>
@@ -628,7 +628,7 @@
     <value>Đánh giá</value>
   </data>
   <data name="Rich with Photos" xml:space="preserve">
-    <value>Dồi dào hình ảnh</value>
+    <value>Hình ảnh phong phú</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Kiểm thử tích hợp mạnh mẽ</value>

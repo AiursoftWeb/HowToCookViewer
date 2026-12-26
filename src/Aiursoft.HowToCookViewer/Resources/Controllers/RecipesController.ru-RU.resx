@@ -43,7 +43,7 @@
     <value>Десерты</value>
   </data>
   <data name="Difficulty {0} Stars" xml:space="preserve">
-    <value>Сложность: {0} звёзд</value>
+    <value>Сложность: {0} ★</value>
   </data>
   <data name="Drinks" xml:space="preserve">
     <value>Напитки</value>
@@ -64,7 +64,7 @@
     <value>Наименьшее количество комментариев</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>Наименее избранное</value>
+    <value>Меньше всего в избранном</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
     <value>Наименее популярные</value>

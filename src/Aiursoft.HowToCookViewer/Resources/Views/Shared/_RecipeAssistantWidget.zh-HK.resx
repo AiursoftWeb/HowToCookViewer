@@ -100,7 +100,7 @@
     <value>已檢視食譜</value>
   </data>
   <data name="Search query" xml:space="preserve">
-    <value>搜尋查詢</value>
+    <value>搜尋字詞</value>
   </data>
   <data name="Searched recipes" xml:space="preserve">
     <value>已搜尋食譜</value>
@@ -151,7 +151,7 @@
     <value>烹調這道菜有哪些技巧或常見錯誤需要注意？</value>
   </data>
   <data name="turns" xml:space="preserve">
-    <value>回合</value>
+    <value>輪對話</value>
   </data>
 
 </root>

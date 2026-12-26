@@ -31,7 +31,7 @@
     <value>提交 PR 前請先建立個人 fork</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
-    <value>任何地方</value>
+    <value>至任何地方</value>
   </data>
   <data name="Binary path" xml:space="preserve">
     <value>二進制路徑</value>
@@ -73,7 +73,7 @@
     <value>HowToCook</value>
   </data>
   <data name="HowToCook Viewer is a visualization and website of HowToCook." xml:space="preserve">
-    <value>HowToCook Viewer 是 HowToCook 的視覺化及網站。</value>
+    <value>HowToCook Viewer 是 HowToCook 的視覺化介面及網站。</value>
   </data>
   <data name="Image" xml:space="preserve">
     <value>映像</value>
@@ -151,10 +151,10 @@
     <value>瀏覽 http://localhost:5000。</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>我們重視您的反饋！您可以透過問題追蹤器提交建議或功能請求。</value>
+    <value>我們非常重視您的意見回饋！您可以透過問題追蹤器提交建議或功能請求。</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
-    <value>而默認密碼為：</value>
+    <value>而預設密碼為：</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
     <value>麵包屑導航</value>

@@ -115,7 +115,7 @@
     <value>删除用户</value>
   </data>
   <data name="Desserts" xml:space="preserve">
-    <value>甜品</value>
+    <value>甜点</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>目录</value>
@@ -139,7 +139,7 @@
     <value>全局设置</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
-    <value>最高卡路里</value>
+    <value>最高热量</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>主页</value>
@@ -274,7 +274,7 @@
     <value>模板</value>
   </data>
   <data name="Tip" xml:space="preserve">
-    <value>提示</value>
+    <value>烹饪技巧</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>未授权</value>

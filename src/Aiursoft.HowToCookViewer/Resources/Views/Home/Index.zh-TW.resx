@@ -481,7 +481,7 @@
     <value>K8s / Swarm 準備就緒</value>
   </data>
   <data name="Like, save, and comment on the recipes you love. Share your cooking experience with the community." xml:space="preserve">
-    <value>喜歡、收藏並評論您喜愛的食譜。與社群分享您的烹飪經驗。</value>
+    <value>按讚、收藏並留言分享您喜愛的食譜，與社群交流烹飪心得。</value>
   </data>
   <data name="Lint Check" xml:space="preserve">
     <value>Lint 檢查</value>
@@ -730,7 +730,7 @@
     <value>技術負責人</value>
   </data>
   <data name="The HowToCook server is proudly sponsored by" xml:space="preserve">
-    <value>The HowToCook 伺服器由以下單位贊助</value>
+    <value>HowToCook 伺服器由以下單位贊助</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
     <value>哲學</value>

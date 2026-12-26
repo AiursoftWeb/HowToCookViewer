@@ -109,7 +109,7 @@
     <value>내장된 파일 관리 시스템과 자동 아바타 압축 기능을 제공합니다.</value>
   </data>
   <data name="Feeling Lucky?" xml:space="preserve">
-    <value>운이 좋으신가요?</value>
+    <value>오늘 뭐 먹지?</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>정기적인 작업(예: 정리 및 동기화)을 처리하고 실행 이력 및 로그를 모니터링할 수 있는 포괄적인 GUI를 통해 관리하세요.</value>
@@ -148,7 +148,7 @@
     <value>OpenID Connect 연동</value>
   </data>
   <data name="Page navigation" xml:space="preserve">
-    <value>Page navigation</value>
+    <value>페이지 탐색</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC 권한 부여</value>

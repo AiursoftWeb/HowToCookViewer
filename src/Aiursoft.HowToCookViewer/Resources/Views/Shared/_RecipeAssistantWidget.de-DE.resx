@@ -58,7 +58,7 @@
     <value>Gastmodus: bis zu 4 Fragen alle 15 Minuten.</value>
   </data>
   <data name="Hi! Ask me anything about cooking." xml:space="preserve">
-    <value>Hallo! Frag mich alles über Kochen.</value>
+    <value>Hallo! Fragen Sie mich alles rund ums Kochen.</value>
   </data>
   <data name="I know which recipe you are viewing and can look up ingredients, steps, and cooking tips across HowToCook with verified references." xml:space="preserve">
     <value>Ich weiß, welches Rezept Sie gerade ansehen, und kann Zutaten, Schritte und Kochtipps in HowToCook mit verifizierten Referenzen nachschlagen.</value>
@@ -124,10 +124,10 @@
     <value>Erstellung gestoppt.</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>Aktuelle Runde wird gestoppt…</value>
+    <value>Aktuelle Antwort wird gestoppt…</value>
   </data>
   <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
-    <value>Fasse die wichtigsten Zutaten und Schritte dieses Rezepts zusammen</value>
+    <value>Fassen Sie die wichtigsten Zutaten und Schritte dieses Rezepts zusammen</value>
   </data>
   <data name="The request could not be completed. Please try again." xml:space="preserve">
     <value>Die Anfrage konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut.</value>
@@ -136,13 +136,13 @@
     <value>Diese Unterhaltung ist abgelaufen. Starten Sie eine neue Unterhaltung, um fortzufahren.</value>
   </data>
   <data name="Understanding your question with this recipe…" xml:space="preserve">
-    <value>Ihre Frage zu diesem Rezept wird verstanden…</value>
+    <value>Ihre Frage zu diesem Rezept wird analysiert…</value>
   </data>
   <data name="Up to 2 recent chats" xml:space="preserve">
-    <value>Bis zu 2 kürzliche Chats</value>
+    <value>Bis zu 2 letzte Chats</value>
   </data>
   <data name="Up to 5 recent chats" xml:space="preserve">
-    <value>Bis zu 5 aktuelle Chats</value>
+    <value>Bis zu 5 letzte Chats</value>
   </data>
   <data name="What can I cook with tomatoes and eggs?" xml:space="preserve">
     <value>Was kann ich mit Tomaten und Eiern kochen?</value>
@@ -151,7 +151,7 @@
     <value>Welche Tipps oder häufigen Fehler sollte ich bei diesem Gericht beachten?</value>
   </data>
   <data name="turns" xml:space="preserve">
-    <value>Runden</value>
+    <value>Nachrichten</value>
   </data>
 
 </root>

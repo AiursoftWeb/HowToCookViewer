@@ -31,7 +31,7 @@
     <value>Пока нет избранных. Перейдите на страницу рецептов и нажмите ♥, чтобы добавить!</value>
   </data>
   <data name="Total {0} recipe(s) favorited" xml:space="preserve">
-    <value>Всего {0} рецептов в избранном</value>
+    <value>Всего рецептов в избранном: {0}</value>
   </data>
 
 </root>

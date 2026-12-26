@@ -31,7 +31,7 @@
     <value>لم يتم العثور على وصفات بالمكونات المحددة</value>
   </data>
   <data name="Showing up to 24 recipes per match group. Refine your ingredients to narrow the results." xml:space="preserve">
-    <value>يُعرض حتى 24 وصفة لكل مجموعة تطابق. حسّن مكوناتك لتضييق نطاق النتائج.</value>
+    <value>يُعرض حتى 24 وصفة لكل مجموعة تطابق. عدّل اختيار المكونات لتضييق نطاق النتائج.</value>
   </data>
 
 </root>

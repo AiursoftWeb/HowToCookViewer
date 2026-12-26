@@ -31,7 +31,7 @@
     <value>Δεν υπάρχουν ακόμη αγαπημένα. Πηγαίνετε στη σελίδα συνταγών και κάντε κλικ στο ♥ για να προσθέσετε κάποια!</value>
   </data>
   <data name="Total {0} recipe(s) favorited" xml:space="preserve">
-    <value>Σύνολο {0} συνταγές στα αγαπημένα</value>
+    <value>Σύνολο αγαπημένων συνταγών: {0}</value>
   </data>
 
 </root>

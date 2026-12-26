@@ -109,7 +109,7 @@
     <value>يتميز بنظام مدمج لإدارة الملفات مع ضغط تلقائي للصور الشخصية.</value>
   </data>
   <data name="Feeling Lucky?" xml:space="preserve">
-    <value>هل تشعر بالحظ؟</value>
+    <value>هل تشعر بأنك محظوظ؟</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>قم بإدارة المهام المتكررة مثل التنظيف والمزامنة باستخدام واجهة رسومية شاملة لمراقبة سجلات تاريخ التنفيذ والسجلات.</value>
@@ -148,7 +148,7 @@
     <value>دمج OpenID Connect</value>
   </data>
   <data name="Page navigation" xml:space="preserve">
-    <value>Page navigation</value>
+    <value>التنقل بين الصفحات</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>الترخيص القائم على الأدوار (RBAC)</value>
@@ -178,7 +178,7 @@
     <value>ابحث عن الوصفات</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook</value>
+    <value>ابحث في &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; وصفة من HowToCook</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>البحث المدعوم بالذكاء الاصطناعي (قاعدة بيانات المتجهات)</value>
@@ -232,13 +232,13 @@
     <value>واكتشف شيئًا جديدًا للطهي اليوم.</value>
   </data>
   <data name="result for" xml:space="preserve">
-    <value>result for</value>
+    <value>نتيجة لـ</value>
   </data>
   <data name="results for" xml:space="preserve">
-    <value>results for</value>
+    <value>نتائج لـ</value>
   </data>
   <data name="{0} recipes with photos" xml:space="preserve">
-    <value>{0} وصفات مع الصور</value>
+    <value>{0} وصفة بالصور</value>
   </data>
   <data name="‹ Prev" xml:space="preserve">
     <value>‹ السابق</value>

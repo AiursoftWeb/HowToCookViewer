@@ -46,13 +46,13 @@
     <value>變更歷史</value>
   </data>
   <data name="Click here to view the legal information." xml:space="preserve">
-    <value>點擊此處查看法律信息。</value>
+    <value>點擊此處查看法律資訊。</value>
   </data>
   <data name="Close" xml:space="preserve">
     <value>關閉</value>
   </data>
   <data name="Comments" xml:space="preserve">
-    <value>評論</value>
+    <value>留言</value>
   </data>
   <data name="Community Content" xml:space="preserve">
     <value>社群內容</value>
@@ -112,7 +112,7 @@
     <value>暫無留言。搶先發表你的看法！</value>
   </data>
   <data name="Post Comment" xml:space="preserve">
-    <value>發表評論</value>
+    <value>發表留言</value>
   </data>
   <data name="Reply" xml:space="preserve">
     <value>回覆</value>
@@ -133,13 +133,13 @@
     <value>未知</value>
   </data>
   <data name="Write your comment…" xml:space="preserve">
-    <value>輸入你的評論…</value>
+    <value>輸入你的留言…</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
     <value>麵包屑導航</value>
   </data>
   <data name="commits" xml:space="preserve">
-    <value>提交</value>
+    <value>次提交</value>
   </data>
   <data name="kcal" xml:space="preserve">
     <value>千卡</value>

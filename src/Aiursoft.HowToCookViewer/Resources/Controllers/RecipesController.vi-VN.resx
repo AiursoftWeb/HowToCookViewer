@@ -64,7 +64,7 @@
     <value>Ít bình luận nhất</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>Ít được yêu thích nhất</value>
+    <value>Ít lượt yêu thích nhất</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
     <value>Ít được yêu thích nhất</value>
@@ -79,13 +79,13 @@
     <value>Bình luận nhiều nhất</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>Được Yêu thích Nhất</value>
+    <value>Nhiều lượt yêu thích nhất</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
-    <value>Được yêu thích nhất</value>
+    <value>Nhiều lượt thích nhất</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
-    <value>Thực phẩm bán thành phẩm</value>
+    <value>Món bán chế biến</value>
   </data>
   <data name="Soups" xml:space="preserve">
     <value>Súp</value>

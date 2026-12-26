@@ -85,7 +85,7 @@
     <value>Đã yêu thích</value>
   </data>
   <data name="Hearty" xml:space="preserve">
-    <value>Đậm đà</value>
+    <value>Thịnh soạn</value>
   </data>
   <data name="Intermediate" xml:space="preserve">
     <value>Trung cấp</value>
@@ -136,10 +136,10 @@
     <value>Viết bình luận của bạn…</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
-    <value>breadcrumb</value>
+    <value>thanh điều hướng</value>
   </data>
   <data name="commits" xml:space="preserve">
-    <value>commits</value>
+    <value>lượt commit</value>
   </data>
   <data name="kcal" xml:space="preserve">
     <value>kcal</value>

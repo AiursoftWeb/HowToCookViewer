@@ -85,7 +85,7 @@
     <value>Остановить</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>Остановка текущего хода…</value>
+    <value>Остановка текущего ответа…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
     <value>Помощник не настроен. Администратору необходимо настроить конечную точку агента рецептов и модель агента рецептов.</value>
@@ -97,7 +97,7 @@
     <value>Запрос не удался. Пожалуйста, повторите попытку.</value>
   </data>
   <data name="The turn was cancelled." xml:space="preserve">
-    <value>Ход был отменён.</value>
+    <value>Ответ отменён.</value>
   </data>
   <data name="Tool call" xml:space="preserve">
     <value>Вызов инструмента</value>

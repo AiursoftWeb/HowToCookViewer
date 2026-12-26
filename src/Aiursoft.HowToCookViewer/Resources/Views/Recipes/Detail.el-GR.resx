@@ -31,7 +31,7 @@
     <value>Ανώνυμος</value>
   </data>
   <data name="Are you sure you want to delete this comment and all its replies?" xml:space="preserve">
-    <value>Είστε σίγουρος ότι θέλετε να διαγράψετε αυτό το σχόλιο και όλες τις απαντήσεις του;</value>
+    <value>Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το σχόλιο και όλες τις απαντήσεις του;</value>
   </data>
   <data name="Are you sure you want to delete this reply?" xml:space="preserve">
     <value>Είστε σίγουροι ότι θέλετε να διαγράψετε αυτή την απάντηση;</value>
@@ -88,7 +88,7 @@
     <value>Χορταστικό</value>
   </data>
   <data name="Intermediate" xml:space="preserve">
-    <value>Μέτρια</value>
+    <value>Μέτριο</value>
   </data>
   <data name="Last updated:" xml:space="preserve">
     <value>Τελευταία ενημέρωση:</value>
@@ -139,7 +139,7 @@
     <value>breadcrumb</value>
   </data>
   <data name="commits" xml:space="preserve">
-    <value>commit</value>
+    <value>commits</value>
   </data>
   <data name="kcal" xml:space="preserve">
     <value>kcal</value>

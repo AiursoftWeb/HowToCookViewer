@@ -88,7 +88,7 @@
     <value>최근 대화</value>
   </data>
   <data name="Recipe &amp; cooking companion" xml:space="preserve">
-    <value>레시피 &amp; 요리 동반자</value>
+    <value>레시피 &amp; 요리 도우미</value>
   </data>
   <data name="Recommend an easy beginner-friendly dinner recipe" xml:space="preserve">
     <value>초보자도 쉽게 만들 수 있는 저녁 요리 레시피를 추천해 주세요</value>
@@ -136,7 +136,7 @@
     <value>이 대화는 만료되었습니다. 계속하려면 새 대화를 시작하세요.</value>
   </data>
   <data name="Understanding your question with this recipe…" xml:space="preserve">
-    <value>이 레시피로 질문을 이해하는 중…</value>
+    <value>이 레시피를 바탕으로 질문을 이해하는 중…</value>
   </data>
   <data name="Up to 2 recent chats" xml:space="preserve">
     <value>최근 채팅 최대 2개</value>

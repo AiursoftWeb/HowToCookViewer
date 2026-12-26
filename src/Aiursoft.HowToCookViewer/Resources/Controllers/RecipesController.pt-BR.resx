@@ -64,7 +64,7 @@
     <value>Menos comentados</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>Menos Favoritos</value>
+    <value>Menos Favoritados</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
     <value>Menos Curtidos</value>
@@ -79,7 +79,7 @@
     <value>Mais Comentados</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>Mais Favoritos</value>
+    <value>Mais Favoritados</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
     <value>Mais curtidos</value>

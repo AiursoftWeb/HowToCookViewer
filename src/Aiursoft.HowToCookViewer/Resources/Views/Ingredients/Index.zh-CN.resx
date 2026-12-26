@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Almost There" xml:space="preserve">
-    <value>差一点满足</value>
+    <value>差一点就齐了</value>
   </data>
   <data name="Clear Selection" xml:space="preserve">
     <value>清除选择</value>

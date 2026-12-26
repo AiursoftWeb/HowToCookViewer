@@ -64,7 +64,7 @@
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
   </data>
   <data name="All recipes come from the HowToCook open-source project. Anyone can contribute, improve, or fork it." xml:space="preserve">
-    <value>所有食譜均來自 HowToCook 開源項目。任何人都可以貢獻、改進或分叉它。</value>
+    <value>所有食譜均來自 HowToCook 開源項目，任何人都可以貢獻、改進或 Fork。</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
@@ -130,10 +130,10 @@
     <value>瀏覽所有食譜</value>
   </data>
   <data name="Browse recipes with beautiful cover photos and detailed step-by-step visual instructions." xml:space="preserve">
-    <value>瀏覽帶有精美封面照片及詳細逐步視覺說明食譜。</value>
+    <value>瀏覽附有精美封面照片及詳細圖文步驟的食譜。</value>
   </data>
   <data name="Browse what the community loves most." xml:space="preserve">
-    <value>瀏覽社區最受歡迎的內容。</value>
+    <value>瀏覽社群最受歡迎的食譜。</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>一次建構，隨處執行。完全容器化架構。</value>
@@ -181,10 +181,10 @@
     <value>內建嚴格的單元測試，令測試驅動開發變得輕而易舉。</value>
   </data>
   <data name="Community Driven" xml:space="preserve">
-    <value>社區驅動</value>
+    <value>社群驅動</value>
   </data>
   <data name="Community Favourites" xml:space="preserve">
-    <value>社區精選</value>
+    <value>社群精選</value>
   </data>
   <data name="Community-sourced, AI-translated, and free forever." xml:space="preserve">
     <value>由社群提供、AI 翻譯，且永遠免費。</value>
@@ -316,7 +316,7 @@
     <value>每道食譜均透過 AI 自動翻譯成 27 種語言，讓您可以使用母語進行烹飪。</value>
   </data>
   <data name="Explore Thousands of Free, Community-Sourced Recipes" xml:space="preserve">
-    <value>探索數以千計的免費、社區貢獻食譜</value>
+    <value>探索數以千計的免費社群貢獻食譜</value>
   </data>
   <data name="Explore {0} Free Recipes" xml:space="preserve">
     <value>探索 {0} 道開源食譜</value>
@@ -484,7 +484,7 @@
     <value>為您喜愛的食譜讚好、收藏及留言，並與社群分享您的烹飪心得。</value>
   </data>
   <data name="Lint Check" xml:space="preserve">
-    <value>Lint Check</value>
+    <value>Lint 檢查</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
     <value>MIT 許可證</value>
@@ -595,7 +595,7 @@
     <value>權限發現與同步</value>
   </data>
   <data name="Powerful Search" xml:space="preserve">
-    <value>強大搜索</value>
+    <value>強大搜尋</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
     <value>預設設定的 CI/CD 管道，專為 GitLab 設計。</value>
@@ -730,7 +730,7 @@
     <value>技術主管</value>
   </data>
   <data name="The HowToCook server is proudly sponsored by" xml:space="preserve">
-    <value>The HowToCook server is proudly sponsored by</value>
+    <value>HowToCook 伺服器由以下機構贊助</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
     <value>理念</value>

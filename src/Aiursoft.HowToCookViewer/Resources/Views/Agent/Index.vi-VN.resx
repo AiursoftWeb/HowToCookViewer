@@ -88,7 +88,7 @@
     <value>Đang dừng lượt hiện tại…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
-    <value>Trợ lý chưa được cấu hình. Quản trị viên phải cấu hình Điểm cuối Agent Công thức và Mô hình Agent Công thức.</value>
+    <value>Trợ lý chưa được cấu hình. Quản trị viên cần cấu hình Recipe Agent Endpoint và Recipe Agent Model.</value>
   </data>
   <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
     <value>Cuộc trò chuyện đã hết hạn hoặc không còn truy cập được nữa. Hãy bắt đầu một cuộc trò chuyện mới.</value>
@@ -97,13 +97,13 @@
     <value>Yêu cầu đã thất bại. Vui lòng thử lại.</value>
   </data>
   <data name="The turn was cancelled." xml:space="preserve">
-    <value>Lượt đã bị hủy bỏ.</value>
+    <value>Yêu cầu đã bị hủy.</value>
   </data>
   <data name="Tool call" xml:space="preserve">
     <value>Gọi công cụ</value>
   </data>
   <data name="View agent activity" xml:space="preserve">
-    <value>Xem hoạt động của tác nhân</value>
+    <value>Xem hoạt động của trợ lý</value>
   </data>
 
 </root>

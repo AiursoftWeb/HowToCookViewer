@@ -97,10 +97,10 @@
     <value>删除对话</value>
   </data>
   <data name="Reviewed recipes" xml:space="preserve">
-    <value>已审阅的食谱</value>
+    <value>已查阅的食谱</value>
   </data>
   <data name="Search query" xml:space="preserve">
-    <value>搜索查询</value>
+    <value>搜索关键词</value>
   </data>
   <data name="Searched recipes" xml:space="preserve">
     <value>已搜索食谱</value>
@@ -124,7 +124,7 @@
     <value>已停止生成。</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>正在停止当前回合…</value>
+    <value>正在停止当前回复…</value>
   </data>
   <data name="Summarize the key ingredients and steps of this recipe" xml:space="preserve">
     <value>总结这道食谱的主要食材和步骤</value>
@@ -151,7 +151,7 @@
     <value>做这道菜时，我应该注意哪些技巧或常见错误？</value>
   </data>
   <data name="turns" xml:space="preserve">
-    <value>轮次</value>
+    <value>轮对话</value>
   </data>
 
 </root>

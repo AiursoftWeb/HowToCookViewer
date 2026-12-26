@@ -43,7 +43,7 @@
     <value>الحلويات</value>
   </data>
   <data name="Difficulty {0} Stars" xml:space="preserve">
-    <value>الصعوبة {0} نجوم</value>
+    <value>الصعوبة: {0} ★</value>
   </data>
   <data name="Drinks" xml:space="preserve">
     <value>المشروبات</value>

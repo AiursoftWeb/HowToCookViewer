@@ -142,13 +142,13 @@
     <value>Siguiente ›</value>
   </data>
   <data name="No recipes found matching" xml:space="preserve">
-    <value>No se han encontrado recetas que coincidan</value>
+    <value>No se han encontrado recetas que coincidan con</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integración de OpenID Connect</value>
   </data>
   <data name="Page navigation" xml:space="preserve">
-    <value>Page navigation</value>
+    <value>Navegación de páginas</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Autorización RBAC</value>
@@ -178,7 +178,7 @@
     <value>Buscar recetas</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook</value>
+    <value>Busca entre &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; recetas de HowToCook</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>Búsqueda basada en IA (Base de datos vectorial)</value>
@@ -232,10 +232,10 @@
     <value>y descubre algo nuevo para cocinar hoy.</value>
   </data>
   <data name="result for" xml:space="preserve">
-    <value>result for</value>
+    <value>resultado para</value>
   </data>
   <data name="results for" xml:space="preserve">
-    <value>results for</value>
+    <value>resultados para</value>
   </data>
   <data name="{0} recipes with photos" xml:space="preserve">
     <value>{0} recetas con fotos</value>

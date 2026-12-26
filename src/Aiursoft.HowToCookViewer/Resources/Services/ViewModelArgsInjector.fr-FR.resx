@@ -160,13 +160,13 @@
     <value>Apprendre</value>
   </data>
   <data name="Least Commented" xml:space="preserve">
-    <value>Moins commenté</value>
+    <value>Les moins commentées</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
-    <value>Moins en favoris</value>
+    <value>Les moins mises en favori</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>Moins aimé</value>
+    <value>Les moins aimées</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Verrouillage</value>
@@ -187,13 +187,13 @@
     <value>Plats de viande</value>
   </data>
   <data name="Most Commented" xml:space="preserve">
-    <value>Plus commenté</value>
+    <value>Les plus commentées</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
-    <value>Plus en favoris</value>
+    <value>Les plus mises en favori</value>
   </data>
   <data name="Most Liked" xml:space="preserve">
-    <value>Plus aimé</value>
+    <value>Les plus aimées</value>
   </data>
   <data name="My Favorites" xml:space="preserve">
     <value>Mes favoris</value>
@@ -244,7 +244,7 @@
     <value>Auto-hébergement</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
-    <value>Semi-finis</value>
+    <value>Plats semi-préparés</value>
   </data>
   <data name="Settings" xml:space="preserve">
     <value>Paramètres</value>
@@ -259,7 +259,7 @@
     <value>Soupes</value>
   </data>
   <data name="Staple Food" xml:space="preserve">
-    <value>Aliments de base</value>
+    <value>Plats de base</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Système</value>

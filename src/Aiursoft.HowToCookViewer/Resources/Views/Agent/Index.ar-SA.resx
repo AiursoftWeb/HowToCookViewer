@@ -28,7 +28,7 @@
     <value>اطرح سؤالاً حول الوصفات أو المكونات أو نصائح الطبخ المدرجة. تتضمن الإجابات مراجع للوصفات؛ تحقق من التفاصيل في الوصفات الأصلية.</value>
   </data>
   <data name="Ask the recipes" xml:space="preserve">
-    <value>اسأل الوصفات</value>
+    <value>اسأل عن الوصفات</value>
   </data>
   <data name="Assistant" xml:space="preserve">
     <value>المساعد</value>
@@ -85,7 +85,7 @@
     <value>إيقاف</value>
   </data>
   <data name="Stopping the current turn…" xml:space="preserve">
-    <value>جارٍ إيقاف الدور الحالي…</value>
+    <value>جارٍ إيقاف الرد الحالي…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
     <value>لم يتم تكوين المساعد. يجب على المسؤول تكوين نقطة نهاية وكيل الوصفات ونموذج وكيل الوصفات.</value>
@@ -97,7 +97,7 @@
     <value>فشل الطلب. يرجى المحاولة مرة أخرى.</value>
   </data>
   <data name="The turn was cancelled." xml:space="preserve">
-    <value>تم إلغاء الجولة.</value>
+    <value>تم إلغاء الرد.</value>
   </data>
   <data name="Tool call" xml:space="preserve">
     <value>استدعاء أداة</value>

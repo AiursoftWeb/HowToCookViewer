@@ -109,7 +109,7 @@
     <value>Διαθέτει ένα ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar.</value>
   </data>
   <data name="Feeling Lucky?" xml:space="preserve">
-    <value>Νιώθεις τύχη;</value>
+    <value>Αισθάνεστε τυχεροί;</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Διαχείριση επαναλαμβανόμενων εργασιών όπως καθαρισμός και συγχρονισμός με ένα εκτεταμένο GUI για την παρακολούθηση της ιστορίας εκτέλεσης και των καταγραφών.</value>
@@ -130,7 +130,7 @@
     <value>Τα μοντέλα ελέγχονται σε επίπεδο πελάτη και εξυπηρετητή βάσει σημειώσεων δεδομένων.</value>
   </data>
   <data name="Most Liked Recipes" xml:space="preserve">
-    <value>Τα πιο αγαπημένα συνταγές</value>
+    <value>Οι πιο αγαπημένες συνταγές</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>Υποστήριξη Πολλαπλών Παρόχων Βάσης Δεδομένων</value>
@@ -148,7 +148,7 @@
     <value>Ενσωμάτωση OpenID Connect</value>
   </data>
   <data name="Page navigation" xml:space="preserve">
-    <value>Page navigation</value>
+    <value>Πλοήγηση σελίδων</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Εξουσιοδότηση RBAC</value>
@@ -178,7 +178,7 @@
     <value>Αναζήτηση Συνταγών</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook</value>
+    <value>Αναζήτηση σε &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; συνταγές από το HowToCook</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>Αναζήτηση με βάση την Τεχνητή Νοημοσύνη (Βάση Δεδομένων Διανυσμάτων)</value>
@@ -211,10 +211,10 @@
     <value>Πάρα πολλές αναζητήσεις. Η αναζήτηση με AI περιορίζεται προσωρινά· εμφανίζονται αποτελέσματα με λέξεις-κλειδιά.</value>
   </data>
   <data name="Try a random recipe" xml:space="preserve">
-    <value>Δοκιμάστε ένα τυχαίο συνταγή</value>
+    <value>Δοκιμάστε μια τυχαία συνταγή</value>
   </data>
   <data name="Try a shorter name or check spelling." xml:space="preserve">
-    <value>Δοκιμάστε ένα συντομότερο όνομα ή ελέγξτε τη ορθογραφία.</value>
+    <value>Δοκιμάστε ένα συντομότερο όνομα ή ελέγξτε την ορθογραφία.</value>
   </data>
   <data name="Type a recipe name above to search across all recipes with intelligent relevance ranking." xml:space="preserve">
     <value>Πληκτρολογήστε ένα όνομα συνταγής παραπάνω για αναζήτηση σε όλες τις συνταγές με έξυπνη κατάταξη σχετικότητας.</value>
@@ -229,13 +229,13 @@
     <value>Γιατί να χρησιμοποιήσετε το Πρότυπο Aiursoft;</value>
   </data>
   <data name="and discover something new to cook today." xml:space="preserve">
-    <value>και ανακαλύψτε κάτι νέο για μαγειρέψετε σήμερα.</value>
+    <value>και ανακαλύψτε κάτι νέο για να μαγειρέψετε σήμερα.</value>
   </data>
   <data name="result for" xml:space="preserve">
-    <value>result for</value>
+    <value>αποτέλεσμα για</value>
   </data>
   <data name="results for" xml:space="preserve">
-    <value>results for</value>
+    <value>αποτελέσματα για</value>
   </data>
   <data name="{0} recipes with photos" xml:space="preserve">
     <value>{0} συνταγές με φωτογραφίες</value>
