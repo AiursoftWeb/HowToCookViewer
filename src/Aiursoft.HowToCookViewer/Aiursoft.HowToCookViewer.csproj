@@ -20,7 +20,7 @@
     <PackageReference Include="Aiursoft.Dotlang.AspNetTranslate" Version="10.0.113" />
     <PackageReference Include="Aiursoft.GitRunner" Version="10.0.50" />
     <PackageReference Include="Aiursoft.Scanner" Version="10.0.17" />
-    <PackageReference Include="Aiursoft.UiStack" Version="10.1.7" />
+    <PackageReference Include="Aiursoft.UiStack" Version="10.1.8" />
     <PackageReference Include="HtmlSanitizer" Version="11.0.26" />
     <PackageReference Include="Markdig" Version="1.8.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.16" />
