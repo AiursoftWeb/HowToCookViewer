@@ -31,7 +31,7 @@
     <value>ยังไม่มีรายการโปรด ไปที่หน้าสูตรอาหารแล้วคลิก ♥ เพื่อเพิ่มรายการโปรด!</value>
   </data>
   <data name="Total {0} recipe(s) favorited" xml:space="preserve">
-    <value>สูตรอาหารที่เลือกโปรดทั้งหมด {0} รายการ</value>
+    <value>สูตรอาหารในรายการโปรดทั้งหมด {0} รายการ</value>
   </data>
 
 </root>

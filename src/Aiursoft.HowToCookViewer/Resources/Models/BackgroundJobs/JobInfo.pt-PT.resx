@@ -34,7 +34,7 @@
     <value>Nome da Fila</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Agendado em</value>
+    <value>Enfileirado em</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Tipo de serviço</value>

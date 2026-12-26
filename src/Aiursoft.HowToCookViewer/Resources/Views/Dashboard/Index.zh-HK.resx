@@ -22,19 +22,19 @@
     <value>「即發即忘」支援長時間執行的任務（例如電郵或人工智慧），具備用於佇列管理、平行處理及取消的圖形使用者介面。</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>內置基於角色嘅存取控制（RBAC）系統，用於精細化權限管理。</value>
+    <value>內置基於角色的存取控制（RBAC）系統，用於精細化權限管理。</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
     <value>一套完整的用戶認證與個人檔案管理方案，開箱即用。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>用戶身分認證及個人資料管理的完整解決方案</value>
+    <value>用戶身分認證及個人資料管理的完整解決方案。</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>一個完全響應式嘅版面設計，喺桌面同流動裝置上都睇落好靚。</value>
+    <value>完全響應式的版面設計，在桌面及流動裝置上均呈現出色效果。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>一個現代化、功能豐富且高度可擴展嘅基礎，為您嘅下一個網頁應用程式提供強大支援。</value>
+    <value>一個現代化、功能豐富且高度可擴展的基礎，為您的下一個網頁應用程式提供強大支援。</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>人工智能翻譯</value>
@@ -52,7 +52,7 @@
     <value>自動時區處理</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>自動化、人工智能驅動嘅翻譯，支援 28 種語言，助你拓展全球市場。</value>
+    <value>自動化、人工智能驅動的翻譯，支援 28 種語言，助您拓展全球市場。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>自動、由人工智能驅動的翻譯，支援 28 種語言。</value>
@@ -97,7 +97,7 @@
     <value>輕鬆切換資料庫提供者，包括 SQLite、MySQL、SQL Server，以及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 同用於測試嘅記憶體數據庫。</value>
+    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>輕鬆編寫整合測試，使用記憶體資料庫、暫存檔案系統、內建模擬功能，以及真實世界的 HTTP 請求模擬。</value>
@@ -118,7 +118,7 @@
     <value>你好世界！</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>包含詳盡嘅說明文件同埋實用例子，助你快速上手。</value>
+    <value>包含詳盡的說明文件及實用範例，助您快速上手。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>整合式檔案管理</value>
@@ -193,7 +193,7 @@
     <value>智能暗黑模式，可根據用戶系統設定自動調整。</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>智能深色模式，會自動適應使用者嘅系統設定。</value>
+    <value>智能深色模式，會自動適應使用者的系統設定。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>開始新項目</value>
@@ -226,7 +226,7 @@
     <value>歡迎</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>點解要使用 Aiursoft 模板？</value>
+    <value>為何要使用 Aiursoft 模板？</value>
   </data>
   <data name="and discover something new to cook today." xml:space="preserve">
     <value>並發現今天可以烹飪的新事物。</value>

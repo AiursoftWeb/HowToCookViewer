@@ -25,16 +25,16 @@
     <value>Dozvoli anonimnog agenta</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Dozvoli korisniku prilagodbu nadimka</value>
+    <value>Dozvoli korisniku promjenu nadimka</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Dozvolite korisnicima da prilagode svoje nadimke na stranici za upravljanje profilom.</value>
+    <value>Dozvoli korisnicima da prilagode svoje nadimke na stranici za upravljanje profilom.</value>
   </data>
   <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
     <value>Dozvolite posjetiteljima koji nisu prijavljeni da koriste Recipe Assistant s strožim ograničenjima učestalosti (najviše 4 pitanja po 15 minuta po IP adresi i s proračunom za anonimne korisnike na razini cijele web stranice).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>URL početne stranice brenda</value>
+    <value>Početna URL adresa brenda</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Naziv brenda</value>
@@ -84,7 +84,7 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Model lokalizacije</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Glavni prekidač za semantičko (vektorsku) pretragu recepata. Kada je omogućen i sve ovisnosti su konfigurirane, rezultati pretrage prikazuju zeleni natpis &quot;Pretraga na temelju AI (vektorska baza podataka)&quot; i koriste rangiranje kosinusne sličnosti putem modela ugrađivanja. Kada je onemogućen ili kada nedostaju ovisnosti, pretraga tiho prelazi na podudaranje ključnih riječi bez natpisa. Zahtijeva Embedding Ollama Instance (ili OpenAI Chat Endpoint kao rezervu) i Embedding Model.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
@@ -130,7 +130,7 @@
     <value>URL Git repozitorija za sinkronizaciju HowToCook recepata.</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Broj ICP licence za korisnike u kontinentalnoj Kini. Ostavite prazno za sakrivanje.</value>
+    <value>ICP broj licence za korisnike u kontinentalnoj Kini. Ostavite prazno za sakrivanje.</value>
   </data>
   <data name="The LLM model name used for recipe translation and ingredient extraction, e.g. qwen3.5:27b-q8_0. Must be available at the OpenAI Chat Endpoint above. Unrelated to embedding/vector search." xml:space="preserve">
     <value>Naziv LLM modela koji se koristi za prijevod recepata i ekstrakciju sastojaka, npr. qwen3.5:27b-q8_0. Mora biti dostupan na gornjoj OpenAI Chat Endpoint adresi. Nije povezano s embedding/vektorskim pretragom.</value>
@@ -154,7 +154,7 @@
     <value>Bearer token za autenticiranje s Recipe Agent Endpointom. Ostavite prazno ako endpoint ne zahtijeva autenticiranje.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Naziv brend prikazan u podnožju.</value>
+    <value>Naziv brenda prikazan u podnožju.</value>
   </data>
   <data name="The embedding model name, e.g. bge-m3:latest. Must be available at the Embedding Ollama Instance. Only used for vector search, not for translation." xml:space="preserve">
     <value>Naziv modela za ugrađivanje, npr. bge-m3:latest. Mora biti dostupan na Embedding Ollama Instanci. Koristi se samo za vektorsko pretraživanje, a ne za prijevod.</value>
@@ -166,13 +166,13 @@
     <value>Poveznica na politiku privatnosti prikazana u podnožju i AI asistentu. Ostavite prazno za skrivanje.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Logo projekta prikazan u navigacijskoj traci i podnožju. Podržava jpg, png, svg.</value>
+    <value>Logotip projekta prikazan u navigacijskoj traci i podnožju. Podržava jpg, png, svg.</value>
   </data>
   <data name="The maximum number of comments a user can post per day." xml:space="preserve">
     <value>Maksimalan broj komentara koje korisnik može objaviti dnevno.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Naziv projekta prikazan u prednjoj strani.</value>
+    <value>Naziv projekta prikazan u korisničkom sučelju.</value>
   </data>
 
 </root>

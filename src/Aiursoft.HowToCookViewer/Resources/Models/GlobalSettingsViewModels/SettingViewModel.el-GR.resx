@@ -22,10 +22,10 @@
     <value>Επιτρεπόμενες επεκτάσεις</value>
   </data>
   <data name="Choice options" xml:space="preserve">
-    <value>Επιλογές επιλογών</value>
+    <value>Διαθέσιμες επιλογές</value>
   </data>
   <data name="Default value" xml:space="preserve">
-    <value>Τυπική τιμή</value>
+    <value>Προεπιλεγμένη τιμή</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Περιγραφή</value>
@@ -40,7 +40,7 @@
     <value>Κλειδί</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Μέγιστο μέγεθος (MB)</value>
+    <value>Μέγιστο Μέγεθος (MB)</value>
   </data>
   <data name="Max size in MB" xml:space="preserve">
     <value>Μέγιστο μέγεθος σε MB</value>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;Fire-and-forget&quot;-støtte til langvarende opgaver (som emails eller AI), med en brugergrænseflade til køstyring, parallell behandling og annullering.</value>
+    <value>"Fire-and-forget"-støtte til langvarige opgaver (som e-mails eller AI), med en brugergrænseflade til køstyring, parallel behandling og annullering.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Et indbygget Role-Based Access Control (RBAC)-system til finjusteret tilladelseshåndtering.</value>
@@ -31,7 +31,7 @@
     <value>En komplet løsning til brugerautentificering og profilhåndtering.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>En fuldt responsiv layout, der ser fantastisk ud på både stationære og mobile enheder.</value>
+    <value>Et fuldt responsivt layout, der ser fantastisk ud på både stationære og mobile enheder.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Et moderne, funktionsrigt og højgradigt udvideligt fundament til din næste webapplikation.</value>
@@ -58,7 +58,7 @@
     <value>Automatisk, AI-drevet oversættelse til 28 sprog.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Baggrundsjobbebehandling</value>
+    <value>Behandling af baggrundsjob</value>
   </data>
   <data name="Browse by Category" xml:space="preserve">
     <value>Gennemse efter kategori</value>
@@ -82,7 +82,7 @@
     <value>Konsistensvalidering</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Udvikl udelukkende i UTC, mens systemet automatisk konverterer og viser datoer i brugeren&apos;s lokale tidszone.</value>
+    <value>Udvikl udelukkende i UTC, mens systemet automatisk konverterer og viser datoer i brugerens lokale tidszone.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockeriseret til implementering</value>
@@ -94,7 +94,7 @@
     <value>Dynamisk Navigationslinje</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Skift nemt mellem databasetryg, herunder SQLite, MySQL, SQL Server og en i-hukommelsesdatabase til test.</value>
+    <value>Skift nemt mellem databaseudbydere, herunder SQLite, MySQL, SQL Server og en in-memory-database til test.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Skift nemt mellem udbydere som SQLite, MySQL, SQL Server og en hukommelsesdatabase til test.</value>
@@ -103,7 +103,7 @@
     <value>Skriv integreringstests uden problemer ved hjælp af hukommelsesbaserede databaser, midlertidige filsystemer, indbygget mockning og simulering af virkelige HTTP-anmodninger.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Funktioner et indbygget filhåndteringsystem med automatisk avatarkomprimering og privatlivsbeskyttelse.</value>
+    <value>Har et indbygget filhåndteringssystem med automatisk avatarkomprimering og privatlivsbeskyttelse.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Har et indbygget filstyringssystem med automatisk avatar-komprimering.</value>
@@ -199,7 +199,7 @@
     <value>Start et nyt projekt</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Støtter både miljøvariable og databasebaserede indstillinger, med automatisk prioritet til miljøvariable for smidige genoverwriter.</value>
+    <value>Understøtter både miljøvariabler og databasebaserede indstillinger med automatisk prioritet til miljøvariabler for problemfrie tilsidesættelser.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Navigationslinjen tilpasser sig automatisk baseret på brugerroller og tilladelser.</value>

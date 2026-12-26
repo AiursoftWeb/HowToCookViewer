@@ -73,7 +73,7 @@
     <value>محادثة جديدة</value>
   </data>
   <data name="No direct match for this query" xml:space="preserve">
-    <value>لا توجد تطابقة مباشرة لهذا الاستعلام</value>
+    <value>لا يوجد تطابق مباشر لهذا الاستعلام</value>
   </data>
   <data name="No recent conversations yet." xml:space="preserve">
     <value>لا توجد محادثات حديثة بعد.</value>
@@ -151,7 +151,7 @@
     <value>ما هي النصائح أو الأخطاء الشائعة التي يجب أن أنتبه إليها في هذا الطبق؟</value>
   </data>
   <data name="turns" xml:space="preserve">
-    <value>محاولات</value>
+    <value>جولات</value>
   </data>
 
 </root>

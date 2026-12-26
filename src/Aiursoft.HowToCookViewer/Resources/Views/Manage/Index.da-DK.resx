@@ -37,10 +37,10 @@
     <value>Rediger din profil</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Luk</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Farlig zone</value>
+    <value>Farezone</value>
   </data>
   <data name="Delete your account" xml:space="preserve">
     <value>Slet din konto</value>

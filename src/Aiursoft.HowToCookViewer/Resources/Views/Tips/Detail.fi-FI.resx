@@ -22,7 +22,7 @@
     <value>Napsauta tästä nähdäksesi oikeudelliset tiedot.</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Sulje</value>
   </data>
   <data name="Community Content" xml:space="preserve">
     <value>Yhteisön sisältö</value>
@@ -31,7 +31,7 @@
     <value>Muokkaa GitHubissa</value>
   </data>
   <data name="Home" xml:space="preserve">
-    <value>Etusivu</value>
+    <value>Koti</value>
   </data>
   <data name="Last updated:" xml:space="preserve">
     <value>Viimeksi päivitetty:</value>

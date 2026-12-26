@@ -136,7 +136,7 @@
     <value>功能</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>全球設定</value>
+    <value>全域設定</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
     <value>最高熱量</value>
@@ -145,13 +145,13 @@
     <value>首頁</value>
   </data>
   <data name="Index" xml:space="preserve">
-    <value>索引</value>
+    <value>首頁</value>
   </data>
   <data name="Info" xml:space="preserve">
     <value>資訊</value>
   </data>
   <data name="Ingredient Reverse Lookup" xml:space="preserve">
-    <value>Ingredient Reverse Lookup</value>
+    <value>食材反查</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
     <value>內部伺服器錯誤</value>
@@ -217,7 +217,7 @@
     <value>個人檔案</value>
   </data>
   <data name="Profile Settings" xml:space="preserve">
-    <value>檔案設定</value>
+    <value>個人檔案設定</value>
   </data>
   <data name="Recipe" xml:space="preserve">
     <value>食譜</value>

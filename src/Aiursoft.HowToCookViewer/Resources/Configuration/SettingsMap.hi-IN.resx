@@ -31,7 +31,7 @@
     <value>अनोनमस एजेंट की अनुमति दें</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>उपयोगकर्ता नाम समायोजित करने की अनुमति दें</value>
+    <value>उपयोगकर्ता को उपनाम समायोजित करने की अनुमति दें</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>प्रोफ़ाइल प्रबंधन पृष्ठ पर उपयोगकर्ताओं को अपना निकनेम समायोजित करने की अनुमति दें।</value>
@@ -102,8 +102,8 @@
   <data name="Localization Model" xml:space="preserve">
     <value>स्थानीयकरण मॉडल</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
-    <value>समानार्थी (वेक्टर-आधारित) रेसिपी खोज के लिए मुख्य स्विच। सक्षम होने पर और सभी निर्भरताएं विन्यस्त होने पर, खोज परिणाम एक हरा \&quot;AI (वेक्टर डेटाबेस) पर आधारित खोज\&quot; बैज प्रदर्शित करते हैं और एम्बेडिंग मॉडल के माध्यम से कोसाइन समानता रैंकिंग का उपयोग करते हैं। अक्षम होने पर, या जब निर्भरताएं अनुपलब्ध हों, तो खोज बिना बैज के केवल कीवर्ड मिलान पर मौन रूप से वापस आ जाती है। एम्बेडिंग ओलामा इंस्टेंस (या फॉलबैक के लिए ओपनएआई चैट एंडपॉइंट) और एम्बेडिंग मॉडल की आवश्यकता है।</value>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>समानार्थी (वेक्टर-आधारित) रेसिपी खोज के लिए मुख्य स्विच। सक्षम होने पर और सभी निर्भरताएं विन्यस्त होने पर, खोज परिणाम एक हरा &quot;AI (वेक्टर डेटाबेस) पर आधारित खोज&quot; बैज प्रदर्शित करते हैं और एम्बेडिंग मॉडल के माध्यम से कोसाइन समानता रैंकिंग का उपयोग करते हैं। अक्षम होने पर, या जब निर्भरताएं अनुपलब्ध हों, तो खोज बिना बैज के केवल कीवर्ड मिलान पर मौन रूप से वापस आ जाती है। एम्बेडिंग ओलामा इंस्टेंस (या फॉलबैक के लिए ओपनएआई चैट एंडपॉइंट) और एम्बेडिंग मॉडल की आवश्यकता है।</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>प्रतिदिन प्रति उपयोगकर्ता अधिकतम टिप्पणियाँ</value>

@@ -49,7 +49,7 @@
     <value>المساعد غير مُهيأ.</value>
   </data>
   <data name="The assistant reached its step limit before completing this answer. Send a follow-up message to continue from the current conversation." xml:space="preserve">
-    <value>وصل المساعد إلى حدّ الخطوات قبل إكمال هذا الإجابة. أرسل رسالة متابعة للمتابعة من المحادثة الحالية.</value>
+    <value>وصل المساعد إلى حدّ الخطوات قبل إكمال هذه الإجابة. أرسل رسالة متابعة للاستمرار في المحادثة الحالية.</value>
   </data>
   <data name="The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips." xml:space="preserve">
     <value>لا توفر الوصفات ونصائح الطبخ المفهرسة دليلاً كافياً للإجابة على هذا السؤال. يرجى محاولة طرح أسئلة حول الأطباق أو المكونات أو نصائح الطبخ المتاحة.</value>

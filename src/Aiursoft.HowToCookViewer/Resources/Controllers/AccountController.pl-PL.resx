@@ -34,7 +34,7 @@
     <value>Registration is not allowed in the current configuration.</value>
   </data>
   <data name="The username already exists. Please try another username." xml:space="preserve">
-    <value>Ta nazwa użytkownika już istnieje. Proszę spróbować inną nazwę użytkownika.</value>
+    <value>Ta nazwa użytkownika już istnieje. Proszę spróbować innej nazwy użytkownika.</value>
   </data>
   <data name="This account has been locked out, please try again later." xml:space="preserve">
     <value>To konto zostało zablokowane, spróbuj ponownie później.</value>

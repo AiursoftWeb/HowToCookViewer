@@ -22,7 +22,7 @@
     <value>Link til mærkets hjemmeside</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>En dummyvalg til test.</value>
+    <value>Et dummyvalg til test.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Et dummytal til test.</value>
@@ -31,16 +31,16 @@
     <value>Tillad anonym agent</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Tillad bruger at ændre apelation</value>
+    <value>Tillad bruger at ændre kælenavn</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Tillad brugere at justere deres nickname på siden til at administrere profil.</value>
+    <value>Tillad brugere at ændre deres kælenavn på profiladministrationssiden.</value>
   </data>
   <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
     <value>Tillad besøgende, der ikke er logget ind, at bruge Recipe Assistant med strengere hastighedsbegrænsninger (op til 4 spørgsmål pr. 15 minutter pr. IP og et anonymt budget for hele webstedet).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand Home URL</value>
+    <value>Brandets hjemmeside-URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Varenavn</value>
@@ -102,8 +102,8 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Lokaliseringsmodel</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
-    <value>Hovedkontakt til semantisk (vektorbaseret) opskriftssøgning. Når aktiveret og alle afhængigheder er konfigureret, viser søgeresultaterne et grønt \&quot;Søgning baseret på AI (Vektordatabase)\&quot;-mærke og bruger cosine-ligningsrangorden via indlejringsmodellen. Når deaktiveret, eller når afhængigheder mangler, falder søgningen stille tilbage til nøgleordsmatching uden mærket. Kræver Embedding Ollama Instance (eller OpenAI Chat Endpoint som fallback) og Embedding Model.</value>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>Hovedkontakt til semantisk (vektorbaseret) opskriftssøgning. Når aktiveret og alle afhængigheder er konfigureret, viser søgeresultaterne et grønt &quot;Søgning baseret på AI (Vektordatabase)&quot;-mærke og bruger cosine-ligningsrangorden via indlejringsmodellen. Når deaktiveret, eller når afhængigheder mangler, falder søgningen stille tilbage til nøgleordsmatching uden mærket. Kræver Embedding Ollama Instance (eller OpenAI Chat Endpoint som fallback) og Embedding Model.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Maksimalt antal kommentarer per dag per bruger</value>
@@ -139,7 +139,7 @@
     <value>Privatlivspolitikens URL</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Projekttast</value>
+    <value>Projektlogo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projektnavn</value>
@@ -205,7 +205,7 @@
     <value>Bearer-tokenen til autentificering med Ollama-endepunktet til indlejring. Fallback til Ollama API-token, når den er tom.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Det brands navn, der vises i foden.</value>
+    <value>Brandnavnet, der vises i sidefoden.</value>
   </data>
   <data name="The embedding model name for vector search, e.g. bge-m3. Requires Ollama endpoint to be configured." xml:space="preserve">
     <value>Navnet på indlejringsmodellen til vektorsøgning, f.eks. bge-m3. Kræver, at Ollama-endepunktet er konfigureret.</value>
@@ -220,7 +220,7 @@
     <value>Linket til privatlivspolitikken vist i bundlinjen og AI-assistenten. Lad være med at udfylde for at skjule.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Det projektlogo, der vises i navigationen og foden. Støtter jpg, png, svg.</value>
+    <value>Projektlogoet, der vises i navigationslinjen og sidefoden. Understøtter jpg, png, svg.</value>
   </data>
   <data name="The maximum number of comments a user can post per day." xml:space="preserve">
     <value>Det maksimale antal kommentarer, en bruger kan indsende per dag.</value>

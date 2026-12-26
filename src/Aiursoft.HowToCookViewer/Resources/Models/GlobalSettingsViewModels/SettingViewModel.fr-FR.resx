@@ -31,7 +31,7 @@
     <value>Description</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Est configuré</value>
+    <value>Est configurée</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>Est remplacé par la configuration</value>
@@ -52,7 +52,7 @@
     <value>Sous-dossier</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Le champ {0} est obligatoire.</value>
+    <value>Le {0} est requis.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Type</value>

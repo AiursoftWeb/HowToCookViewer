@@ -22,7 +22,7 @@
     <value>Tilbage til listen</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Luk</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Rediger</value>
@@ -40,7 +40,7 @@
     <value>Rolle</value>
   </data>
   <data name="Role Details and Permissions" xml:space="preserve">
-    <value>Roledetaljer og tilladelser</value>
+    <value>Rolledetaljer og tilladelser</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Rollenavn</value>

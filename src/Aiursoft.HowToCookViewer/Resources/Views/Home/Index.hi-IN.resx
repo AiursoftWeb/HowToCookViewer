@@ -25,7 +25,7 @@
     <value>अनुमति प्रबंधन के लिए एक अंतर्निहित रोल-आधारित एक्सेस कंट्रोल (RBAC) प्रणाली।</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>बॉक्स से बाहर निकलते ही उपयोगकर्ता प्रमाणीकरण और प्रोफ़ाइल प्रबंधन के लिए एक संपूर्ण समाधान।</value>
+    <value>उपयोगकर्ता प्रमाणीकरण और प्रोफ़ाइल प्रबंधन के लिए तुरंत उपयोग हेतु तैयार एक संपूर्ण समाधान।</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>उपयोगकर्ता प्रमाणीकरण और प्रोफ़ाइल प्रबंधन के लिए एक पूर्ण समाधान।</value>
@@ -151,13 +151,13 @@
     <value>एंटरप्राइज-ग्रेड लेकिन आसानी से सीखने वाले नेटिव C# के साथ बनाया गया है।</value>
   </data>
   <data name="Built-in" xml:space="preserve">
-    <value>निर्मित-अंदर</value>
+    <value>अंतर्निहित</value>
   </data>
   <data name="Built-in Auth" xml:space="preserve">
     <value>एम्बेडेड प्रमाणीकरण</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
-    <value>निर्मित नौकरी कतार GUI</value>
+    <value>अंतर्निहित जॉब क्यू GUI</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>अंतर्निहित उपयोगकर्ता प्रबंधन</value>
@@ -169,7 +169,7 @@
     <value>रद्द करें</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>बंद करें</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Docker समर्थन के साथ आता है सरल और सुसंगत डेप्लॉयमेंट के लिए।</value>
@@ -259,7 +259,7 @@
     <value>डेवोप्स नेटिव</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>UTC में विकास केवल करें, जबकि सिस्टम स्वचालित रूप से तारीखों को उपयोगकर्ता के स्थानीय समय क्षेत्र में परिवर्तित और प्रदर्शित करता है।</value>
+    <value>केवल UTC में विकास करें, जबकि सिस्टम स्वचालित रूप से उपयोगकर्ता के स्थानीय समय क्षेत्र में तारीखों को परिवर्तित और प्रदर्शित करता है।</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>विकासकर्मी अनुभव</value>
@@ -274,7 +274,7 @@
     <value>डॉकराइज्ड डिप्लॉयमेंट के लिए</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>आसान डिप्लॉयमेंट के लिए डॉकराइज़्ड</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>डायनामिक नेविगेशन बार</value>
@@ -298,7 +298,7 @@
     <value>लगाया गया गुणवत्ता गेट</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>एंटरप्राइजी C#</value>
+    <value>एंटरप्राइज C#</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>उद्यम सुविधाएं</value>
@@ -412,7 +412,7 @@
     <value>नियमित जॉब्स जैसे साफ़ करना और सिंक्रनाइज़ेशन को नियंत्रित करें और निष्पादन इतिहास और लॉग्स के लिए एक व्यापक GUI के साथ निगरानी करें।</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>कंप्यूटर विज्ञान के अंतर्निहित के लिए उपयुक्त हैंड्स-ऑन ट्यूटोरियल।</value>
+    <value>कंप्यूटर विज्ञान के इंटर्न के लिए उपयुक्त व्यावहारिक ट्यूटोरियल।</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>नीतियों के आधार पर हस्तलिखित</value>
@@ -442,7 +442,7 @@
     <value>HowToCook इंफ्रास्ट्रक्चर Vultr पर होस्ट किया गया है।</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>मैंने एआईयूरसॉफ्ट टेम्पलेट बनाया क्योंकि मुझे हर नए एंटरप्राइज प्रोजेक्ट के लिए एक ही ऑथ, लॉग, और CI/CD पाइपलाइन की सेटअप करने में थक गया था। यह सिर्फ एक टेम्पलेट नहीं है; यह उच्च-प्रतिक्रिया उत्पादन वातावरणों में कई सालों के सर्वोत्तम अभ्यासों के संकलित रूप है। यह मेरी टीम को ऊबाहट भरी सेटअप के बाहर छोड़कर व्यवसाय तर्क पर तुरंत कूदने की अनुमति देता है।</value>
+    <value>मैंने Aiursoft Template इसलिए बनाया क्योंकि मैं हर नए एंटरप्राइज प्रोजेक्ट के लिए वही Auth, Log और CI/CD पाइपलाइन सेटअप करते-करते थक गया था। यह सिर्फ एक टेम्पलेट नहीं है; यह वर्षों के उच्च-समवर्ती उत्पादन वातावरण से प्राप्त सर्वोत्तम अभ्यासों का निचोड़ है। यह मेरी टीम को उबाऊ सेटअप छोड़कर सीधे बिज़नेस लॉजिक पर काम शुरू करने की सुविधा देता है।</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE समर्थन</value>
@@ -511,13 +511,13 @@
     <value>बहु-समय क्षेत्र संभाल</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Multiple Database Provider Support</value>
+    <value>बहु-डेटाबेस प्रदाता समर्थन</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>एकाधिक डेटाबेस समर्थन</value>
   </data>
   <data name="Multiple Projects" xml:space="preserve">
-    <value>बहुत परियोजनाएँ</value>
+    <value>कई परियोजनाएँ</value>
   </data>
   <data name="Music Tools" xml:space="preserve">
     <value>संगीत उपकरण</value>
@@ -586,7 +586,7 @@
     <value>ओपनआईडी कनेक्ट एकीकरण</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
-    <value>कृषित Docker &amp; K8s कॉन्फ़िगरेशन</value>
+    <value>अनुकूलित Docker और K8s कॉन्फ़िगरेशन</value>
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>बिना किसी सेटअप के तैयार</value>
@@ -649,7 +649,7 @@
     <value>आज जो खाना बनाना चाहते हैं, उसे खोजने के लिए सामग्री, व्यंजन का नाम या श्रेणी के अनुसार खोजें।</value>
   </data>
   <data name="Search recipes placeholder" xml:space="preserve">
-    <value>रिसेपी खोजें (उदा. 西红柿, 鸡蛋, 豆腐…)</value>
+    <value>रेसिपी खोजें (उदा. टमाटर, अंडे, टोफू…)</value>
   </data>
   <data name="Self Host" xml:space="preserve">
     <value>स्वयं होस्ट करें</value>
@@ -688,7 +688,7 @@
     <value>मानक कार्यान्वयन। संकलन के बिना प्रदाताओं को स्विच करें।</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>मूल्य शिपिंग शुरू करें।</value>
+    <value>मूल्य प्रदान करना शुरू करें।</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>एक नया प्रोजेक्ट शुरू करें</value>
@@ -733,10 +733,10 @@
     <value>The HowToCook सर्वर गर्व से वॉक्सिहोस्ट द्वारा प्रायोजित है</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
-    <value>द फिलॉसफी</value>
+    <value>मूल दर्शन</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>निर्णायक, युद्ध-परीक्षित .NET उद्यम स्थापना। प्राथमिकता से एआई तक, हमने कठिन हिस्सों को हल कर दिया है ताकि आपको इसकी आवश्यकता न हो।</value>
+    <value>विश्वसनीय और आज़माया हुआ .NET एंटरप्राइज आधार। प्रमाणीकरण (Auth) से लेकर AI तक, हमने कठिन हिस्सों को हल कर दिया है ताकि आपको न करना पड़े।</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>नेविगेशन बार स्वचालित रूप से उपयोगकर्ता की भूमिकाओं और अनुमतियों के आधार पर समायोजित होता है।</value>
@@ -754,7 +754,7 @@
     <value>यह एक टेम्पलेट प्रोजेक्ट है, जहाँ से हम वॉयजर की शुरुआत करते हैं...</value>
   </data>
   <data name="Timezone-aware fields" xml:space="preserve">
-    <value>समय क्षेत्र-जागरूक क्षेत्र</value>
+    <value>टाइमज़ोन-समर्थित फ़ील्ड</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>उत्पादन-ग्रेड एप्लिकेशन जैसे AnduinOS, StatHub, और Warp द्वारा विश्वास किया गया। हम सिर्फ इस कोड को साझा नहीं करते; हम अपने पूरे व्यवसाय को इस पर चलाते हैं।</value>

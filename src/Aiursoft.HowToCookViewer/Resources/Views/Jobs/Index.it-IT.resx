@@ -52,7 +52,7 @@
     <value>Monitora e gestisci le code dei processi in background e il loro stato di esecuzione.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitor e gestisci le code dei job in background. Attiva manualmente qualsiasi job registrato o lascia che lo scheduler lo esegua automaticamente.</value>
+    <value>Monitora e gestisci le code dei job in background. Avvia manualmente qualsiasi job registrato o lascia che lo scheduler lo esegua automaticamente.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Mai eseguito</value>
@@ -97,7 +97,7 @@
     <value>Stato</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Success</value>
+    <value>Successo</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
     <value>Esegui ora</value>

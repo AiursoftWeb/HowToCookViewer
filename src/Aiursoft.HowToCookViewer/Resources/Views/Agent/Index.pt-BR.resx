@@ -76,7 +76,7 @@
     <value>Buscando receitas e preparando uma resposta…</value>
   </data>
   <data name="Sign in" xml:space="preserve">
-    <value>Fazer login</value>
+    <value>Entrar</value>
   </data>
   <data name="Sources" xml:space="preserve">
     <value>Fontes</value>
@@ -97,7 +97,7 @@
     <value>A solicitação falhou. Tente novamente.</value>
   </data>
   <data name="The turn was cancelled." xml:space="preserve">
-    <value>A vez foi cancelada.</value>
+    <value>A resposta foi cancelada.</value>
   </data>
   <data name="Tool call" xml:space="preserve">
     <value>Chamada de ferramenta</value>

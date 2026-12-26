@@ -22,7 +22,7 @@
     <value>Назад до списку</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Закрити</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Редагувати</value>
@@ -31,7 +31,7 @@
     <value>Редагувати роль</value>
   </data>
   <data name="Manage Claims for this Role" xml:space="preserve">
-    <value>Керування претензіями для цієї ролі</value>
+    <value>Керування твердженнями для цієї ролі</value>
   </data>
   <data name="Manage Permissions for this Role" xml:space="preserve">
     <value>Керування дозволами для цієї ролі</value>

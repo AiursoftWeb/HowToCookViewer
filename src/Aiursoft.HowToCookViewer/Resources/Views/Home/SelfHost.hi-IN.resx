@@ -106,7 +106,7 @@
     <value>`F5` दबाएं ताकि ऐप चलाया जा सके।</value>
   </data>
   <data name="Property" xml:space="preserve">
-    <value>संपत्ति</value>
+    <value>गुण</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
     <value>पुल अनुरोध</value>
@@ -145,7 +145,7 @@
     <value>निम्नलिखित स्क्रिप्ट आपकी Ubuntu सर्वर पर इस ऐप को इंस्टॉल/अपडेट करेगी। Ubuntu 25.04 का समर्थन करती है।</value>
   </data>
   <data name="Value" xml:space="preserve">
-    <value>मूल्य</value>
+    <value>मान</value>
   </data>
   <data name="Visit http://localhost:5000." xml:space="preserve">
     <value>http://localhost:5000 पर जाएं।</value>

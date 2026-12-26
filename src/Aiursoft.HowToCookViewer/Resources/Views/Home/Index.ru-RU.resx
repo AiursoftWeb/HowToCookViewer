@@ -73,13 +73,13 @@
     <value>Anduin Xue</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
-    <value>Искусственный интеллект — перевод</value>
+    <value>Перевод на основе искусственного интеллекта</value>
   </data>
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
   </data>
   <data name="Auto Deployment" xml:space="preserve">
-    <value>Автоматическая развертка</value>
+    <value>Автоматическое развёртывание</value>
   </data>
   <data name="Auto compression and privacy" xml:space="preserve">
     <value>Автоматическое сжатие и конфиденциальность</value>
@@ -121,7 +121,7 @@
     <value>Для начинающих</value>
   </data>
   <data name="Bilingual Tutorials" xml:space="preserve">
-    <value>Двухязычные руководства</value>
+    <value>Двуязычные руководства</value>
   </data>
   <data name="Both the recipes and this viewer are open-source. Transparent, collaborative, and free forever." xml:space="preserve">
     <value>И рецепты, и этот просмотрщик являются открытым исходным кодом. Прозрачность, совместная работа и бесплатно навсегда.</value>
@@ -142,7 +142,7 @@
     <value>Создайте свой следующий большой проект,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>Создано для инженеров, которым важны качество.</value>
+    <value>Создано для инженеров, которым важно качество.</value>
   </data>
   <data name="Built with Aiursoft Template" xml:space="preserve">
     <value>Создано с использованием шаблона Aiursoft</value>
@@ -169,7 +169,7 @@
     <value>Отмена</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Закрыть</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Имеет поддержку Docker для упрощённого и согласованного развертывания.</value>
@@ -274,7 +274,7 @@
     <value>Подготовлено для развертывания в Docker</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Готово к простому развёртыванию в Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Динамическая панель навигации</value>
@@ -340,7 +340,7 @@
     <value>Детализированный RBAC</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
-    <value>Гибкая API</value>
+    <value>Гибкий API</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
     <value>Основатель и архитектор компании Aiursoft</value>
@@ -370,7 +370,7 @@
     <value>Полный RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Full Stack Open Source</value>
+    <value>Полный стек с открытым исходным кодом</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
     <value>Полный стек с открытым исходным кодом. Полностью бесплатное программное обеспечение, без платных функций. Создано исключительно на открытых стандартах.</value>
@@ -484,7 +484,7 @@
     <value>Лайкайте, сохраняйте и комментируйте рецепты, которые вам нравятся. Делитесь своим кулинарным опытом с сообществом.</value>
   </data>
   <data name="Lint Check" xml:space="preserve">
-    <value>Проверка линт-кода</value>
+    <value>Проверка линтером</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
     <value>Лицензия MIT</value>
@@ -562,7 +562,7 @@
     <value>Требуется ручная настройка</value>
   </data>
   <data name="Needs third-party plugins" xml:space="preserve">
-    <value>Требуется сторонние плагины</value>
+    <value>Требуются сторонние плагины</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Нет зависимости от любого поставщика облачных услуг. Запускайте где угодно, когда угодно.</value>
@@ -655,7 +655,7 @@
     <value>Разверни сам</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>Смените с уверенностью</value>
+    <value>Переходите с уверенностью</value>
   </data>
   <data name="Sign up today!" xml:space="preserve">
     <value>Зарегистрируйтесь сегодня!</value>
@@ -682,13 +682,13 @@
     <value>Нашли ошибку или хотите улучшить рецепт? Отредактируйте его прямо на GitHub и помогите всему сообществу.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>Стандартный OpenID</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>Стандартная реализация. Переключение поставщиков без компиляции.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Начните доставку ценности.</value>
+    <value>Начните создавать ценность.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Начать новый проект</value>
@@ -715,7 +715,7 @@
     <value>Строгие правила линтинга с 0 предупреждений в проекте по умолчанию.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
-    <value>Сильно согласованный линтинг</value>
+    <value>Строгий и единообразный линтинг</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Поддерживает JetBrains Rider для простого исправления стиля кода.</value>
@@ -790,7 +790,7 @@
     <value>Что говорят наши разработчики</value>
   </data>
   <data name="Why choose Aiursoft Template?" xml:space="preserve">
-    <value>Почему выбрать Aiursoft Template?</value>
+    <value>Почему стоит выбрать Aiursoft Template?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Почему стоит использовать шаблон Aiursoft?</value>
@@ -832,7 +832,7 @@
     <value>по любым вопросам или для сообщения о проблемах.</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
-    <value>является свободным программным обеспечением</value>
+    <value>является бесплатным программным обеспечением</value>
   </data>
 
 </root>

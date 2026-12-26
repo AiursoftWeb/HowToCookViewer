@@ -52,7 +52,7 @@
     <value>{0} debe tener al menos {1} caracteres.</value>
   </data>
   <data name="The {0} must be at max {1} characters long." xml:space="preserve">
-    <value>La {0} debe tener como máximo {1} caracteres.</value>
+    <value>{0} debe tener como máximo {1} caracteres.</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>Nombre de usuario</value>

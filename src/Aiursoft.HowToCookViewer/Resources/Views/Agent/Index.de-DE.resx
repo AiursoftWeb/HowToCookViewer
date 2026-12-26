@@ -34,7 +34,7 @@
     <value>Assistent</value>
   </data>
   <data name="Connection interrupted. Retrying…" xml:space="preserve">
-    <value>Verbindung unterbrochen. Neustart…</value>
+    <value>Verbindung unterbrochen. Erneuter Versuch…</value>
   </data>
   <data name="Cooking Assistant" xml:space="preserve">
     <value>Kochassistent</value>

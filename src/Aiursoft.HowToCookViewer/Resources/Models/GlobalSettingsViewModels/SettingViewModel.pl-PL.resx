@@ -31,7 +31,7 @@
     <value>Opis</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Jest skonfigurowany</value>
+    <value>Jest skonfigurowane</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>Nadpisane przez konfigurację</value>

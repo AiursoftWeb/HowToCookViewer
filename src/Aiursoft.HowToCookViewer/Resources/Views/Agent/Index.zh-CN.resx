@@ -64,7 +64,7 @@
     <value>食谱搜索已完成</value>
   </data>
   <data name="Recipe search could not be completed" xml:space="preserve">
-    <value>配方搜索未能完成</value>
+    <value>食谱搜索未能完成</value>
   </data>
   <data name="Recipe search is waiting for approval" xml:space="preserve">
     <value>食谱搜索正在等待审批</value>

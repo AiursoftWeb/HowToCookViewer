@@ -100,7 +100,7 @@
     <value>Obriši ulogu</value>
   </data>
   <data name="Delete User" xml:space="preserve">
-    <value>Obriši korisnika</value>
+    <value>Briši korisnika</value>
   </data>
   <data name="Desserts" xml:space="preserve">
     <value>Deserti</value>
@@ -121,10 +121,10 @@
     <value>Greška</value>
   </data>
   <data name="Features" xml:space="preserve">
-    <value>Mogućnosti</value>
+    <value>Funkcionalnosti</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
     <value>Najviše kalorija</value>
@@ -133,7 +133,7 @@
     <value>Početna</value>
   </data>
   <data name="Index" xml:space="preserve">
-    <value>Indeks</value>
+    <value>Početna</value>
   </data>
   <data name="Info" xml:space="preserve">
     <value>Info</value>
@@ -157,7 +157,7 @@
     <value>Najmanje voljeno</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Zaključavanje</value>
+    <value>Blokada</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Prijava</value>
@@ -190,7 +190,7 @@
     <value>Nije pronađeno</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalji dozvole</value>
+    <value>Detalji dopuštenja</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Dozvole</value>
@@ -250,7 +250,7 @@
     <value>Osnovna hrana</value>
   </data>
   <data name="System" xml:space="preserve">
-    <value>System</value>
+    <value>Sustav</value>
   </data>
   <data name="System Info" xml:space="preserve">
     <value>Informacije o sustavu</value>

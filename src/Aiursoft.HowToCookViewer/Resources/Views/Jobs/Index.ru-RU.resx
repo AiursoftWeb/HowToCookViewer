@@ -85,7 +85,7 @@
     <value>Имя очереди</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>Очередность</value>
+    <value>Поставлено в очередь</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>Последняя история выполнения</value>

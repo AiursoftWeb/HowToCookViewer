@@ -64,7 +64,7 @@
     <value>हमें खेद है, आपके अनुरोध को संसाधित करते समय कुछ गलत हो गया।</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>आपका ब्राउज़र एक अनुरोध भेजा जो इस सर्वर को समझने में असमर्थ रहा।</value>
+    <value>आपके ब्राउज़र ने एक ऐसा अनुरोध भेजा जिसे यह सर्वर समझ नहीं सका।</value>
   </data>
 
 </root>

@@ -19,40 +19,40 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Almost There" xml:space="preserve">
-    <value>Almost There</value>
+    <value>شبه مكتملة</value>
   </data>
   <data name="Clear Selection" xml:space="preserve">
-    <value>Clear Selection</value>
+    <value>مسح التحديد</value>
   </data>
   <data name="Click ingredients to find recipes you can make" xml:space="preserve">
-    <value>Click ingredients to find recipes you can make</value>
+    <value>انقر على المكونات للعثور على وصفات يمكنك تحضيرها</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
-    <value>Difficulty</value>
+    <value>الصعوبة</value>
   </data>
   <data name="Ingredient Reverse Lookup" xml:space="preserve">
-    <value>Ingredient Reverse Lookup</value>
+    <value>البحث العكسي بالمكونات</value>
   </data>
   <data name="Ingredients" xml:space="preserve">
-    <value>Ingredients</value>
+    <value>المكونات</value>
   </data>
   <data name="Matching Recipes" xml:space="preserve">
-    <value>Matching Recipes</value>
+    <value>الوصفات المطابقة</value>
   </data>
   <data name="Missing" xml:space="preserve">
-    <value>Missing</value>
+    <value>ناقص</value>
   </data>
   <data name="No recipes found with the selected ingredients" xml:space="preserve">
-    <value>No recipes found with the selected ingredients</value>
+    <value>لم يتم العثور على وصفات بالمكونات المحددة</value>
   </data>
   <data name="Search ingredients..." xml:space="preserve">
     <value>ابحث عن المكونات...</value>
   </data>
   <data name="Searching..." xml:space="preserve">
-    <value>Searching...</value>
+    <value>جارٍ البحث...</value>
   </data>
   <data name="Select one or more ingredients to see matching recipes" xml:space="preserve">
-    <value>Select one or more ingredients to see matching recipes</value>
+    <value>اختر مكونًا واحدًا أو أكثر لعرض الوصفات المطابقة</value>
   </data>
   <data name="Too many requests. Please wait a minute and try again." xml:space="preserve">
     <value>عدد كبير جدًا من الطلبات. يرجى الانتظار دقيقة واحدة ثم المحاولة مرة أخرى.</value>

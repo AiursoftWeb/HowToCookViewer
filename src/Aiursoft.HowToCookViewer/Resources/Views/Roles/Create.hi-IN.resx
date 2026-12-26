@@ -22,19 +22,19 @@
     <value>सूची पर वापस जाएं</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>बंद करें</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>बनाएं</value>
   </data>
   <data name="Create New Role" xml:space="preserve">
-    <value>नया भूमिका बनाएँ</value>
+    <value>नई भूमिका बनाएँ</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>भूमिका बनाएं</value>
   </data>
   <data name="Enter the new role name" xml:space="preserve">
-    <value>नया भूमिका नाम दर्ज करें</value>
+    <value>नई भूमिका का नाम दर्ज करें</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. Roles are synchronized from an external identity provider. We strongly recommend creating new roles or groups on your OIDC provider to ensure they are managed centrally. This form will create a local-only role that exists solely within this application." xml:space="preserve">
     <value>OpenID Connect (OIDC) सक्षम किया गया है। भूमिकाएँ (Roles) एक बाहरी पहचान प्रदाता (external identity provider) से सिंक्रनाइज़ की जाती हैं। हम आपके OIDC प्रदाता पर नई भूमिकाएँ या समूह बनाने की दृढ़ता से सलाह देते हैं ताकि यह सुनिश्चित हो सके कि उनका प्रबंधन केंद्रीय रूप से होता है। यह फ़ॉर्म एक स्थानीय-केवल भूमिका (local-only role) बनाएगा जो केवल इसी एप्लिकेशन के भीतर मौजूद होगी।</value>

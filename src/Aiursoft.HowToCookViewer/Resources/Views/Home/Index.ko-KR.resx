@@ -169,7 +169,7 @@
     <value>취소</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>닫기</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Docker 지원을 제공하여 간편하고 일관된 배포가 가능합니다.</value>
@@ -229,10 +229,10 @@
     <value>대시보드 웹사이트</value>
   </data>
   <data name="Dashboard for background tasks" xml:space="preserve">
-    <value>배경 작업 대시보드</value>
+    <value>백그라운드 작업 대시보드</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Day 1 준수성 및 보안.</value>
+    <value>첫날부터 보장되는 규정 준수 및 보안.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>1일차 준비 완료</value>
@@ -268,7 +268,7 @@
     <value>토론 페이지</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker 네이티브</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>배포를 위한 Docker화</value>
@@ -298,7 +298,7 @@
     <value>강제 품질 게이트</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>엔터프라이즈 C#</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>기업용 기능</value>
@@ -364,7 +364,7 @@
     <value>자주 묻는 질문</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>아키텍처에서</value>
+    <value>아키텍트로부터</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>전체 RBAC</value>
@@ -484,7 +484,7 @@
     <value>좋아하는 레시피에 좋아요, 저장, 댓글을 남겨보세요. 커뮤니티와 요리 경험을 공유하세요.</value>
   </data>
   <data name="Lint Check" xml:space="preserve">
-    <value>라인트 체크</value>
+    <value>린트 체크</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
     <value>MIT 라이선스</value>
@@ -610,7 +610,7 @@
     <value>품질 게이트</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC 인증</value>
+    <value>RBAC 권한 부여</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>문서 읽기</value>
@@ -763,7 +763,7 @@
     <value>통합 환경</value>
   </data>
   <data name="Unified Identity" xml:space="preserve">
-    <value>통합 식별자</value>
+    <value>통합 ID</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>사용법</value>
@@ -796,7 +796,7 @@
     <value>Aiursoft 템플릿을 사용하는 이유</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
-    <value>윈/린/맥</value>
+    <value>Win/Lin/Mac</value>
   </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>네, Aiursoft Template은 MIT 라이선스 하에 완전히 무료이며 오픈 소스입니다. 개인 및 상업 프로젝트에 무료로 사용하실 수 있습니다.</value>
@@ -820,7 +820,7 @@
     <value>제로 구성</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
-    <value>허용되지 않는 린트</value>
+    <value>무관용 린트 규칙</value>
   </data>
   <data name="a provider of top-tier hosting services" xml:space="preserve">
     <value>최고급 호스팅 서비스를 제공하는 업체</value>
@@ -832,7 +832,7 @@
     <value>문의 사항이 있거나 문제를 보고하려면</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
-    <value>는 자유 소프트웨어입니다</value>
+    <value>는 무료 소프트웨어입니다</value>
   </data>
 
 </root>

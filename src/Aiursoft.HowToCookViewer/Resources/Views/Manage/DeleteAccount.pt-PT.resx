@@ -46,7 +46,7 @@
     <value>Esta ação é irreversível. Tudo o que está associado à sua conta será removido permanentemente:</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Sim, apagar a minha conta</value>
+    <value>Sim, eliminar a minha conta</value>
   </data>
   <data name="You will be signed out immediately and redirected to the home page." xml:space="preserve">
     <value>Será terminada a sua sessão imediatamente e redirecionado para a página inicial.</value>

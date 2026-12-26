@@ -100,7 +100,7 @@
     <value>Automatische tijdzoneafhandeling</value>
   </data>
   <data name="Automatic UTC/Local conversion" xml:space="preserve">
-    <value>Automatische UTC/Locale conversie</value>
+    <value>Automatische UTC/lokale conversie</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
     <value>Automatische, AI-gestuurde vertaling in 28 talen voor wereldwijde reikwijdte.</value>
@@ -112,13 +112,13 @@
     <value>Automatisch implementeren naar Docker Swarm of Kubernetes-clusters.</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>OpenID-roles automatisch synchroniseren. Gecentraliseerd regelbeheer.</value>
+    <value>OpenID-rollen automatisch synchroniseren. Gecentraliseerd regelbeheer.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Achtergrondtaakverwerking</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
-    <value>Beginner Vriendelijk</value>
+    <value>Beginnersvriendelijk</value>
   </data>
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>Twee-talige tutorials</value>
@@ -157,19 +157,19 @@
     <value>Ingebouwde Auth</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
-    <value>Ingebouwde GUI voor takenwachtlijst</value>
+    <value>Ingebouwde GUI voor takenwachtrij</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Ingebouwd gebruikersbeheer</value>
   </data>
   <data name="Built-in administration panel" xml:space="preserve">
-    <value>Ingebouwde beheerpanel</value>
+    <value>Ingebouwd beheerpaneel</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Annuleren</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Sluiten</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Komt met Docker-ondersteuning voor vereenvoudigde en consistente implementaties.</value>
@@ -199,7 +199,7 @@
     <value>Korte Documentatie</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>Consistency Validatie</value>
+    <value>Consistentievalidatie</value>
   </data>
   <data name="Continue to Vultr" xml:space="preserve">
     <value>Ga naar Vultr</value>
@@ -214,10 +214,10 @@
     <value>Kernrouting &amp; DI</value>
   </data>
   <data name="Coverage Report" xml:space="preserve">
-    <value>Coverage Rapport</value>
+    <value>Dekkingsrapport</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
-    <value>Kruisplatform</value>
+    <value>Platformonafhankelijk</value>
   </data>
   <data name="Custom dev required" xml:space="preserve">
     <value>Aangepaste ontwikkeling vereist</value>
@@ -250,7 +250,7 @@
     <value>Ontworpen voor iedereen, van beginners tot experts.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Ontworpen voor de container-tijdperk. Inclusief vooraf geconfigureerde CI/CD-pijplijnen voor GitLab. Push code, slagen strikt voor linting, automatisch testen en automatisch deployen naar Docker Swarm of Kubernetes.</value>
+    <value>Ontworpen voor het containertijdperk. Inclusief vooraf geconfigureerde CI/CD-pijplijnen voor GitLab. Push code, doorsta strenge linting, test automatisch en implementeer automatisch naar Docker Swarm of Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
@@ -262,7 +262,7 @@
     <value>Ontwikkel uitsluitend in UTC terwijl het systeem automatisch datums converteert en weergeeft in de lokale tijdzone van de gebruiker.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
-    <value>Ontwikkelaarsexperientie</value>
+    <value>Ontwikkelaarservaring</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>Discussiespagina</value>
@@ -304,7 +304,7 @@
     <value>Ondernemingsfuncties</value>
   </data>
   <data name="Enterprise Ready" xml:space="preserve">
-    <value>Enterprise Klaar</value>
+    <value>Klaar voor bedrijven</value>
   </data>
   <data name="Enterprise Security" xml:space="preserve">
     <value>Bedrijfsbeveiliging</value>
@@ -400,7 +400,7 @@
     <value>Wereldwijde Schaal</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Globaal gaan zonder extra moeite.</value>
+    <value>Ga wereldwijd zonder extra moeite.</value>
   </data>
   <data name="Go to Vultr" xml:space="preserve">
     <value>Ga naar Vultr</value>
@@ -442,7 +442,7 @@
     <value>De HowToCook-infrastructuur wordt gehost op Vultr.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Ik heb Aiursoft Template gemaakt omdat ik het zat was om steeds dezelfde Auth, Log en CI/CD-pijplijnen in te stellen voor elk nieuwe enterprise-project. Dit is niet zomaar een sjabloon; het is de geconcentreerde beste praktijken uit jaren van productieomgevingen met hoge concurrentie. Het stelt mijn team in staat om de saaie setup over te slaan en direct aan de kern van de businesslogica te beginnen.</value>
+    <value>Ik heb Aiursoft Template gemaakt omdat ik het zat was om steeds dezelfde Auth-, Log- en CI/CD-pijplijnen in te stellen voor elk nieuw enterprise-project. Dit is niet zomaar een sjabloon; het zijn de uitgekristalliseerde best practices uit jaren van productieomgevingen met hoge gelijktijdige belasting. Het stelt mijn team in staat om de saaie setup over te slaan en direct met de bedrijfslogica te beginnen.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE-ondersteuning</value>
@@ -460,7 +460,7 @@
     <value>Geïntegreerd Bestandsbeheer</value>
   </data>
   <data name="Intern Friendly" xml:space="preserve">
-    <value>Internvriendelijk</value>
+    <value>Stagiairvriendelijk</value>
   </data>
   <data name="Interoperability" xml:space="preserve">
     <value>Interoperabiliteit</value>
@@ -478,7 +478,7 @@
     <value>Sluit je aan bij onze groeiende community van ontwikkelaars die de volgende generatie webapplicaties bouwen.</value>
   </data>
   <data name="K8s / Swarm Ready" xml:space="preserve">
-    <value>K8s / Swarm-klant</value>
+    <value>Klaar voor K8s / Swarm</value>
   </data>
   <data name="Like, save, and comment on the recipes you love. Share your cooking experience with the community." xml:space="preserve">
     <value>Vind, sla op en reageer op de recepten die je leuk vindt. Deel je kookervaringen met de community.</value>
@@ -493,7 +493,7 @@
     <value>MIT-licentie</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
-    <value>Hoog codekwaliteit behouden</value>
+    <value>Hoge codekwaliteit behouden</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>Beheerdashboard</value>
@@ -637,7 +637,7 @@
     <value>Werkt zonder dat een internetverbinding vereist is.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
-    <value>Geplande taakbeheer</value>
+    <value>Beheer van geplande taken</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integreer naadloos met elke OpenID Connect-provider, met automatische rollensynchronisatie.</value>
@@ -655,7 +655,7 @@
     <value>Zelf hosten</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>Shift met vertrouwen</value>
+    <value>Stap met vertrouwen over</value>
   </data>
   <data name="Sign up today!" xml:space="preserve">
     <value>Meld je nu aan!</value>
@@ -664,7 +664,7 @@
     <value>Eenvoudig &amp; Gemakkelijk</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Single Container</value>
+    <value>Enkele container</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Slimme configuratie-overschrijvingen</value>
@@ -673,7 +673,7 @@
     <value>Slimme donkere modus die zich aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Slimme donkere modus die automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
+    <value>Slimme donkere modus die zich automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
   <data name="Special Thanks!" xml:space="preserve">
     <value>Speciale Dank!</value>
@@ -706,13 +706,13 @@
     <value>Strikte lintregels</value>
   </data>
   <data name="Strict Unit Testing" xml:space="preserve">
-    <value>Strikt eenheidstesting</value>
+    <value>Strikte eenheidstests</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
     <value>Strikte lintregels en nul waarschuwingen standaard.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
-    <value>Strikt lintingregels met 0 waarschuwingen in het standaardproject.</value>
+    <value>Strikte lintingregels met 0 waarschuwingen in het standaardproject.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Sterk consistente linting</value>
@@ -832,7 +832,7 @@
     <value>voor vragen of om problemen te melden.</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
-    <value>is Vrije Software</value>
+    <value>is Gratis Software</value>
   </data>
 
 </root>

@@ -58,7 +58,7 @@
     <value>Spremi korisničke podatke</value>
   </data>
   <data name="This user account is synchronized with an OpenID Connect (OIDC) provider. Any modifications made here (e.g., to the display name or email) may be overwritten during the next data sync. For permanent changes, please update the user&apos;s profile directly on your OIDC provider." xml:space="preserve">
-    <value>Ovaj korisnički račun sinkroniziran je s OpenID Connect (OIDC) pružateljem. Sve izmjene napravljene ovdje (npr. na nazivu za prikaz ili e-mailu) mogu biti prebrisane tijekom sljedeće sinkronizacije podataka. Za trajne izmjene, ažurirajte korisnički profil izravno na vašem OIDC pružatelju.</value>
+    <value>Ovaj korisnički račun sinkroniziran je s OpenID Connect (OIDC) pružateljem. Bilo koje izmjene napravljene ovdje (npr. na nazivu za prikaz ili e-pošti) mogu biti prepisane tijekom sljedeće sinkronizacije podataka. Za trajne izmjene, ažurirajte korisnički profil izravno na vašem OIDC pružatelju.</value>
   </data>
   <data name="Username" xml:space="preserve">
     <value>Korisničko ime</value>

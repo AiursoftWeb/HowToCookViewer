@@ -22,7 +22,7 @@
     <value>Završeno u</value>
   </data>
   <data name="Error message" xml:space="preserve">
-    <value>Poruka o grešci</value>
+    <value>Poruka o pogrešci</value>
   </data>
   <data name="Job ID" xml:space="preserve">
     <value>ID posla</value>
@@ -31,10 +31,10 @@
     <value>Naziv posla</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Ime reda</value>
+    <value>Naziv reda čekanja</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>U redu od</value>
+    <value>Stavljeno u red u</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Vrsta usluge</value>

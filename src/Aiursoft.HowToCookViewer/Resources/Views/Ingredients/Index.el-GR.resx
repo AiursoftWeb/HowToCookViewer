@@ -19,43 +19,43 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Almost There" xml:space="preserve">
-    <value>Almost There</value>
+    <value>Σχεδόν έτοιμο</value>
   </data>
   <data name="Clear Selection" xml:space="preserve">
-    <value>Clear Selection</value>
+    <value>Καθαρισμός επιλογής</value>
   </data>
   <data name="Click ingredients to find recipes you can make" xml:space="preserve">
-    <value>Click ingredients to find recipes you can make</value>
+    <value>Επιλέξτε υλικά για να βρείτε συνταγές που μπορείτε να φτιάξετε</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
-    <value>Difficulty</value>
+    <value>Δυσκολία</value>
   </data>
   <data name="Ingredient Reverse Lookup" xml:space="preserve">
-    <value>Ingredient Reverse Lookup</value>
+    <value>Αναζήτηση συνταγών βάσει υλικών</value>
   </data>
   <data name="Ingredients" xml:space="preserve">
-    <value>Ingredients</value>
+    <value>Υλικά</value>
   </data>
   <data name="Matching Recipes" xml:space="preserve">
-    <value>Matching Recipes</value>
+    <value>Σχετικές συνταγές</value>
   </data>
   <data name="Missing" xml:space="preserve">
-    <value>Missing</value>
+    <value>Λείπουν</value>
   </data>
   <data name="No recipes found with the selected ingredients" xml:space="preserve">
-    <value>No recipes found with the selected ingredients</value>
+    <value>Δεν βρέθηκαν συνταγές με τα επιλεγμένα υλικά</value>
   </data>
   <data name="Search ingredients..." xml:space="preserve">
     <value>Αναζήτηση υλικών...</value>
   </data>
   <data name="Searching..." xml:space="preserve">
-    <value>Searching...</value>
+    <value>Αναζήτηση...</value>
   </data>
   <data name="Select one or more ingredients to see matching recipes" xml:space="preserve">
-    <value>Select one or more ingredients to see matching recipes</value>
+    <value>Επιλέξτε ένα ή περισσότερα υλικά για να δείτε σχετικές συνταγές</value>
   </data>
   <data name="Too many requests. Please wait a minute and try again." xml:space="preserve">
-    <value>Πολύ多的 αιτήσεις. Παρακαλώ περιμένετε ένα λεπτό και δοκιμάστε ξανά.</value>
+    <value>Πάρα πολλά αιτήματα. Παρακαλούμε περιμένετε ένα λεπτό και δοκιμάστε ξανά.</value>
   </data>
   <data name="Unable to load recipes. Please try again." xml:space="preserve">
     <value>Δεν ήταν δυνατή η φόρτωση των συνταγών. Παρακαλώ προσπαθήστε ξανά.</value>

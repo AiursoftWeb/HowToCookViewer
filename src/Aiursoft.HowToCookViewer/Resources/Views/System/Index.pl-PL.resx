@@ -40,13 +40,13 @@
     <value>Architektura procesora</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Rdzenie procesora</value>
+    <value>Rdzenie CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Anuluj</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Zamknij</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Potwierdź ponowne uruchomienie aplikacji</value>

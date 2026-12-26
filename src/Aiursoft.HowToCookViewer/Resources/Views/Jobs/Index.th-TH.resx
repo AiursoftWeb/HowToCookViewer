@@ -49,7 +49,7 @@
     <value>รันครั้งล่าสุด</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>ติดตามและจัดการคิวงานหลังบ้านและสถานะการดำเนินงานของพวกเขา</value>
+    <value>ติดตามและจัดการคิวงานเบื้องหลังและสถานะการทำงาน</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
     <value>ตรวจสอบและจัดการคิวงานพื้นหลัง เริ่มใช้งานงานที่ลงทะเบียนด้วยตนเองหรือปล่อยให้ตัวกำหนดเวลาทำงานอัตโนมัติ</value>

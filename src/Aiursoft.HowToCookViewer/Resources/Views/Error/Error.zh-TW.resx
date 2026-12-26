@@ -49,7 +49,7 @@
     <value>若問題持續存在，請稍後再試或聯繫支援團隊。</value>
   </data>
   <data name="Request ID:" xml:space="preserve">
-    <value>請求 ID:</value>
+    <value>請求 ID：</value>
   </data>
   <data name="Sorry, you do not have the necessary permissions to access this page." xml:space="preserve">
     <value>抱歉，您沒有存取此頁面所需的必要權限。</value>

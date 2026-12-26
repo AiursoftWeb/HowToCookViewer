@@ -46,7 +46,7 @@
     <value>Hủy</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Đóng</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Xác nhận Khởi động lại Ứng dụng</value>
@@ -79,7 +79,7 @@
     <value>Chế độ GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Số lượng handle</value>
+    <value>Số lượng Handle</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Tiêu đề</value>

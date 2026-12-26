@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;Tule ja unohda&quot; -tuki pitkäkestoisille tehtäville (kuten sähköposteille tai AI:lle), jossa on käyttöliittymä jonon hallintaan, rinnakkaisprosessointiin ja peruutukseen.</value>
+    <value>"Käynnistä ja unohda" (Fire-and-forget) -tuki pitkäkestoisille tehtäville (kuten sähköposteille tai tekoälylle), jossa on käyttöliittymä jonon hallintaan, rinnakkaisprosessointiin ja peruutukseen.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Sisäänrakennettu roolipohjainen käyttöoikeudenhallinta (RBAC) -järjestelmä hienojakoista käyttöoikeuksien hallintaa varten.</value>
@@ -82,13 +82,13 @@
     <value>Konsistenssitarkistus</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Kehitä vain UTC:ssä, kunnes järjestelmä muuntaa ja näyttää päivämäärät käyttäjän paikalliseen aikavyöhön automaattisesti.</value>
+    <value>Kehitä yksinomaan UTC-ajassa, samalla kun järjestelmä muuntaa ja näyttää päivämäärät automaattisesti käyttäjän paikallisella aikavyöhykkeellä.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockeröity käyttöönottoa varten</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Docker-kehytys helpottaa käyttöönottoa</value>
+    <value>Docker-kontitettu helppoa käyttöönottoa varten</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynaaminen navigointipalkki</value>
@@ -133,7 +133,7 @@
     <value>Suosituimmat reseptit</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Useita tietokantapalveluntarjoajia tukeva tuki</value>
+    <value>Useiden tietokantapalveluntarjoajien tuki</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Usean tietokannan tuki</value>
@@ -169,7 +169,7 @@
     <value>Suunnitellun tehtävän hallinta</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Saatonta integrointi minkä tahansa OpenID Connect -palveluntarjoajan kanssa, automaattisella roolisynkronoinnilla.</value>
+    <value>Saumaton integrointi minkä tahansa OpenID Connect -palveluntarjoajan kanssa automaattisella roolisynkronoinnilla.</value>
   </data>
   <data name="Search" xml:space="preserve">
     <value>Hae</value>

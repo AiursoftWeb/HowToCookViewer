@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>دعم &quot;إطلاق ونسي&quot; للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، يشمل واجهة رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
+    <value>دعم نمط "أطلق وانسَ" (Fire-and-forget) للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع واجهة رسومية لإدارة الطابور والمعالجة المتوازية والإلغاء.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>نظام مضمن للتحكم في الوصول القائم على الأدوار (RBAC) لإدارة دقيقة للصلاحيات.</value>
@@ -70,7 +70,7 @@
     <value>مسح</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>يأتي مع دعم دوكير لDeployment مبسطة وموحدة.</value>
+    <value>يأتي مع دعم Docker لنشر مبسط ومتسق.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>يأتي مع دعم كامل لـ Docker لنشر مبسط، متسق، وموثوق.</value>
@@ -82,13 +82,13 @@
     <value>التحقق من الاتساق</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>طور بشكل حصري باستخدام التوقيت العالمي الموحد (UTC) بينما يقوم النظام تلقائيًا بتحويل وتظهر التواريخ بالتوقيت المحلي للمستخدم.</value>
+    <value>طوّر حصريًا باستخدام التوقيت العالمي الموحد (UTC) بينما يقوم النظام تلقائيًا بتحويل التواريخ وعرضها بالتوقيت المحلي للمستخدم.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>مُحَضَّرٌ باستخدام Docker للنشر</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>مُضمن بـ Docker لDeployment سهل</value>
+    <value>مُعبّأ في حاويات Docker لنشر سهل</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>شريط التنقل الديناميكي</value>
@@ -187,7 +187,7 @@
     <value>ابحث عن الوصفات (مثال: طماطم، بيض، توفو...)</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>الإعادة تعيين الإعدادات الذكية</value>
+    <value>تجاوزات الإعدادات الذكية</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>وضع داكن ذكي يتكيف مع إعدادات النظام الخاصة بالمستخدم.</value>

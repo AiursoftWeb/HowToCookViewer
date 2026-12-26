@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Actions" xml:space="preserve">
-    <value>Akcije</value>
+    <value>Radnje</value>
   </data>
   <data name="All Roles" xml:space="preserve">
     <value>Sve uloge</value>
@@ -40,13 +40,13 @@
     <value>Nema dopuštenja</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Doze</value>
+    <value>Dozvole</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Naziv uloge</value>
   </data>
   <data name="Select a role to view its details, or use the actions to edit or delete." xml:space="preserve">
-    <value>Odaberite ulogu za prikaz njezinih detalja ili koristite akcije za uređivanje ili brisanje.</value>
+    <value>Odaberite ulogu za pregled njezinih detalja ili koristite akcije za uređivanje ili brisanje.</value>
   </data>
   <data name="User Count" xml:space="preserve">
     <value>Broj korisnika</value>

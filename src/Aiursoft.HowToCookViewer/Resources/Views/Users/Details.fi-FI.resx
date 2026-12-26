@@ -22,7 +22,7 @@
     <value>Tilin tiedot</value>
   </data>
   <data name="An overview of the user&apos;s profile, assigned roles, and effective permissions." xml:space="preserve">
-    <value>Yleiskatsaus käyttäjän profiiliin, määritettyihin rooleihin ja tehoksiin käyttöoikeuksiin.</value>
+    <value>Yleiskatsaus käyttäjän profiiliin, määritettyihin rooleihin ja voimassa oleviin käyttöoikeuksiin.</value>
   </data>
   <data name="Are you sure you want to delete this comment?" xml:space="preserve">
     <value>Haluatko varmasti poistaa tämän kommentin?</value>
@@ -52,10 +52,10 @@
     <value>Muokkaa tätä käyttäjää</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Vaikuttavat käyttöoikeudet</value>
+    <value>Voimassa olevat käyttöoikeudet</value>
   </data>
   <data name="Effective Permissions (from all roles)" xml:space="preserve">
-    <value>Vaikuttavat käyttöoikeudet (kaikista rooleista)</value>
+    <value>Voimassa olevat käyttöoikeudet (kaikista rooleista)</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>Sähköposti</value>
@@ -76,7 +76,7 @@
     <value>Tällä käyttäjällä ei ole kommentteja.</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
-    <value>Tällä käyttäjällä ei ole vaikuttavia käyttöoikeuksia.</value>
+    <value>Tällä käyttäjällä ei ole voimassa olevia käyttöoikeuksia.</value>
   </data>
   <data name="This user has no favorites." xml:space="preserve">
     <value>Tällä käyttäjällä ei ole suosikkeja.</value>

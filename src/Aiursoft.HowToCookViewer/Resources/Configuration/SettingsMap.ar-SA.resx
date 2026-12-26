@@ -102,8 +102,8 @@
   <data name="Localization Model" xml:space="preserve">
     <value>نموذج الترجمة</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
-    <value>المفتاح الرئيسي للبحث الدلالي (القائم على المتجهات) في الوصفات. عند التفعيل وتهيئة جميع التبعيات، يعرض نتائج البحث شارة خضراء بعنوان &quot;البحث مدعوم بالذكاء الاصطناعي (قاعدة بيانات المتجهات)&quot; ويستخدم ترتيب التشابه التجاوبي عبر نموذج التضمين. عند الإيقاف، أو عند فقدان التبعيات، يعود البحث بصمت إلى مطابقة الكلمات المفتاحية دون الشارة. يتطلب مثيل تضمين Ollama (أو نقطة نهاية دردشة OpenAI كبديل) ونموذج التضمين.</value>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>المفتاح الرئيسي للبحث الدلالي (القائم على المتجهات) في الوصفات. عند التفعيل وتهيئة جميع التبعيات، يعرض نتائج البحث شارة خضراء بعنوان &quot;البحث مدعوم بالذكاء الاصطناعي (قاعدة بيانات المتجهات)&quot; ويستخدم ترتيب تشابه جيب التمام عبر نموذج التضمين. عند الإيقاف، أو عند فقدان التبعيات، يعود البحث بصمت إلى مطابقة الكلمات المفتاحية دون الشارة. يتطلب مثيل تضمين Ollama (أو نقطة نهاية دردشة OpenAI كبديل) ونموذج التضمين.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>الحد الأقصى للتعليقات في اليوم الواحد لكل مستخدم</value>
@@ -121,7 +121,7 @@
     <value>مثيل Ollama للتضمين</value>
   </data>
   <data name="Ollama Model" xml:space="preserve">
-    <value>نموذج ألاما</value>
+    <value>نموذج Ollama</value>
   </data>
   <data name="Ollama Token for Embedding" xml:space="preserve">
     <value>رمز Ollama للتضمين</value>
@@ -187,16 +187,16 @@
     <value>نقطة نهاية إكمال المحادثات المتوافقة مع OpenAI لترجمة الوصفات، على سبيل المثال: https://ollama.example.com/api/chat/completions</value>
   </data>
   <data name="The OpenAI-compatible chat completions endpoint used for recipe translation, ingredient extraction, and other LLM tasks. E.g. https://ollama.example.com/v1/chat/completions. Unrelated to embedding/vector search." xml:space="preserve">
-    <value>واجهة إنهاء المكالمات المتوافقة مع OpenAI المستخدمة لترجمة الوصفات، واستخراج المكونات، ومهام الذكاء الاصطناعي التوليدية الأخرى. على سبيل المثال: https://ollama.example.com/v1/chat/completions. لا علاقة له بتضمين/البحث المتجهي.</value>
+    <value>نقطة نهاية إكمال الدردشة المتوافقة مع OpenAI المستخدمة لترجمة الوصفات واستخراج المكونات ومهام النماذج اللغوية الأخرى. مثال: https://ollama.example.com/v1/chat/completions. غير مرتبط بالتضمين/البحث المتجهي.</value>
   </data>
   <data name="The bearer token for authenticating with the Embedding Ollama Instance, e.g. 5a0fbdefa19f.... Falls back to OpenAI API Token when empty." xml:space="preserve">
     <value>رمز الوصول المميز للمصادقة مع مثيل Ollama للتضمين، على سبيل المثال 5a0fbdefa19f.... عند تركه فارغًا، سيتم الرجوع إلى رمز واجهة برمجة تطبيقات OpenAI.</value>
   </data>
   <data name="The bearer token for authenticating with the Ollama/OpenAI endpoint." xml:space="preserve">
-    <value>رمز البearer المميز للمصادقة مع نقطة نهاية Ollama/OpenAI.</value>
+    <value>رمز المصادقة (Bearer Token) للمصادقة مع نقطة نهاية Ollama/OpenAI.</value>
   </data>
   <data name="The bearer token for authenticating with the OpenAI Chat Endpoint, e.g. sk-abc123... or 5a0fbdefa19f.... Leave empty if the endpoint does not require authentication." xml:space="preserve">
-    <value>رمز البearer المستخدم للمصادقة مع نقطة نهاية دردشة OpenAI، مثل sk-abc123... أو 5a0fbdefa19f.... اتركه فارغاً إذا لم تتطلب نقطة النهاية مصادقة.</value>
+    <value>رمز المصادقة (Bearer Token) المستخدم للمصادقة مع نقطة نهاية دردشة OpenAI، مثل sk-abc123... أو 5a0fbdefa19f.... اتركه فارغًا إذا لم تتطلب نقطة النهاية مصادقة.</value>
   </data>
   <data name="The bearer token for authenticating with the Recipe Agent Endpoint. Leave empty if the endpoint does not require authentication." xml:space="preserve">
     <value>رمز حامل المصادقة (Bearer Token) للتحقق من هوية المستخدم مع نقطة نهاية وكيل الوصفات. اتركه فارغًا إذا لم تتطلب نقطة النهاية المصادقة.</value>
@@ -205,7 +205,7 @@
     <value>رمز الحامل للمصادقة مع نقطة نهاية Ollama للتضمين. يعود إلى رمز واجهة برمجة تطبيقات Ollama عند فراغه.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>اسم العلامة التجارية المُعرض في التذييل.</value>
+    <value>اسم العلامة التجارية المعروض في التذييل.</value>
   </data>
   <data name="The embedding model name for vector search, e.g. bge-m3. Requires Ollama endpoint to be configured." xml:space="preserve">
     <value>اسم نموذج التضمين لبحث المتجهات، على سبيل المثال bge-m3. يتطلب تكوين نقطة نهاية Ollama.</value>
@@ -217,16 +217,16 @@
     <value>اسم نموذج LLM السريع التفاعلي المستخدم بواسطة مساعد الوصفات، مثل aiursoft-instruct:latest. يجب أن يكون متاحًا عند نقطة نهاية وكيل الوصفات المذكورة أعلاه.</value>
   </data>
   <data name="The link to the privacy policy displayed in the footer and AI assistant. Leave empty to hide." xml:space="preserve">
-    <value>رابط سياسة الخصوصية المعروض في التذييل والمساعد الذكاء الاصطناعي. اتركه فارغًا لإخفائه.</value>
+    <value>رابط سياسة الخصوصية المعروض في التذييل ومساعد الذكاء الاصطناعي. اتركه فارغًا لإخفائه.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>الشعار الخاص بالمشروع يتم عرضه في شريط التنقل والقدم. يدعم jpg، png، svg.</value>
+    <value>شعار المشروع المعروض في شريط التنقل والتذييل. يدعم jpg وpng وsvg.</value>
   </data>
   <data name="The maximum number of comments a user can post per day." xml:space="preserve">
     <value>الحد الأقصى لعدد التعليقات التي يمكن للمستخدم نشرها يوميًا.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>اسم المشروع المُعرض في الواجهة الأمامية.</value>
+    <value>اسم المشروع المعروض في الواجهة الأمامية.</value>
   </data>
   <data name="Use AI Search" xml:space="preserve">
     <value>استخدام بحث الذكاء الاصطناعي</value>

@@ -37,7 +37,7 @@
     <value>Ändra din profil</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Stäng</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>Farlig zon</value>
@@ -46,7 +46,7 @@
     <value>Ta bort ditt konto</value>
   </data>
   <data name="Delete your account data" xml:space="preserve">
-    <value>Radera dina kontodatan</value>
+    <value>Ta bort dina kontouppgifter</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Lösenord</value>
@@ -55,7 +55,7 @@
     <value>Profil</value>
   </data>
   <data name="Success!" xml:space="preserve">
-    <value>Framgång!</value>
+    <value>Klart!</value>
   </data>
   <data name="You can&apos;t change your password because local authentication is disabled. Please edit your profile from the" xml:space="preserve">
     <value>Du kan inte ändra ditt lösenord eftersom lokal autentisering är inaktiverad. Vänligen redigera din profil från den</value>

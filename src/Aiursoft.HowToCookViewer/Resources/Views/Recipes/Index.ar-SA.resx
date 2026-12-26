@@ -25,7 +25,7 @@
     <value>يمكن لأي شخص إضافة أو تعديل الوصفات في HowToCook بحرية — ما عليك سوى نسخ المستودع على GitHub، وإجراء التغييرات، وتقديم طلب سحب. ستكون وصفاتك متاحة للجميع!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>إغلاق</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>الصعوبة</value>
@@ -46,7 +46,7 @@
     <value>وصفة عشوائية</value>
   </data>
   <data name="Total {0} recipes" xml:space="preserve">
-    <value>Total {0} recipes</value>
+    <value>إجمالي {0} وصفة</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>حاول مرة أخرى</value>

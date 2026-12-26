@@ -43,7 +43,7 @@
     <value>权限信息</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>权限密钥</value>
+    <value>权限键</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>权限名称</value>

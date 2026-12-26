@@ -40,7 +40,7 @@
     <value>金鑰</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>最大容量（MB）</value>
+    <value>最大大小（MB）</value>
   </data>
   <data name="Max size in MB" xml:space="preserve">
     <value>最大大小（MB）</value>
@@ -52,7 +52,7 @@
     <value>子資料夾</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0}為必填欄位。</value>
+    <value>{0} 為必填項目。</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>類型</value>

@@ -46,7 +46,7 @@
     <value>이 작업은 되돌릴 수 없습니다. 계정과 관련된 모든 데이터가 영구적으로 삭제됩니다:</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>네, 내 계정 삭제</value>
+    <value>네, 내 계정 삭제하기</value>
   </data>
   <data name="You will be signed out immediately and redirected to the home page." xml:space="preserve">
     <value>즉시 로그아웃되며 홈페이지로 리디렉션됩니다.</value>

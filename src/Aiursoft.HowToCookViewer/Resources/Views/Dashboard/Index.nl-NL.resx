@@ -70,7 +70,7 @@
     <value>Wissen</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Kom met Docker-ondersteuning voor vereenvoudigde en consistente implementaties.</value>
+    <value>Wordt geleverd met Docker-ondersteuning voor vereenvoudigde en consistente implementaties.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Biedt volledige Docker-ondersteuning voor vereenvoudigde, consistente en betrouwbare implementaties.</value>
@@ -166,7 +166,7 @@
     <value>Robuuste integratietests</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
-    <value>Geplande taakbeheer</value>
+    <value>Beheer van geplande taken</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integreer naadloos met elke OpenID Connect-provider, met automatische rol-synchronisatie.</value>
@@ -193,7 +193,7 @@
     <value>Slimme donkere modus die zich aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Slimme donkere modus die automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
+    <value>Slimme donkere modus die zich automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Start een nieuw project</value>

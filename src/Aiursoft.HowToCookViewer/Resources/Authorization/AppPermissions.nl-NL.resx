@@ -40,7 +40,7 @@
     <value>Staat het permanent verwijderen van gebruikersaccounts toe.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>Staats het bekijken en wijzigen van globale toepassingsinstellingen toe.</value>
+    <value>Staat het bekijken en wijzigen van globale toepassingsinstellingen toe.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Staat het bekijken van systeeminformatie en -instellingen toe.</value>
@@ -85,7 +85,7 @@
     <value>Algemene instellingen beheren</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Leesmachtigingen</value>
+    <value>Machtigingen lezen</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Rollen lezen</value>

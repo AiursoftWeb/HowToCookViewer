@@ -40,13 +40,13 @@
     <value>Arhitectura CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Nucleuri CPU</value>
+    <value>Nuclee CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Anulează</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Închide</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Confirmă repornirea aplicației</value>
@@ -148,7 +148,7 @@
     <value>Rânduri</value>
   </data>
   <data name="Scheme" xml:space="preserve">
-    <value>Schemen</value>
+    <value>Schemă</value>
   </data>
   <data name="Server &amp; Process Information" xml:space="preserve">
     <value>Informații despre Server și Proces</value>
@@ -172,7 +172,7 @@
     <value>Această acțiune va închide aplicația în mod controlat. Se așteaptă ca un manager de procese să o repornească.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Număr de fire de execuție</value>
+    <value>Număr de fire</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Timp de funcționare</value>

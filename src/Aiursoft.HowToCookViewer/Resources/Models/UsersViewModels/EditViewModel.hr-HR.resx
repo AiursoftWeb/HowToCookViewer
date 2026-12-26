@@ -25,7 +25,7 @@
     <value>Datoteka avatara</value>
   </data>
   <data name="Email Address" xml:space="preserve">
-    <value>E-pošta</value>
+    <value>Adresa e-pošte</value>
   </data>
   <data name="Id" xml:space="preserve">
     <value>Id</value>
@@ -34,25 +34,25 @@
     <value>Ime</value>
   </data>
   <data name="Reset Password (leave empty to keep the same password)" xml:space="preserve">
-    <value>Promjena lozinke (ostavite prazno za zadržavanje iste lozinke)</value>
+    <value>Poništi lozinku (ostavite prazno za zadržavanje iste lozinke)</value>
   </data>
   <data name="The avatar file is invalid. Please upload it again." xml:space="preserve">
     <value>Datoteka avatara je neispravna. Molimo vas da je ponovno učitate.</value>
   </data>
   <data name="The avatar file is required." xml:space="preserve">
-    <value>Datoteka s avatarom je obavezna.</value>
+    <value>Datoteka avatara je obavezna.</value>
   </data>
   <data name="The {0} is not a valid email address." xml:space="preserve">
-    <value>{0} nije valjana e-mail adresa.</value>
+    <value>{0} nije valjana e-adresa.</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Polje {0} je obavezno.</value>
+    <value>{0} je obavezno.</value>
   </data>
   <data name="The {0} must be at least {1} characters long." xml:space="preserve">
     <value>{0} mora imati najmanje {1} znakova.</value>
   </data>
   <data name="The {0} must be at max {1} characters long." xml:space="preserve">
-    <value>{0} može imati najviše {1} znakova.</value>
+    <value>{0} smije imati najviše {1} znakova.</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>Korisničko ime</value>

@@ -31,10 +31,10 @@
     <value>Электронная почта</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>У этой роли нет данного разрешения.</value>
+    <value>Ни одна роль не имеет этого разрешения.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>У этого разрешения нет пользователей.</value>
+    <value>Ни один пользователь не имеет этого разрешения.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>Детали разрешения</value>

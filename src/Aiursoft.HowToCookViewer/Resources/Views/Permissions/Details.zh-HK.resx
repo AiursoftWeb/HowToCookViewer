@@ -58,7 +58,7 @@
     <value>以下角色已獲此權限。</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>以下用戶通過他們的角色成員擁有此權限。</value>
+    <value>以下用戶透過其所屬角色擁有此權限。</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>用戶名</value>

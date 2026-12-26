@@ -102,7 +102,7 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Modèle de localisation</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Interrupteur principal pour la recherche de recettes sémantique (basée sur les vecteurs). Lorsqu&apos;il est activé et que toutes les dépendances sont configurées, les résultats de la recherche affichent un badge vert « Recherche basée sur l&apos;IA (Base de données vectorielle) » et utilisent le classement par similarité cosinus via le modèle d&apos;intégration. Lorsqu&apos;il est désactivé, ou lorsque des dépendances manquent, la recherche bascule silencieusement vers une correspondance de mots-clés sans le badge. Nécessite une instance Ollama d&apos;intégration (ou un point de terminaison de chat OpenAI en secours) et un modèle d&apos;intégration.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
@@ -190,7 +190,7 @@
     <value>Le point de terminaison de complétion de chat compatible OpenAI utilisé pour la traduction des recettes, l&apos;extraction des ingrédients et d&apos;autres tâches LLM. Par ex. https://ollama.example.com/v1/chat/completions. Sans rapport avec la recherche par vecteur/embedding.</value>
   </data>
   <data name="The bearer token for authenticating with the Embedding Ollama Instance, e.g. 5a0fbdefa19f.... Falls back to OpenAI API Token when empty." xml:space="preserve">
-    <value>Le jeton porteur pour l&apos;authentification auprès de l&apos;instance Ollama d&apos;embedding, par ex. 5a0fbdefa19f.... Retourne au jeton API OpenAI lorsqu&apos;il est vide.</value>
+    <value>Le jeton Bearer pour s'authentifier auprès de l'instance Ollama d'embedding, par ex. 5a0fbdefa19f.... Utilise le jeton API OpenAI par défaut lorsqu'il est vide.</value>
   </data>
   <data name="The bearer token for authenticating with the Ollama/OpenAI endpoint." xml:space="preserve">
     <value>Le jeton porteur pour l&apos;authentification auprès du point de terminaison Ollama/OpenAI.</value>

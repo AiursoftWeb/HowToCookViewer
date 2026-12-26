@@ -34,7 +34,7 @@
     <value>Registracija nije dopuštena u trenutnoj konfiguraciji.</value>
   </data>
   <data name="The username already exists. Please try another username." xml:space="preserve">
-    <value>Korisničko ime već postoji. Pokušajte s drugim korisničkim imenom.</value>
+    <value>Korisničko ime već postoji. Molimo pokušajte s drugim korisničkim imenom.</value>
   </data>
   <data name="This account has been locked out, please try again later." xml:space="preserve">
     <value>Ovaj račun je zaključan, pokušajte ponovno kasnije.</value>

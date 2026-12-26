@@ -37,7 +37,7 @@
     <value>危險區域</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
-    <value>刪除帳號</value>
+    <value>刪除帳戶</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
     <value>刪除帳號資料</value>
@@ -46,7 +46,7 @@
     <value>此操作無法復原。所有與您帳號相關的資料將被永久刪除：</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>是的，刪除我的帳號</value>
+    <value>是的，刪除我的帳戶</value>
   </data>
   <data name="You will be signed out immediately and redirected to the home page." xml:space="preserve">
     <value>您將立即登出並重新導向至首頁。</value>

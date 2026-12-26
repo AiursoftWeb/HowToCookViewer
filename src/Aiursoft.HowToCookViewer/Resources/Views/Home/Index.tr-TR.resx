@@ -61,7 +61,7 @@
     <value>Aiursoft Template, kurumsal projeler için nihai tercihimizdir! Geliştiriciler için tasarlandı, hafif ama güçlüdür. Kimlik doğrulama ve kullanıcı yönetimi için gerekli tüm standart kodlardan kurtulabiliriz.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Tüm bağımlılıklar otomatik olere kaydedilir ve constructor injection yoluyla her zaman kullanılabilir.</value>
+    <value>Tüm bağımlılıklar otomatik olarak kaydedilir ve constructor injection yoluyla her zaman kullanılabilir.</value>
   </data>
   <data name="All recipes come from the HowToCook open-source project. Anyone can contribute, improve, or fork it." xml:space="preserve">
     <value>Tüm tarifler HowToCook açık kaynaklı projesinden gelmektedir. Herkes katkıda bulunabilir, geliştirebilir veya çatallayabilir.</value>
@@ -112,10 +112,10 @@
     <value>Docker Swarm veya Kubernetes kümelemelerine otomatik olarak dağıtın.</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>Açık Kimlik rollerini otomatik senkronize et. Birleşik Kural Yönetimi.</value>
+    <value>OpenID rollerini otomatik senkronize edin. Birleşik Kural Yönetimi.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Arka Plan İşlem İşleme</value>
+    <value>Arka Plan Görev İşleme</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Kullanıcı Dostu</value>
@@ -169,7 +169,7 @@
     <value>İptal</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Kapat</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Kolay ve tutarlı dağıtımlar için Docker desteğiyle birlikte gelir.</value>
@@ -178,7 +178,7 @@
     <value>Basitleştirilmiş, tutarlı ve güvenilir dağıtımlar için tam Docker desteği ile birlikte gelir.</value>
   </data>
   <data name="Comes with strict unit tests, making test-driven development easy." xml:space="preserve">
-    <value>Katılıyordu sıkı birim testleri, test odaklı geliştirme kolay hale getiriyor.</value>
+    <value>Sıkı birim testleriyle birlikte gelir ve test odaklı geliştirmeyi kolaylaştırır.</value>
   </data>
   <data name="Community Driven" xml:space="preserve">
     <value>Topluluk Odaklı</value>
@@ -232,10 +232,10 @@
     <value>Arka plan görevleri için kontrol paneli</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Gün 1 Uyumluluk &amp; Güvenlik.</value>
+    <value>İlk Günden Uyumluluk ve Güvenlik.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
-    <value>Gün 1 Hazır</value>
+    <value>İlk Günden Hazır</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>Authentik ile derin entegrasyon testleri. Okta ile uyumlu.</value>
@@ -259,7 +259,7 @@
     <value>DevOps Uyumlu</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>UTC&apos;de özel olarak geliştirin, sistem tarihleri otomatik olarak kullanıcıya özel saat diliminde dönüştürür ve görüntüler.</value>
+    <value>Yalnızca UTC ile geliştirin; sistem tarihleri otomatik olarak kullanıcının yerel saat dilimine dönüştürür ve görüntüler.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Geliştirici Deneyimi</value>
@@ -289,7 +289,7 @@
     <value>GitHub&apos;da Düzenle</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Anımsatmadan entegrasyon testleri yazın, bellek içi veritabanları, geçici dosya sistemleri, yerleşik mocklama ve gerçek dünya HTTP isteği simülasyonu kullanarak.</value>
+    <value>Bellek içi veritabanları, geçici dosya sistemleri, yerleşik mocklama ve gerçek dünya HTTP isteği simülasyonu kullanarak zahmetsizce entegrasyon testleri yazın.</value>
   </data>
   <data name="Enforced" xml:space="preserve">
     <value>Zorunlu</value>
@@ -343,7 +343,7 @@
     <value>Esnek API</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>Founder &amp; Architect at Aiursoft</value>
+    <value>Aiursoft Kurucusu ve Mimarı</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>Çerçeve mi, Çözüm mü?</value>
@@ -355,7 +355,7 @@
     <value>Sonsuza Kadar Ücretsiz</value>
   </data>
   <data name="Free Software" xml:space="preserve">
-    <value>Serbest Yazılım</value>
+    <value>Özgür Yazılım</value>
   </data>
   <data name="Free for Commercial Use" xml:space="preserve">
     <value>Ticari Kullanım İçin Ücretsiz</value>
@@ -442,7 +442,7 @@
     <value>HowToCook altyapısı Vultr üzerinde barındırılmaktadır.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Aiursoft Template&apos;ı her yeni girişim projesi için aynı Auth, Log ve CI/CD borularını ayarlamaktan bıktığımdan oluşturdum. Bu sadece bir şablon değil; yüksek yoğunluklu üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Takımımın sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
+    <value>Aiursoft Template'ı her yeni kurumsal proje için aynı Auth, Log ve CI/CD işlem hatlarını kurmaktan bıktığım için oluşturdum. Bu sadece bir şablon değil; yüksek eşzamanlılıklı üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Ekibimin sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE Desteği</value>
@@ -571,7 +571,7 @@
     <value>OIDC &amp; SSO</value>
   </data>
   <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>ORM ve Göçler</value>
+    <value>ORM ve Migration'lar</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Çevrimdışı Kullanım Destekli</value>
@@ -598,7 +598,7 @@
     <value>Güçlü Arama</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>GitLab için özel olarak önceden yapılandırılmış CI/CD boruları.</value>
+    <value>GitLab için özel olarak önceden yapılandırılmış CI/CD işlem hatları.</value>
   </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>Ön yapılandırılmış ve test edilmiş</value>
@@ -688,7 +688,7 @@
     <value>Standart uygulama. Derleme yapmadan sağlayıcıları değiştirin.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Değer Göndermeye Başla.</value>
+    <value>Değer Üretmeye Başlayın.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Yeni bir proje başlat</value>
@@ -700,7 +700,7 @@
     <value>Hiç yapılandırma gerektirmeden başlar</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Kodlama Şablonlarından Vazgeçin.</value>
+    <value>Tekrarlayan Kod Yazmayı Bırakın.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Katı Lint Kuralları</value>
@@ -715,7 +715,7 @@
     <value>Varsayılan projede 0 uyarı ile sıkı kod denetimi kuralları.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
-    <value>Kesin ve Tutulu Linting</value>
+    <value>Güçlü ve Tutarlı Linting</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>JetBrains Rider destekler, kolay kod stili düzeltmeleri için.</value>
@@ -736,7 +736,7 @@
     <value>Felsefe</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>Kesin, savaştan sıyrılmış .NET enterprise temeli. Kimlik doğrulamadan yapay zekâya kadar, zor kısımları çözdük, sizin için yapmanıza gerek kalmadı.</value>
+    <value>Saha koşullarında kanıtlanmış, kesin .NET kurumsal temeli. Kimlik doğrulamadan yapay zekâya kadar zor kısımları sizin yerinize biz çözdük.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Gezinme çubuğu, kullanıcı rollerine ve izinlerine göre otomatik olarak ayarlanır.</value>
@@ -832,7 +832,7 @@
     <value>her türlü soru veya sorun bildirimi için.</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
-    <value>Özgür Yazılımdır</value>
+    <value>Ücretsiz Yazılımdır</value>
   </data>
 
 </root>

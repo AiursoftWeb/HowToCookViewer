@@ -145,7 +145,7 @@
     <value>以下腳本將在您的 Ubuntu 伺服器上安裝/更新此應用程式。支援 Ubuntu 25.04。</value>
   </data>
   <data name="Value" xml:space="preserve">
-    <value>值</value>
+    <value>數值</value>
   </data>
   <data name="Visit http://localhost:5000." xml:space="preserve">
     <value>前往 http://localhost:5000。</value>

@@ -79,7 +79,7 @@
     <value>GC 模式</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>句柄數</value>
+    <value>控制代碼數</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>標頭</value>
@@ -169,10 +169,10 @@
     <value>資料表</value>
   </data>
   <data name="This will gracefully shut down the application. A process manager is expected to restart it." xml:space="preserve">
-    <value>這將會優雅地關閉應用程式。預期進程管理器會重新啟動它。</value>
+    <value>這將會優雅地關閉應用程式。預期處理程序管理員會重新啟動它。</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>執行緒數</value>
+    <value>執行緒數目</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>運行時間</value>

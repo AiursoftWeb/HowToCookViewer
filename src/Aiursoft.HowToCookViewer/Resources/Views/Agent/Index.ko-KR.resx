@@ -58,7 +58,7 @@
     <value>질문</value>
   </data>
   <data name="Ready for a follow-up question." xml:space="preserve">
-    <value>추가 질문을 준비할 수 있습니다.</value>
+    <value>추가 질문을 할 수 있습니다.</value>
   </data>
   <data name="Recipe search completed" xml:space="preserve">
     <value>레시피 검색 완료</value>
@@ -88,7 +88,7 @@
     <value>현재 턴을 중지하는 중…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
-    <value>어시스턴트가 구성되지 않았습니다. 관리자가 레시피 에이전드 엔드포인트와 레시피 에이전드 모델을 구성해야 합니다.</value>
+    <value>어시스턴트가 구성되지 않았습니다. 관리자가 레시피 에이전트 엔드포인트와 레시피 에이전트 모델을 구성해야 합니다.</value>
   </data>
   <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
     <value>대화 만료 또는 접근이 더 이상 불가능합니다. 새로운 대화를 시작하세요.</value>

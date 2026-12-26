@@ -58,7 +58,7 @@
     <value>Aiursoft Template</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Template ist unsere endgültige Wahl für Unternehmensprojekte! Er wurde für Entwickler entwickelt und ist leichtgewichtig, aber dennoch leistungsstark. Wir können den gesamten Standardcode für Authentifizierung und Benutzerverwaltung überspringen.</value>
+    <value>Aiursoft Template ist unsere erste Wahl für Unternehmensprojekte! Es wurde für Entwickler konzipiert und ist leichtgewichtig, aber dennoch leistungsstark. Wir können den gesamten Standardcode für Authentifizierung und Benutzerverwaltung überspringen.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alle Abhängigkeiten werden automatisch registriert und sind stets über Constructor Injection verfügbar.</value>
@@ -169,7 +169,7 @@
     <value>Abbrechen</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Schließen</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Kommt mit Docker-Unterstützung für vereinfachte und konsistente Bereitstellungen.</value>
@@ -268,7 +268,7 @@
     <value>Diskussionsseite</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker-native</value>
+    <value>Docker-nativ</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Für die Bereitstellung in Docker-Containern verpackt</value>
@@ -304,7 +304,7 @@
     <value>Enterprise-Funktionen</value>
   </data>
   <data name="Enterprise Ready" xml:space="preserve">
-    <value>Unternehmensfertig</value>
+    <value>Unternehmenstauglich</value>
   </data>
   <data name="Enterprise Security" xml:space="preserve">
     <value>Unternehmenssicherheit</value>
@@ -367,7 +367,7 @@
     <value>Vom Architekten</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
-    <value>Vollständige RBAC</value>
+    <value>Vollständiges RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
     <value>Vollständig Open Source</value>
@@ -382,7 +382,7 @@
     <value>Vollständig Open Source</value>
   </data>
   <data name="Generic Dockerfile only" xml:space="preserve">
-    <value>Nur generische Dockerfile</value>
+    <value>Nur generisches Dockerfile</value>
   </data>
   <data name="Generic configuration" xml:space="preserve">
     <value>Generische Konfiguration</value>
@@ -394,7 +394,7 @@
     <value>GitLab CI</value>
   </data>
   <data name="GitLab CI/CD Native" xml:space="preserve">
-    <value>GitLab CI/CD Native</value>
+    <value>GitLab CI/CD-nativ</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
     <value>Globale Skalierbarkeit</value>
@@ -409,7 +409,7 @@
     <value>Zum Dashboard</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Verwalten Sie wiederkehrende Aufgaben wie Bereinigung und Synchronisation mit einer umfassenden GUI zur Überwachung der Ausführungsverlauf und Protokolle.</value>
+    <value>Verwalten Sie wiederkehrende Aufgaben wie Bereinigung und Synchronisation mit einer umfassenden GUI zur Überwachung des Ausführungsverlaufs und der Protokolle.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
     <value>Praktische Tutorials geeignet für Informatik-Praktikanten.</value>
@@ -460,7 +460,7 @@
     <value>Integriertes Dateimanagement</value>
   </data>
   <data name="Intern Friendly" xml:space="preserve">
-    <value>Internfreundlich</value>
+    <value>Praktikantenfreundlich</value>
   </data>
   <data name="Interoperability" xml:space="preserve">
     <value>Interoperabilität</value>
@@ -493,7 +493,7 @@
     <value>MIT-Lizenz</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
-    <value>Hohen Code-Qualität aufrechterhalten</value>
+    <value>Hohe Code-Qualität aufrechterhalten</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>Verwaltungs-Dashboard</value>
@@ -571,7 +571,7 @@
     <value>OIDC &amp; SSO</value>
   </data>
   <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>ORM &amp; Migrations</value>
+    <value>ORM &amp; Migrationen</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Offline fähig</value>
@@ -628,13 +628,13 @@
     <value>Bewertungen</value>
   </data>
   <data name="Rich with Photos" xml:space="preserve">
-    <value>Viel Fotos</value>
+    <value>Viele Fotos</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Robuste Integrationstests</value>
   </data>
   <data name="Runs without any internet connection required." xml:space="preserve">
-    <value>Läuft ohne Internetverbindung erforderlich.</value>
+    <value>Läuft vollständig ohne Internetverbindung.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Geplante Aufgabenverwaltung</value>
@@ -661,7 +661,7 @@
     <value>Jetzt registrieren!</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
-    <value>Einfach &amp; einfach</value>
+    <value>Schlicht &amp; einfach</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>Ein Container</value>
@@ -679,7 +679,7 @@
     <value>Besonderer Dank!</value>
   </data>
   <data name="Spot a mistake or want to improve a recipe? Edit it directly on GitHub and help the whole community." xml:space="preserve">
-    <value>Ein Fehler entdeckt oder möchtest du ein Rezept verbessern? Bearbeite es direkt auf GitHub und hilf der gesamten Community.</value>
+    <value>Einen Fehler entdeckt oder möchtest du ein Rezept verbessern? Bearbeite es direkt auf GitHub und hilf der gesamten Community.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>Standard OpenID</value>
@@ -688,7 +688,7 @@
     <value>Standardimplementierung. Anbieter ohne Kompilierung wechseln.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Wert liefern starten.</value>
+    <value>Liefern Sie sofort Mehrwert.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Ein neues Projekt starten</value>
@@ -700,7 +700,7 @@
     <value>Startet ohne Konfiguration</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Aufhören, Boilerplate zu codieren.</value>
+    <value>Schluss mit Boilerplate-Code.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Strenge Lint-Regeln</value>
@@ -715,7 +715,7 @@
     <value>Strenge Lint-Regeln mit 0 Warnungen im Standardprojekt.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
-    <value>Stark konsistente Linting</value>
+    <value>Stark konsistentes Linting</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Unterstützt JetBrains Rider für einfache Code-Stilkorrekturen.</value>
@@ -757,7 +757,7 @@
     <value>Zeitzone-bewusste Felder</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Vertraut von produktionsreifen Anwendungen wie AnduinOS, StatHub und Warp. Wir teilen diesen Code nicht nur; wir betreiben unseren gesamten Geschäftsbetrieb damit.</value>
+    <value>Produktionsreife Anwendungen wie AnduinOS, StatHub und Warp vertrauen darauf. Wir teilen diesen Code nicht nur; wir betreiben unser gesamtes Geschäft damit.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Einheitliches Umfeld</value>

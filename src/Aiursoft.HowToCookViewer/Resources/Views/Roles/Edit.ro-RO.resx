@@ -22,7 +22,7 @@
     <value>Înapoi la listă</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Închide</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Editează</value>
@@ -31,7 +31,7 @@
     <value>Editează Rolul</value>
   </data>
   <data name="Manage Claims for this Role" xml:space="preserve">
-    <value>Gestionează pretențiile pentru acest rol</value>
+    <value>Gestionează revendicările pentru acest rol</value>
   </data>
   <data name="Manage Permissions for this Role" xml:space="preserve">
     <value>Gestionează permisiunile pentru acest rol</value>

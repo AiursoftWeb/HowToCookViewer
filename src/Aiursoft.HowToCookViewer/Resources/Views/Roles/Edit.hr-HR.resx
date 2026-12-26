@@ -28,10 +28,10 @@
     <value>Uredi ulogu</value>
   </data>
   <data name="Manage Permissions for this Role" xml:space="preserve">
-    <value>Upravljanje dopuštenjima za ovu ulogu</value>
+    <value>Upravljaj dopuštenjima za ovu ulogu</value>
   </data>
   <data name="Role Details and Permissions" xml:space="preserve">
-    <value>Detalji uloge i dopuštenja</value>
+    <value>Detalji i dopuštenja uloge</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Naziv uloge</value>
@@ -40,7 +40,7 @@
     <value>Spremi promjene</value>
   </data>
   <data name="This role is synchronized from an OpenID Connect (OIDC) provider. Any modifications made here (e.g., to the name) may cause conflicts during the next data sync. For permanent changes, please update the role directly on your OIDC provider." xml:space="preserve">
-    <value>Ova uloga se sinkronizira s OpenID Connect (OIDC) pružateljem. Sve izmjene napravljene ovdje (npr. naziva) mogu izazvati sukobe tijekom sljedeće sinkronizacije podataka. Za trajne izmjene, ažurirajte ulogu izravno na svom OIDC pružatelju.</value>
+    <value>Ova uloga je sinkronizirana s OpenID Connect (OIDC) pružateljem. Sve izmjene napravljene ovdje (npr. naziva) mogu uzrokovati sukobe tijekom sljedeće sinkronizacije podataka. Za trajne promjene, ažurirajte ulogu izravno na svom OIDC pružatelju.</value>
   </data>
   <data name="Warning!" xml:space="preserve">
     <value>Upozorenje!</value>

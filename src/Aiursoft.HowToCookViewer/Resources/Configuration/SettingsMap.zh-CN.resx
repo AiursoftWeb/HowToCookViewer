@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=" The link to the brand&apos;s home page." xml:space="preserve">
-    <value>品牌主页链接</value>
+    <value>品牌主页链接。</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>用于测试的占位选项</value>
+    <value>用于测试的占位选项。</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
     <value>用于测试的占位数字。</value>
@@ -102,7 +102,7 @@
   <data name="Localization Model" xml:space="preserve">
     <value>本地化模型</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>语义（基于向量）食谱搜索的主开关。启用且所有依赖项均已配置时，搜索结果将显示绿色的“Search based on AI (Vector Database)”徽章，并通过嵌入模型采用余弦相似度进行排序。禁用或依赖项缺失时，搜索将静默回退至关键词匹配，且不显示该徽章。需要“嵌入 Ollama 实例”（或作为后备的 OpenAI 聊天端点）以及“嵌入模型”。</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">

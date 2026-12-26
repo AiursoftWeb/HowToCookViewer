@@ -25,13 +25,13 @@
     <value>Ett inbyggt Role-Based Access Control (RBAC)-system för detaljerad behörighetshantering.</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>En komplett lösning för användarautentisering och profihantering direkt ur lådan.</value>
+    <value>En komplett lösning för användarautentisering och profilhantering direkt från start.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>En komplett lösning för användarautentisering och profilhantering.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>Ett helt responsivt layout som ser bra ut på både datorer och mobila enheter.</value>
+    <value>En helt responsiv layout som ser bra ut på både datorer och mobila enheter.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>En modern, funktionsrik och mycket utbyggbar grund för ditt nästa webbprogram.</value>
@@ -97,13 +97,13 @@
     <value>Byt enkelt mellan databasleverantörer, inklusive SQLite, MySQL, SQL Server och en minnesdatabas för testning.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Enkelt växla mellan leverantörer som SQLite, MySQL, SQL Server och ett minnesbaserat databas för testning.</value>
+    <value>Växla enkelt mellan leverantörer som SQLite, MySQL, SQL Server och en minnesbaserad databas för testning.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Skriv integrerationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulering av verkliga HTTP-begäranden.</value>
+    <value>Skriv integrationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulering av verkliga HTTP-begäranden.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Funkar med en inbyggd filhanteringslösning med automatisk komprimering av profilbilder och integritetsskydd.</value>
+    <value>Har ett inbyggt filhanteringssystem med automatisk komprimering av profilbilder och integritetsskydd.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Har ett inbyggt filhanteringssystem med automatisk komprimering av avatarer.</value>
@@ -187,7 +187,7 @@
     <value>Sök recept (t.ex. tomater, ägg, tofu…)</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Smart Configuration Overrides</value>
+    <value>Smarta konfigurationsåsidosättningar</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Smart mörkt läge som anpassas efter användarens systeminställningar.</value>

@@ -37,7 +37,7 @@
     <value>輸入新角色名稱</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. Roles are synchronized from an external identity provider. We strongly recommend creating new roles or groups on your OIDC provider to ensure they are managed centrally. This form will create a local-only role that exists solely within this application." xml:space="preserve">
-    <value>OpenID Connect (OIDC) 已啟用。角色會從外部身份提供者同步。我們強烈建議您喺 OIDC 提供者上創建新嘅角色或群組，以確保佢哋可以集中管理。此表格將創建一個僅限於本應用程式內使用嘅本地角色。</value>
+    <value>OpenID Connect (OIDC) 已啟用。角色會從外部身份提供者同步。我們強烈建議您在 OIDC 提供者上建立新的角色或群組，以確保它們能夠集中管理。此表格將建立一個僅限於本應用程式內使用的本地角色。</value>
   </data>
   <data name="Role" xml:space="preserve">
     <value>角色</value>

@@ -40,13 +40,13 @@
     <value>CPU 아키텍처</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>CPU 코어 수</value>
+    <value>CPU 코어</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>취소</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>닫기</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>애플리케이션 재시작 확인</value>
@@ -148,7 +148,7 @@
     <value>행 수</value>
   </data>
   <data name="Scheme" xml:space="preserve">
-    <value>스키마</value>
+    <value>스킴</value>
   </data>
   <data name="Server &amp; Process Information" xml:space="preserve">
     <value>서버 및 프로세스 정보</value>
@@ -175,7 +175,7 @@
     <value>스레드 수</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>稼동 시간</value>
+    <value>업타임</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>사용자 이름</value>

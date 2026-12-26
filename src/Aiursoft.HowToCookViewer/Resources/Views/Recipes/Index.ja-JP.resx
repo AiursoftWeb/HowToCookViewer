@@ -25,7 +25,7 @@
     <value>HowToCookでは、誰でも自由にレシピを追加・編集できます。GitHubでリポジトリをフォークし、変更を加えてプルリクエストを送信するだけです。あなたのレシピは誰でも閲覧可能になります！</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>閉じる</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>難易度</value>
@@ -46,10 +46,10 @@
     <value>ランダムレシピ</value>
   </data>
   <data name="Total {0} recipes" xml:space="preserve">
-    <value>Total {0} recipes</value>
+    <value>合計 {0} 件のレシピ</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>再試行</value>
+    <value>再試行する</value>
   </data>
 
 </root>

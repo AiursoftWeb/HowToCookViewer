@@ -28,7 +28,7 @@
     <value>सभी रेसिपी</value>
   </data>
   <data name="Anonymous" xml:space="preserve">
-    <value>Anonymous</value>
+    <value>अनाम</value>
   </data>
   <data name="Are you sure you want to delete this comment and all its replies?" xml:space="preserve">
     <value>क्या आप वाकई इस टिप्पणी और इसके सभी उत्तरों को हटाना चाहते हैं?</value>
@@ -49,7 +49,7 @@
     <value>कानूनी जानकारी देखने के लिए यहाँ क्लिक करें।</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>बंद करें</value>
   </data>
   <data name="Comments" xml:space="preserve">
     <value>टिप्पणियाँ</value>

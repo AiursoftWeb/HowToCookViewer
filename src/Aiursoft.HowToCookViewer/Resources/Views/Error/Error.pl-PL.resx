@@ -64,7 +64,7 @@
     <value>Przepraszamy, wystąpił błąd podczas przetwarzania Twojego żądania.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>Twój przeglądarka wysłała żądanie, którego ten serwer nie mógł zrozumieć.</value>
+    <value>Twoja przeglądarka wysłała żądanie, którego ten serwer nie mógł zrozumieć.</value>
   </data>
 
 </root>

@@ -64,7 +64,7 @@
     <value>การอ้างอิงทั้งหมดจะถูกลงทะเบียนโดยอัตโนมัติและพร้อมใช้งานเสมอผ่าน Constructor Injection</value>
   </data>
   <data name="All recipes come from the HowToCook open-source project. Anyone can contribute, improve, or fork it." xml:space="preserve">
-    <value>สูตรอาหารทั้งหมดมาจากโปรเจกต์โอเพนซอร์ส HowToCook ใครๆ ก็สามารถร่วมพัฒนา ปรับปรุง หรือทำฟอกรับไปใช้งานได้</value>
+    <value>สูตรอาหารทั้งหมดมาจากโปรเจกต์โอเพนซอร์ส HowToCook ใครๆ ก็สามารถร่วมพัฒนา ปรับปรุง หรือ Fork ไปใช้งานได้</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
@@ -85,7 +85,7 @@
     <value>การบีบอัดอัตโนมัติและความเป็นส่วนตัว</value>
   </data>
   <data name="Automatic AI translation into 28 languages." xml:space="preserve">
-    <value>การแปลอัตโนมัติด้วยปัญญาประดิษฐ์เป็นภาษา 28 ภาษา</value>
+    <value>การแปลอัตโนมัติด้วยปัญญาประดิษฐ์เป็น 28 ภาษา</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>โหมดมืดอัตโนมัติ</value>
@@ -109,7 +109,7 @@
     <value>การแปลอัตโนมัติ ด้วยปัญญาประดิษฐ์ แบบรองรับ 28 ภาษา</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
-    <value>เริ่มใช้งานโดยอัตโนมัติไปยังกลุ่ม Docker Swarm หรือ Kubernetes</value>
+    <value>ปรับใช้ไปยังคลัสเตอร์ Docker Swarm หรือ Kubernetes โดยอัตโนมัติ</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
     <value>ซิงค์บทบาท OpenID โดยอัตโนมัติ การจัดการกฎแบบรวมศูนย์</value>
@@ -169,7 +169,7 @@
     <value>ยกเลิก</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>ปิด</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>มาพร้อมการสนับสนุน Docker สำหรับการปรับใช้งานที่ง่ายและมีความสม่ำเสมอ</value>
@@ -232,7 +232,7 @@
     <value>แดชบอร์ดสำหรับงานพื้นหลัง</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>วันที่ 1 ความสอดคล้องและด้านความปลอดภัย</value>
+    <value>การปฏิบัติตามข้อกำหนดและความปลอดภัยตั้งแต่วันแรก</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>พร้อมใช้งานตั้งแต่วันแรก</value>
@@ -250,7 +250,7 @@
     <value>ออกแบบมาเพื่อทุกคน ตั้งแต่มือใหม่จนถึงผู้เชี่ยวชาญ</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>ออกแบบมาสำหรับยุคของคอนเทนเนอร์ รวมถึงการกำหนดค่า CI/CD ล่วงหน้าสำหรับ GitLab การอัปโหลดโค้ด ผ่านการตรวจสอบลินติงอย่างเข้มงวด ทดสอบอัตโนมัติ และจัดส่งไปยัง Docker Swarm หรือ Kubernetes โดยอัตโนมัติ</value>
+    <value>ออกแบบมาสำหรับยุคของคอนเทนเนอร์ มาพร้อมไปป์ไลน์ CI/CD ที่ตั้งค่าไว้ล่วงหน้าสำหรับ GitLab เพียงพุชโค้ด ผ่านการตรวจสอบลินต์อย่างเข้มงวด ทดสอบอัตโนมัติ และปรับใช้ไปยัง Docker Swarm หรือ Kubernetes โดยอัตโนมัติ</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
@@ -268,7 +268,7 @@
     <value>หน้าห้องสนทนา</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker แบบเนทีฟ</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>แพ็คเกจด้วย Docker สำหรับการปรับใช้งาน</value>
@@ -295,7 +295,7 @@
     <value>บังคับใช้</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
-    <value>ประตูคุณภาพที่บังคับใช้</value>
+    <value>เกณฑ์ควบคุมคุณภาพแบบบังคับใช้</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
@@ -355,7 +355,7 @@
     <value>ฟรีตลอดไป</value>
   </data>
   <data name="Free Software" xml:space="preserve">
-    <value>ซอฟต์แวร์เสรี</value>
+    <value>ซอฟต์แวร์ฟรี</value>
   </data>
   <data name="Free for Commercial Use" xml:space="preserve">
     <value>ฟรีสำหรับการใช้งานเชิงพาณิชย์</value>
@@ -370,7 +370,7 @@
     <value>RBAC ครบถ้วน</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>เปิดตัวแบบครบวงจร</value>
+    <value>โอเพนซอร์สแบบฟูลสแตก (Full Stack)</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
     <value>ระบบเปิดทั้งหมด โอเพนซอร์ส ซอฟต์แวร์ฟรีทั้งหมด ไม่มีฟีเจอร์เสียค่าใช้จ่าย สร้างขึ้นบนมาตรฐานโอเพนซอร์สทั้งหมด</value>
@@ -397,7 +397,7 @@
     <value>GitLab CI/CD แบบเนทีฟ</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>ขนาดทั่วโลก</value>
+    <value>รองรับการขยายระดับโลก</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>ขยายสู่ระดับโลกโดยไม่ต้องใช้ความพยายามเพิ่มเติม</value>
@@ -424,7 +424,7 @@
     <value>นี่คือบางส่วนของคำตอบที่คุณอาจกำลังมองหา</value>
   </data>
   <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>นี่คือสิ่งที่นักพัฒนาจากชุมชนของเรามีจะบอก</value>
+    <value>นี่คือสิ่งที่นักพัฒนาจากชุมชนของเราพูดถึงเรา</value>
   </data>
   <data name="High Quality" xml:space="preserve">
     <value>คุณภาพสูง</value>
@@ -442,7 +442,7 @@
     <value>โครงสร้างพื้นฐานของ HowToCook ดำเนินงานบน Vultr</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>ฉันสร้าง Aiursoft Template เพราะรู้สึกเบื่อหน่ายกับการตั้งค่า pipelines ด้าน Auth, Log, และ CI/CD เดียวกันทุกครั้งสำหรับโครงการองค์กรใหม่ทุกโครงการ นี่ไม่ใช่แค่เทมเพลตเท่านั้น แต่เป็นหลักปฏิบัติที่ดีที่สุดที่ถูกถ่ายทอดมาจากประสบการณ์การใช้งานในสภาพแวดล้อมผลิตภัณฑ์ที่มีความหนาแน่นสูงหลายปี ช่วยให้ทีมของฉันสามารถข้ามขั้นตอนการตั้งค่าที่น่าเบื่อหน่ายและเริ่มทำงานกับตรรกะทางธุรกิจได้ทันที</value>
+    <value>ฉันสร้าง Aiursoft Template เพราะเบื่อหน่ายกับการต้องตั้งค่าระบบ Auth, Log และไปป์ไลน์ CI/CD แบบเดิมซ้ำๆ ในทุกโครงการระดับองค์กรใหม่ นี่ไม่ใช่แค่เทมเพลต แต่เป็นแนวทางปฏิบัติที่ดีที่สุดที่กลั่นกรองมาจากประสบการณ์หลายปีในสภาพแวดล้อมการใช้งานจริงที่มีการรองรับการทำงานพร้อมกันสูง ช่วยให้ทีมของฉันข้ามขั้นตอนการตั้งค่าที่น่าเบื่อและเริ่มพัฒนาตรรกะทางธุรกิจได้ทันที</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>การรองรับ IDE</value>
@@ -490,7 +490,7 @@
     <value>สัญญาอนุญาต MIT</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>ใบอนุญาต MIT</value>
+    <value>สัญญาอนุญาต MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>รักษาคุณภาพโค้ดให้อยู่ในระดับสูง</value>
@@ -598,16 +598,16 @@
     <value>การค้นหาที่ทรงพลัง</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>พื้นที่ที่ตั้งค่าล่วงหน้าสำหรับการจัดการ CI/CD โดยเฉพาะสำหรับ GitLab</value>
+    <value>ไปป์ไลน์ CI/CD ที่ตั้งค่าไว้ล่วงหน้าสำหรับ GitLab โดยเฉพาะ</value>
   </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>ตั้งค่าล่วงหน้าและผ่านการทดสอบแล้ว</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
-    <value>ท่อส่งงานที่พร้อมใช้งานสำหรับ dev/prod</value>
+    <value>ไปป์ไลน์ที่ตั้งค่าไว้ล่วงหน้าสำหรับ dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>เกตเวย์คุณภาพ</value>
+    <value>เกณฑ์ควบคุมคุณภาพ (Quality Gate)</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>การอนุญาตตามบทบาท RBAC</value>
@@ -664,7 +664,7 @@
     <value>ง่ายและสะดวก</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Single Container</value>
+    <value>คอนเทนเนอร์เดียว</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>การแทนที่การตั้งค่าที่ชาญฉลาด</value>
@@ -682,7 +682,7 @@
     <value>พบข้อผิดพลาดหรือต้องการปรับปรุงสูตรอาหาร? แก้ไขโดยตรงบน GitHub และช่วยชุมชนทั้งหมด</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>OpenID มาตรฐาน</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>การใช้งานมาตรฐาน สามารถสลับผู้ให้บริการได้โดยไม่ต้องคอมไพล์</value>
@@ -736,7 +736,7 @@
     <value>ปรัชญา</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>พื้นฐานองค์กร .NET ที่เป็นที่สุดและผ่านการทดสอบในสนามรบแล้ว ตั้งแต่การยืนยันตัวตน (Auth) ไปจนถึงปัญญาประดิษฐ์ (AI) เราได้แก้ปัญหาที่ยากลำบากแล้ว เพื่อให้คุณไม่ต้องทำเอง</value>
+    <value>รากฐาน .NET ระดับองค์กรที่สมบูรณ์แบบและผ่านการพิสูจน์จากการใช้งานจริงแล้ว ตั้งแต่การยืนยันตัวตน (Auth) ไปจนถึง AI เราได้แก้ปัญหาส่วนที่ยากไว้ให้แล้ว เพื่อให้คุณไม่ต้องทำเอง</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>แถบนำทางจะปรับเปลี่ยนโดยอัตโนมัติตามบทบาทและสิทธิ์ของผู้ใช้</value>
@@ -757,13 +757,13 @@
     <value>ฟิลด์ที่ตระหนักถึงเขตเวลา</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>ได้รับการไว้วางใจจากแอปพลิเคชันระดับการผลิต รวมถึง AnduinOS, StatHub, และ Warp เรายังไม่เพียงแค่แบ่งปันโค้ดเท่านั้น แต่เราใช้โค้ดนี้ในการดำเนินธุรกิจทั้งหมดของเรา</value>
+    <value>ได้รับความไว้วางใจจากแอปพลิเคชันระดับการใช้งานจริง รวมถึง AnduinOS, StatHub และ Warp เราไม่ได้แค่แบ่งปันโค้ดนี้ แต่เราใช้มันขับเคลื่อนธุรกิจทั้งหมดของเรา</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
-    <value>Unified Env</value>
+    <value>สภาพแวดล้อมแบบรวมศูนย์</value>
   </data>
   <data name="Unified Identity" xml:space="preserve">
-    <value>เอกลักษณ์ที่เป็นหนึ่งเดียว</value>
+    <value>ระบบยืนยันตัวตนแบบรวมศูนย์</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>การใช้งาน</value>
@@ -817,7 +817,7 @@
     <value>ไม่ต้องตั้งค่า (SQLite)</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
-    <value>การตั้งค่าศูนย์</value>
+    <value>ไม่ต้องตั้งค่า</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
     <value>การตรวจสอบโค้ดแบบไม่ยอมให้ผิดพลาดเลย</value>

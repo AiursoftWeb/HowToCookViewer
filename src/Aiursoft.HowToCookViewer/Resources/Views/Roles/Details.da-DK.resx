@@ -25,7 +25,7 @@
     <value>Tilknyttede brugere</value>
   </data>
   <data name="Back to Roles List" xml:space="preserve">
-    <value>Tilbage til rolliste</value>
+    <value>Tilbage til rollelisten</value>
   </data>
   <data name="Delete this Role" xml:space="preserve">
     <value>Slet denne rolle</value>
@@ -43,7 +43,7 @@
     <value>Tilladelser givet af denne rolle</value>
   </data>
   <data name="Role Details:" xml:space="preserve">
-    <value>Roledetaljer:</value>
+    <value>Rolledetaljer:</value>
   </data>
   <data name="This role has no specific permissions assigned." xml:space="preserve">
     <value>Denne rolle har ingen specifikke tilladelser tildelt.</value>

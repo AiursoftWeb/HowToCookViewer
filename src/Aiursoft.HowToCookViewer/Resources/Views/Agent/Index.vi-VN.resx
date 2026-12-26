@@ -91,7 +91,7 @@
     <value>Trợ lý chưa được cấu hình. Quản trị viên phải cấu hình Điểm cuối Agent Công thức và Mô hình Agent Công thức.</value>
   </data>
   <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
-    <value>Cuộc trò chuyện đã hết hạn hoặc không còn khả truy cập. Hãy bắt đầu một cuộc trò chuyện mới.</value>
+    <value>Cuộc trò chuyện đã hết hạn hoặc không còn truy cập được nữa. Hãy bắt đầu một cuộc trò chuyện mới.</value>
   </data>
   <data name="The request failed. Please try again." xml:space="preserve">
     <value>Yêu cầu đã thất bại. Vui lòng thử lại.</value>

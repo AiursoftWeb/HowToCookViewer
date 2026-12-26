@@ -31,13 +31,13 @@
     <value>E-pošta</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Nijedna uloga nema ovu dozvolu.</value>
+    <value>Nijedna uloga nema ovo dopuštenje.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>Nijedan korisnik nema ovu dozvolu.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalji dopuštenja</value>
+    <value>Detalji dozvole</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
     <value>Informacije o dopuštenju</value>
@@ -46,7 +46,7 @@
     <value>Ključ dozvole</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Naziv dozvole</value>
+    <value>Naziv dopuštenja</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Naziv uloge</value>
@@ -55,13 +55,13 @@
     <value>Uloge s ovom dozvolom</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Sljedećim ulogama je dodijeljena ova dopuštenja.</value>
+    <value>Sljedećim ulogama je dodijeljena ova dozvola.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Sljedeći korisnici imaju ovu dopuštenja putem svojih članstava u ulogama.</value>
+    <value>Sljedeći korisnici imaju ovu dozvolu putem svojih članstava u ulogama.</value>
   </data>
   <data name="User Name" xml:space="preserve">
-    <value>Korisničko ime</value>
+    <value>Ime korisnika</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
     <value>Korisnici s ovom dozvolom</value>

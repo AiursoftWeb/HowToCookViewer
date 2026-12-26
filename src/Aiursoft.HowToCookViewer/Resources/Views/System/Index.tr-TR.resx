@@ -40,13 +40,13 @@
     <value>İşlemci Mimarisi</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>İşlemci Çekirdekleri</value>
+    <value>CPU Çekirdekleri</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>İptal</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Kapat</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Uygulama Yeniden Başlatmayı Onayla</value>
@@ -58,7 +58,7 @@
     <value>Tehlike Bölgesi</value>
   </data>
   <data name="Database Migrations" xml:space="preserve">
-    <value>Veri Tabanı Göçleri</value>
+    <value>Veritabanı Migration'ları</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
     <value>Veritabanı Tablo Sayıları</value>
@@ -70,16 +70,16 @@
     <value>Docker Konteyneri</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Çevre</value>
+    <value>Ortam</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>GC Bellek</value>
+    <value>GC Belleği</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
     <value>GC Modu</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>İşlemci Sayısı</value>
+    <value>Tanıtıcı (Handle) Sayısı</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Başlık</value>
@@ -103,7 +103,7 @@
     <value>Metod</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>Göç</value>
+    <value>Migration</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>Yol</value>

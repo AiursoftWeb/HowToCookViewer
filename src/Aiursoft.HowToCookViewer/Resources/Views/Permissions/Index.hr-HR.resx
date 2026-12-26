@@ -34,16 +34,16 @@
     <value>Nedodijeljeno</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Naziv dopuštenja</value>
+    <value>Naziv dozvole</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Dopuštenja</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Dozvole definiraju aplikacija i ne mogu se uređivati ni brisati. Kliknite na dozvolu da biste vidjeli koje uloge i korisnici je imaju.</value>
+    <value>Dozvole definira aplikacija i ne mogu se uređivati niti brisati. Kliknite na dozvolu da biste vidjeli koje uloge i korisnici je imaju.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
-    <value>Korisnici s dozvolom</value>
+    <value>Korisnici s dopuštenjem</value>
   </data>
   <data name="role(s)" xml:space="preserve">
     <value>uloga(e)</value>

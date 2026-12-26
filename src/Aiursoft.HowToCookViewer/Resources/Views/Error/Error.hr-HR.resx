@@ -22,16 +22,16 @@
     <value>Natrag na početnu</value>
   </data>
   <data name="Error" xml:space="preserve">
-    <value>Greška</value>
+    <value>Pogreška</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>Ako smatrate da biste trebali imati pristup, obratite se svom sustavnom administratoru. Ili pokušajte odjaviti se i ponovno se prijaviti.</value>
+    <value>Ako smatrate da biste trebali imati pristup, obratite se svom sustavskom administratoru. Ili pokušajte odjaviti se i ponovno se prijaviti.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Provjerite URL i pokušajte ponovno. Ako smatrate da je u pitanju greška poslužitelja, kontaktirajte podršku.</value>
+    <value>Provjerite URL i pokušajte ponovno. Ako smatrate da se radi o grešci na poslužitelju, kontaktirajte podršku.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Provjerite svoj zahtjev i pokušajte ponovno. Ako smatrate da je došlo do greške na poslužitelju, obratite se podršci.</value>
+    <value>Provjerite svoj zahtjev i pokušajte ponovno. Ako smatrate da je ovo pogreška poslužitelja, kontaktirajte podršku.</value>
   </data>
   <data name="Please try again later or contact support if the problem persists." xml:space="preserve">
     <value>Pokušajte ponovno kasnije ili kontaktirajte podršku ako se problem nastavi.</value>

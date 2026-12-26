@@ -118,7 +118,7 @@
     <value>Property</value>
   </data>
   <data name="Protocol" xml:space="preserve">
-    <value>Protocol</value>
+    <value>Scheme</value>
   </data>
   <data name="Reloading page..." xml:space="preserve">
     <value>Reloading page...</value>

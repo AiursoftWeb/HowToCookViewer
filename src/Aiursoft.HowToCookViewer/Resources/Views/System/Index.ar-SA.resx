@@ -37,7 +37,7 @@
     <value>هل أنت متأكد أنك تريد إعادة تشغيل التطبيق؟ هذا الإجراء لا يمكن التراجع عنه وسيؤدي إلى إنهاء جميع الاتصالات النشطة.</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>هندسة وحدة المعالجة المركزية</value>
+    <value>بنية المعالج</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>أنوية وحدة المعالجة المركزية</value>
@@ -46,7 +46,7 @@
     <value>إلغاء</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>إغلاق</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>تأكيد إعادة تشغيل التطبيق</value>
@@ -73,13 +73,13 @@
     <value>البيئة</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>ذاكرة GC</value>
+    <value>ذاكرة وحدة تجميع القمامة</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
     <value>وضع جامع القمامة</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>عدد المقابض</value>
+    <value>عدد المقابض (Handles)</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>رأس</value>
@@ -103,7 +103,7 @@
     <value>الطريقة</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>الهجرة</value>
+    <value>الترحيل</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>المسار</value>
@@ -127,7 +127,7 @@
     <value>IP البعيد</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
-    <value>البورت البعيد</value>
+    <value>المنفذ البعيد</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
     <value>رؤوس HTTP للطلب</value>
@@ -175,7 +175,7 @@
     <value>عدد الخيوط</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>وقت التشغيل</value>
+    <value>مدة التشغيل</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>اسم المستخدم</value>

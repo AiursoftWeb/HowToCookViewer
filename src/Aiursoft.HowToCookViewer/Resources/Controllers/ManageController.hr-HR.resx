@@ -22,13 +22,13 @@
     <value>Podesavanje nadimka onemogućeno je od strane administratora.</value>
   </data>
   <data name="An error has occurred." xml:space="preserve">
-    <value>Došlo je do pogreške.</value>
+    <value>Došlo je do greške.</value>
   </data>
   <data name="Local password is disabled when OIDC authentication is enabled." xml:space="preserve">
     <value>Lokalna lozinka je onemogućena kada je OIDC autentifikacija omogućena.</value>
   </data>
   <data name="The file is not a valid image." xml:space="preserve">
-    <value>Datoteka nije valjana slika.</value>
+    <value>Datoteka nije ispravna slika.</value>
   </data>
   <data name="Your avatar has been saved." xml:space="preserve">
     <value>Vaš avatar je spremljen.</value>

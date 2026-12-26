@@ -28,7 +28,7 @@
     <value>Stellen Sie eine Frage zu Rezepten oder Kochen</value>
   </data>
   <data name="Ask about any recipe, ingredient, or cooking tip…" xml:space="preserve">
-    <value>Fragen Sie zu jedem Rezept, Zutaten oder Kochtipps…</value>
+    <value>Fragen Sie nach einem beliebigen Rezept, einer Zutat oder einem Kochtipp…</value>
   </data>
   <data name="Ask about this recipe or any dish…" xml:space="preserve">
     <value>Fragen Sie zu diesem Rezept oder einem beliebigen Gericht…</value>
@@ -40,7 +40,7 @@
     <value>Suche über Rezepte wird ausgeweitet…</value>
   </data>
   <data name="Connection interrupted. Reconnecting…" xml:space="preserve">
-    <value>Verbindung unterbrochen. Neustart…</value>
+    <value>Verbindung unterbrochen. Verbindung wird wiederhergestellt…</value>
   </data>
   <data name="Cooking Assistant" xml:space="preserve">
     <value>Kochassistent</value>
@@ -91,13 +91,13 @@
     <value>Rezept- &amp; Kochassistent</value>
   </data>
   <data name="Recommend an easy beginner-friendly dinner recipe" xml:space="preserve">
-    <value>Empfehlen Sie ein einfaches Anfänger-rezept für das Abendessen</value>
+    <value>Empfehlen Sie ein einfaches, anfängerfreundliches Abendessen-Rezept</value>
   </data>
   <data name="Remove conversation" xml:space="preserve">
     <value>Gespräch entfernen</value>
   </data>
   <data name="Reviewed recipes" xml:space="preserve">
-    <value>Prüfte Rezepte</value>
+    <value>Geprüfte Rezepte</value>
   </data>
   <data name="Search query" xml:space="preserve">
     <value>Suchanfrage</value>
@@ -148,7 +148,7 @@
     <value>Was kann ich mit Tomaten und Eiern kochen?</value>
   </data>
   <data name="What tips or common mistakes should I watch out for in this dish?" xml:space="preserve">
-    <value>Worauf sollte ich bei diesem Gericht achten, um Tipps und häufige Fehler zu vermeiden?</value>
+    <value>Welche Tipps oder häufigen Fehler sollte ich bei diesem Gericht beachten?</value>
   </data>
   <data name="turns" xml:space="preserve">
     <value>Runden</value>

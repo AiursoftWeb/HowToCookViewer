@@ -112,7 +112,7 @@
     <value>Automatiskt distribuera till Docker Swarm- eller Kubernetes-kluster.</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>Synkronisera OpenID-rullor automatiskt. Enad regelhantering.</value>
+    <value>Synkronisera OpenID-roller automatiskt. Enhetlig regelhantering.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Bakgrundsjobbshantering</value>
@@ -163,13 +163,13 @@
     <value>Inbyggd användarhantering</value>
   </data>
   <data name="Built-in administration panel" xml:space="preserve">
-    <value>Inbyggt administrationspanel</value>
+    <value>Inbyggd administrationspanel</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Avbryt</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Stäng</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Kommer med Docker-stöd för en förbättrad och konsekvent distribution.</value>
@@ -178,7 +178,7 @@
     <value>Levererar fullt Docker-stöd för förenklade, konsekventa och pålitliga distributioner.</value>
   </data>
   <data name="Comes with strict unit tests, making test-driven development easy." xml:space="preserve">
-    <value>Kommer med strikta enhetstester, vilket gör testdrivet utveckling enkelt.</value>
+    <value>Kommer med strikta enhetstester, vilket gör testdriven utveckling enkel.</value>
   </data>
   <data name="Community Driven" xml:space="preserve">
     <value>Gemenskapdriven</value>
@@ -196,7 +196,7 @@
     <value>Kompletta användarhandledningar på både engelska och kinesiska.</value>
   </data>
   <data name="Concise Docs" xml:space="preserve">
-    <value>Konsistenta dokument</value>
+    <value>Kortfattad dokumentation</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Konsistensvalidering</value>
@@ -214,10 +214,10 @@
     <value>Kärnrouting &amp; DI</value>
   </data>
   <data name="Coverage Report" xml:space="preserve">
-    <value>Övergripande rapport</value>
+    <value>Täckningsrapport</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
-    <value>Korsplattform</value>
+    <value>Plattformsoberoende</value>
   </data>
   <data name="Custom dev required" xml:space="preserve">
     <value>Anpassad utveckling krävs</value>
@@ -250,7 +250,7 @@
     <value>Skapad för alla, från nybörjare till experter.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Utvecklad för container-åldern. Innehåller förkonfigurerade CI/CD-pipelines för GitLab. Skicka kod, klara strikt lintering, automatiserat testning och distribuera till Docker Swarm eller Kubernetes automatiskt.</value>
+    <value>Utvecklad för containereran. Innehåller förkonfigurerade CI/CD-pipelines för GitLab. Skicka kod, klara strikt linting, kör automatiserade tester och distribuera till Docker Swarm eller Kubernetes automatiskt.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Utveckling &amp; Produktion</value>
@@ -280,7 +280,7 @@
     <value>Dynamiskt navigeringsfält</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Enkelt växla mellan databasleverantörer, inklusive SQLite, MySQL, SQL Server och en in-minnen-databas för testning.</value>
+    <value>Växla enkelt mellan databasleverantörer, inklusive SQLite, MySQL, SQL Server och en minnesdatabas för testning.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Enkelt växla mellan leverantörer som SQLite, MySQL, SQL Server och ett minnesbaserat databassystem för testning.</value>
@@ -289,7 +289,7 @@
     <value>Redigera på GitHub</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Skriv integrerationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulation av verkliga HTTP-begäranden.</value>
+    <value>Skriv integrationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulering av verkliga HTTP-begäranden.</value>
   </data>
   <data name="Enforced" xml:space="preserve">
     <value>Tvingad</value>
@@ -397,10 +397,10 @@
     <value>GitLab CI/CD Native</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>Global Scale</value>
+    <value>Global skala</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Gå global utan extra ansträngning.</value>
+    <value>Nå ut globalt utan extra ansträngning.</value>
   </data>
   <data name="Go to Vultr" xml:space="preserve">
     <value>Gå till Vultr</value>
@@ -442,7 +442,7 @@
     <value>HowToCook-infrastrukturen är värd på Vultr.</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Jag byggde Aiursoft Template eftersom jag var trött på att ställa in samma Auth, Log och CI/CD-pipelines för varje ny företagsprojekt. Det här är inte bara en mall; det är de kristalliserade bästa metoderna från år av högkonkurrensproduktionsmiljöer. Det låter mitt team hoppa över den tråkiga konfigurationen och direkt börja med affärslogik.</value>
+    <value>Jag byggde Aiursoft Template eftersom jag var trött på att konfigurera samma Auth-, Log- och CI/CD-pipelines för varje nytt företagsprojekt. Det här är inte bara en mall; det är den kristalliserade bästa praxisen från år av produktionsmiljöer med hög samtidighet. Det låter mitt team hoppa över den tråkiga konfigurationen och gå direkt till affärslogiken.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE-stöd</value>
@@ -460,7 +460,7 @@
     <value>Integrerad filhantering</value>
   </data>
   <data name="Intern Friendly" xml:space="preserve">
-    <value>Internvänligt</value>
+    <value>Praktikantvänligt</value>
   </data>
   <data name="Interoperability" xml:space="preserve">
     <value>Interoperabilitet</value>
@@ -565,7 +565,7 @@
     <value>Kräver plugins från tredjepart</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
-    <value>Ingen beroende på någon molnleverantör. Kör överallt, när som helst.</value>
+    <value>Inget beroende av någon molnleverantör. Kör överallt, när som helst.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -631,7 +631,7 @@
     <value>Rik på bilder</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
-    <value>Robust Integration Testing</value>
+    <value>Robust integrationstestning</value>
   </data>
   <data name="Runs without any internet connection required." xml:space="preserve">
     <value>Körs utan att internetanslutning krävs.</value>
@@ -655,22 +655,22 @@
     <value>Värd på egen server</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>Förskjut med självförtroende</value>
+    <value>Byt med tillförsikt</value>
   </data>
   <data name="Sign up today!" xml:space="preserve">
     <value>Registrera dig idag!</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
-    <value>Enkel &amp; Enkel</value>
+    <value>Enkelt &amp; smidigt</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>En container</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Smart Configuration Overrides</value>
+    <value>Smarta konfigurationsåsidosättningar</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Smart dark mode som anpassar sig efter användarens systeminställningar.</value>
+    <value>Smart mörkt läge som anpassar sig efter användarens systeminställningar.</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Smart mörkt läge som automatiskt anpassar sig efter användarens systeminställningar.</value>
@@ -703,16 +703,16 @@
     <value>Sluta koda standardkod.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
-    <value>Strikt linterregler</value>
+    <value>Strikta lint-regler</value>
   </data>
   <data name="Strict Unit Testing" xml:space="preserve">
     <value>Strikt enhetstestning</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
-    <value>Strikt lint-regler och noll varningar som standard.</value>
+    <value>Strikta lint-regler och noll varningar som standard.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
-    <value>Strikt linteringsregler med 0 varningar i standardprojektet.</value>
+    <value>Strikta lint-regler med 0 varningar i standardprojektet.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Strängt konsekvent lintering</value>
@@ -736,7 +736,7 @@
     <value>Filosofin</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>Den definitiva, testade .NET-fundamentet för företag. Från Auth till AI har vi löst de svåra delarna så att du inte behöver göra det.</value>
+    <value>Det definitiva, beprövade .NET-fundamentet för företag. Från Auth till AI har vi löst de svåra delarna så att du inte behöver göra det.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Navigeringsfältet anpassas automatiskt baserat på användarroller och behörigheter.</value>
@@ -757,7 +757,7 @@
     <value>Fält med tidszonstöd</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Tillit av produktionsklara applikationer inklusive AnduinOS, StatHub och Warp. Vi delar inte bara koden; vi kör hela vårt företag på den.</value>
+    <value>Betrodd av produktionsklara applikationer som AnduinOS, StatHub och Warp. Vi delar inte bara den här koden; vi driver hela vår verksamhet på den.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Enhetlig miljö</value>

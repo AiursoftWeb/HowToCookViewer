@@ -52,10 +52,10 @@
     <value>Редагувати цього користувача</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Ефективні дозволи</value>
+    <value>Дійсні дозволи</value>
   </data>
   <data name="Effective Permissions (from all roles)" xml:space="preserve">
-    <value>Ефективні дозволи (з усіх ролей)</value>
+    <value>Дійсні дозволи (з усіх ролей)</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>Електронна пошта</value>

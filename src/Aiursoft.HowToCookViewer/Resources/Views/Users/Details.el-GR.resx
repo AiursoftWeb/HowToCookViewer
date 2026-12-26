@@ -52,10 +52,10 @@
     <value>Επεξεργασία αυτού του χρήστη</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Αποτελεσματικά Δικαιώματα</value>
+    <value>Ενεργά Δικαιώματα</value>
   </data>
   <data name="Effective Permissions (from all roles)" xml:space="preserve">
-    <value>Αποτελεσματικά Δικαιώματα (από όλους τους ρόλους)</value>
+    <value>Ενεργά Δικαιώματα (από όλους τους ρόλους)</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>Email</value>
@@ -76,7 +76,7 @@
     <value>Αυτός ο χρήστης δεν έχει σχόλια.</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
-    <value>Αυτός ο χρήστης δεν έχει αποτελεσματικά δικαιώματα.</value>
+    <value>Αυτός ο χρήστης δεν έχει ενεργά δικαιώματα.</value>
   </data>
   <data name="This user has no favorites." xml:space="preserve">
     <value>Αυτός ο χρήστης δεν έχει αγαπημένα.</value>

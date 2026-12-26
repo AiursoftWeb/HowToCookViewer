@@ -88,7 +88,7 @@
     <value>正在停止目前的回合…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
-    <value>助理尚未設定。管理員必須設定 Recipe Agent Endpoint 和 Recipe Agent Model。</value>
+    <value>助理尚未設定。管理員必須設定「食譜代理端點」和「食譜代理模型」。</value>
   </data>
   <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
     <value>對話已過期或無法再存取。請開始新的對話。</value>

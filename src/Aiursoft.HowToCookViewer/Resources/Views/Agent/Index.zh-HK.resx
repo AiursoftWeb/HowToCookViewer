@@ -25,7 +25,7 @@
     <value>答案</value>
   </data>
   <data name="Ask a question about the indexed recipes, ingredients, or cooking tips. Answers include recipe references; verify details in the original recipes." xml:space="preserve">
-    <value>就已索引嘅食譜、食材或者烹飪技巧提問。答案會包括食譜參考；請喺原本食譜中核實詳情。</value>
+    <value>就已索引的食譜、食材或烹飪技巧提問。答案附有食譜參考；請於原始食譜中核實詳情。</value>
   </data>
   <data name="Ask the recipes" xml:space="preserve">
     <value>向食譜查詢</value>
@@ -43,7 +43,7 @@
     <value>訪客模式：每15分鐘最多可提問4次。</value>
   </data>
   <data name="Matching recipes" xml:space="preserve">
-    <value>符合嘅食譜</value>
+    <value>符合的食譜</value>
   </data>
   <data name="New conversation" xml:space="preserve">
     <value>新對話</value>
@@ -70,7 +70,7 @@
     <value>食譜搜尋正在等待批准</value>
   </data>
   <data name="Searching indexed recipes and tips" xml:space="preserve">
-    <value>搜尋已索引嘅食譜同貼士</value>
+    <value>正在搜尋已索引的食譜及貼士</value>
   </data>
   <data name="Searching recipes and preparing an answer…" xml:space="preserve">
     <value>正在搜尋食譜並準備回答…</value>
@@ -88,7 +88,7 @@
     <value>正在停止目前回合…</value>
   </data>
   <data name="The assistant is not configured. An administrator must configure the Recipe Agent Endpoint and Recipe Agent Model." xml:space="preserve">
-    <value>助理尚未設定。管理員必須設定 Recipe Agent Endpoint 及 Recipe Agent Model。</value>
+    <value>助理尚未設定。管理員必須設定「食譜智能體端點」及「食譜代理模型」。</value>
   </data>
   <data name="The conversation expired or is no longer accessible. Start a new conversation." xml:space="preserve">
     <value>對話已過期或無法再存取。請開始新的對話。</value>

@@ -43,7 +43,7 @@
     <value>어시스턴트가 바쁘거나 이미 진행 중인 질문이 있습니다. 잠시 후 다시 시도해 주세요.</value>
   </data>
   <data name="The assistant is busy right now. Please try again shortly, or sign in for priority access." xml:space="preserve">
-    <value>현재 어시스턴트가 바쁘습니다. 잠시 후 다시 시도하거나, 우선 접속을 위해 로그인하세요.</value>
+    <value>현재 어시스턴트가 바쁩니다. 잠시 후 다시 시도하거나, 우선 접속을 위해 로그인하세요.</value>
   </data>
   <data name="The assistant is not configured." xml:space="preserve">
     <value>어시스턴트가 구성되지 않았습니다.</value>

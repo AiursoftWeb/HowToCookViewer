@@ -37,7 +37,7 @@
     <value>Một nền tảng hiện đại, giàu tính năng và có khả năng mở rộng cao cho ứng dụng web tiếp theo của bạn.</value>
   </data>
   <data name="AI Driven Translation" xml:space="preserve">
-    <value>Dịch thuật do AI dẫn dắt</value>
+    <value>Dịch thuật bằng AI</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
     <value>Đọc được bởi AI</value>
@@ -169,7 +169,7 @@
     <value>Hủy</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Đóng</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Được tích hợp hỗ trợ Docker để triển khai đơn giản và nhất quán.</value>
@@ -232,7 +232,7 @@
     <value>Bảng điều khiển cho các tác vụ nền</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Tuần lễ 1 Tuân thủ &amp; Bảo mật.</value>
+    <value>Tuân thủ &amp; Bảo mật ngay từ Ngày đầu.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>Sẵn sàng từ Ngày 1</value>
@@ -295,7 +295,7 @@
     <value>Bắt buộc</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
-    <value>Rào cản chất lượng được thực thi</value>
+    <value>Cổng kiểm soát chất lượng bắt buộc</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
@@ -355,7 +355,7 @@
     <value>Miễn phí mãi mãi</value>
   </data>
   <data name="Free Software" xml:space="preserve">
-    <value>Phần mềm tự do</value>
+    <value>Phần mềm miễn phí</value>
   </data>
   <data name="Free for Commercial Use" xml:space="preserve">
     <value>Miễn phí sử dụng cho mục đích thương mại</value>
@@ -370,10 +370,10 @@
     <value>RBAC đầy đủ</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Toàn bộ Mở nguồn</value>
+    <value>Mã nguồn mở Full Stack</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
-    <value>Mở nguồn toàn bộ stack. Phần mềm hoàn toàn miễn phí, không có tính năng trả phí. Được xây dựng hoàn toàn dựa trên các chuẩn mở.</value>
+    <value>Mã nguồn mở toàn bộ stack. Phần mềm hoàn toàn miễn phí, không có tính năng trả phí. Được xây dựng hoàn toàn dựa trên các chuẩn mở.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
     <value>Hoàn toàn ngoại tuyến</value>
@@ -397,7 +397,7 @@
     <value>GitLab CI/CD Native</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>Thang toàn cầu</value>
+    <value>Quy mô toàn cầu</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Mở rộng toàn cầu mà không cần thêm nỗ lực</value>
@@ -538,7 +538,7 @@
     <value>Cần Laravel Sail</value>
   </data>
   <data name="Needs Medialibrary" xml:space="preserve">
-    <value>Cần thư viện phương tiện</value>
+    <value>Cần Medialibrary</value>
   </data>
   <data name="Needs Passport or similar" xml:space="preserve">
     <value>Cần Passport hoặc tương tự</value>
@@ -577,7 +577,7 @@
     <value>Khả năng hoạt động ngoại tuyến</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>Một Click Bắt Đầu</value>
+    <value>Bắt đầu chỉ với một cú nhấp</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
@@ -682,13 +682,13 @@
     <value>Phát hiện lỗi hoặc muốn cải thiện một công thức? Chỉnh sửa trực tiếp trên GitHub và giúp đỡ toàn bộ cộng đồng.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>OpenID tiêu chuẩn</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>Thực thi chuẩn. Chuyển đổi nhà cung cấp mà không cần biên dịch.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Bắt đầu Giao hàng Giá trị.</value>
+    <value>Bắt đầu Mang lại Giá trị.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Bắt đầu một dự án mới</value>
@@ -832,7 +832,7 @@
     <value>để có bất kỳ thắc mắc nào hoặc để báo cáo sự cố.</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
-    <value>là Phần mềm tự do</value>
+    <value>là Phần mềm miễn phí</value>
   </data>
 
 </root>

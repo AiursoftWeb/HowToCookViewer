@@ -31,7 +31,7 @@
     <value>Descripción</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Está configurado</value>
+    <value>Configurado</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>Se anula mediante la configuración</value>
@@ -52,7 +52,7 @@
     <value>Subcarpeta</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Se requiere el campo {0}.</value>
+    <value>El campo {0} es obligatorio.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Tipo</value>

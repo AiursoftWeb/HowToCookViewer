@@ -28,7 +28,7 @@
     <value>すべてのレシピ</value>
   </data>
   <data name="Anonymous" xml:space="preserve">
-    <value>Anonymous</value>
+    <value>匿名</value>
   </data>
   <data name="Are you sure you want to delete this comment and all its replies?" xml:space="preserve">
     <value>このコメントとそのすべての返信を削除してもよろしいですか？</value>
@@ -49,7 +49,7 @@
     <value>法的情報を表示するにはこちらをクリックしてください。</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>閉じる</value>
   </data>
   <data name="Comments" xml:space="preserve">
     <value>コメント</value>
@@ -79,13 +79,13 @@
     <value>エキスパート</value>
   </data>
   <data name="Favorite" xml:space="preserve">
-    <value>Favorite</value>
+    <value>お気に入り</value>
   </data>
   <data name="Favorited" xml:space="preserve">
-    <value>Favorited</value>
+    <value>お気に入り済み</value>
   </data>
   <data name="Hearty" xml:space="preserve">
-    <value>hearty</value>
+    <value>ボリューム満点</value>
   </data>
   <data name="Intermediate" xml:space="preserve">
     <value>中級</value>
@@ -94,13 +94,13 @@
     <value>最終更新:</value>
   </data>
   <data name="Light" xml:space="preserve">
-    <value>軽量</value>
+    <value>軽め</value>
   </data>
   <data name="Like" xml:space="preserve">
-    <value>Like</value>
+    <value>いいね</value>
   </data>
   <data name="Liked" xml:space="preserve">
-    <value>Liked</value>
+    <value>いいね済み</value>
   </data>
   <data name="Login to comment" xml:space="preserve">
     <value>コメントするにはログインしてください</value>
@@ -118,7 +118,7 @@
     <value>返信</value>
   </data>
   <data name="Reply to {0}..." xml:space="preserve">
-    <value>Reply to {0}...</value>
+    <value>{0} へ返信...</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>返信を送信</value>

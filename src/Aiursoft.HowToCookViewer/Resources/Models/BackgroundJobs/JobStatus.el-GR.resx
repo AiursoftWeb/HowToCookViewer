@@ -25,7 +25,7 @@
     <value>Απέτυχε</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Περίμενε</value>
+    <value>Σε αναμονή</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>Επεξεργασία</value>

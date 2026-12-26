@@ -31,7 +31,7 @@
     <value>Descrição</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Está configurado</value>
+    <value>Está Configurado</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
     <value>Substituído pela configuração</value>
@@ -40,7 +40,7 @@
     <value>Chave</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Tamanho máximo (MB)</value>
+    <value>Tamanho Máx. (MB)</value>
   </data>
   <data name="Max size in MB" xml:space="preserve">
     <value>Tamanho máximo em MB</value>
@@ -49,7 +49,7 @@
     <value>Nome</value>
   </data>
   <data name="Subfolder" xml:space="preserve">
-    <value>Subdirectório</value>
+    <value>Subpasta</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
     <value>O {0} é obrigatório.</value>

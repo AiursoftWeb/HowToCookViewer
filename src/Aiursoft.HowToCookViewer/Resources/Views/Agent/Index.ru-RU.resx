@@ -28,7 +28,7 @@
     <value>Задайте вопрос об индексированных рецептах, ингредиентах или кулинарных советах. Ответы содержат ссылки на рецепты; проверяйте детали в исходных рецептах.</value>
   </data>
   <data name="Ask the recipes" xml:space="preserve">
-    <value>Спросить у рецептов</value>
+    <value>Спросить о рецептах</value>
   </data>
   <data name="Assistant" xml:space="preserve">
     <value>Ассистент</value>

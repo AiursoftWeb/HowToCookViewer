@@ -46,7 +46,7 @@
     <value>Annulla</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Chiudi</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
     <value>Conferma Riavvio Applicazione</value>
@@ -79,7 +79,7 @@
     <value>Modalità GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Conteggio handle</value>
+    <value>Numero di handle</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Intestazione</value>

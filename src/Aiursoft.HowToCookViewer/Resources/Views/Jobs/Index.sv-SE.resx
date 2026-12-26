@@ -31,7 +31,7 @@
     <value>Avbruten</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Skapar testjobb i olika köer (15-30s sömn, 10% felrate). Jobb i olika köer körs parallellt.</value>
+    <value>Skapar testjobb i olika köer (15–30 s paus, 10 % felfrekvens). Jobb i olika köer körs parallellt.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Misslyckat</value>
@@ -49,7 +49,7 @@
     <value>Senast körd</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Övervaka och hantera bakgrundsjobbsköldar och deras utförandestatus.</value>
+    <value>Övervaka och hantera köer för bakgrundsjobb och deras körningsstatus.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
     <value>Övervaka och hantera köer för bakgrundsuppgifter. Starta vilken registrerad uppgift som helst manuellt eller låt schemaläggaren köra den automatiskt.</value>
@@ -82,10 +82,10 @@
     <value>Kö</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Queue Name</value>
+    <value>Könamn</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>köad vid</value>
+    <value>Köad kl.</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>Senaste körhistorik</value>

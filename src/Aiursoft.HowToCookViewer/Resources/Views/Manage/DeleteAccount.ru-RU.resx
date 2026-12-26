@@ -34,13 +34,13 @@
     <value>Отмена</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Зона риска</value>
+    <value>Опасная зона</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Удалить аккаунт</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Удалить данные учетной записи</value>
+    <value>Удалить данные аккаунта</value>
   </data>
   <data name="This action is irreversible. Everything associated with your account will be permanently removed:" xml:space="preserve">
     <value>Это действие необратимо. Вся информация, связанная с вашим аккаунтом, будет безвозвратно удалена:</value>

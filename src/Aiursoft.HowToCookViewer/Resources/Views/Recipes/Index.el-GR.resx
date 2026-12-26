@@ -25,7 +25,7 @@
     <value>Οποιοσδήποτε μπορεί ελεύθερα να προσθέσει ή να επεξεργαστεί συνταγές στο HowToCook — απλά κάντε fork του αποθετηρίου στο GitHub, κάντε τις αλλαγές σας και υποβάλετε ένα pull request. Η συνταγή σας θα είναι διαθέσιμη σε όλους!</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Κλείσιμο</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>Δυσκολία</value>
@@ -40,16 +40,16 @@
     <value>Δεν υπάρχουν ακόμη συνταγές. Η εργασία ευρετηρίασης στο παρασκήνιο μπορεί να εκτελείται ακόμη.</value>
   </data>
   <data name="Open Community Cookbook" xml:space="preserve">
-    <value>Ανοίξτε το Κοινοτικό Μαγειρικό Βιβλίο</value>
+    <value>Ανοιχτό Κοινοτικό Βιβλίο Συνταγών</value>
   </data>
   <data name="Random Recipe" xml:space="preserve">
     <value>Τυχαία Συνταγή</value>
   </data>
   <data name="Total {0} recipes" xml:space="preserve">
-    <value>Total {0} recipes</value>
+    <value>Σύνολο {0} συνταγές</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>Δοκιμάστε ξανά</value>
+    <value>Προσπάθησε ξανά</value>
   </data>
 
 </root>

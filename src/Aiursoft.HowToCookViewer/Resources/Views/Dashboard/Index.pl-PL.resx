@@ -55,7 +55,7 @@
     <value>Automatyczne, napędzane sztuczną inteligencją tłumaczenie na 28 języków dla globalnego zasięgu.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Automatyczna, oparta na AI tłumaczenie na 28 języków.</value>
+    <value>Automatyczne, oparte na AI tłumaczenie na 28 języków.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Przetwarzanie zadań w tle</value>
@@ -82,13 +82,13 @@
     <value>Weryfikacja spójności</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Twórz wyłączni w strefie czasowej UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w strefie czasowej użytkownika.</value>
+    <value>Twórz wyłącznie w strefie czasowej UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w lokalnej strefie czasowej użytkownika.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Przygotowane do wdrożenia z Dockerem</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Zaopatrzony w Docker do łatwego wdrożenia</value>
+    <value>Skonteneryzowany z Dockerem dla łatwego wdrożenia</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynamiczny pasek nawigacji</value>

@@ -34,13 +34,13 @@
     <value>キャンセル</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>危険領域</value>
+    <value>危険ゾーン</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>アカウントを削除</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>アカウントデータを削除</value>
+    <value>アカウントデータを削除する</value>
   </data>
   <data name="This action is irreversible. Everything associated with your account will be permanently removed:" xml:space="preserve">
     <value>この操作は取り消せません。アカウントに関連するすべてのデータが永久に削除されます：</value>

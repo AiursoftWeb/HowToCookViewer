@@ -22,7 +22,7 @@
     <value>Clique aqui para ver as informações legais.</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Fechar</value>
   </data>
   <data name="Community Content" xml:space="preserve">
     <value>Conteúdo da Comunidade</value>
@@ -37,7 +37,7 @@
     <value>Última atualização:</value>
   </data>
   <data name="The copyright of this tip belongs to the community and is released into the public domain under The Unlicense — free to use for any purpose without any restrictions." xml:space="preserve">
-    <value>A propriedade intelectual desta dica pertence à comunidade e é lançada ao domínio público sob a Licença Não-Obrigatória — livre para uso em qualquer finalidade, sem restrições.</value>
+    <value>Os direitos autorais desta dica pertencem à comunidade e são liberados em domínio público sob a licença The Unlicense — livre para uso em qualquer finalidade, sem restrições.</value>
   </data>
   <data name="breadcrumb" xml:space="preserve">
     <value>breadcrumb</value>

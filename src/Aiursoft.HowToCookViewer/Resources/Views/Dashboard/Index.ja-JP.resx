@@ -55,7 +55,7 @@
     <value>28言語への自動AI翻訳で、グローバルな展開を実現。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>自動、AI駆動の28言語への翻訳</value>
+    <value>28言語への自動AI翻訳。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>バックグラウンドジョブ処理</value>
@@ -82,7 +82,7 @@
     <value>整合性検証</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>UTCで専用に開発し、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
+    <value>開発はUTCのみで行い、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Docker化によるデプロイ</value>
@@ -130,7 +130,7 @@
     <value>モデルはデータ注釈に基づいて、クライアントおよびサーバーの両方で検証されます。</value>
   </data>
   <data name="Most Liked Recipes" xml:space="preserve">
-    <value>最もlikedなレシピ</value>
+    <value>最もいいねの多いレシピ</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>複数のデータベースプロバイダーサポート</value>
@@ -178,7 +178,7 @@
     <value>レシピを検索</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; recipes from HowToCook</value>
+    <value>HowToCook の &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; 件のレシピから検索</value>
   </data>
   <data name="Search based on AI (Vector Database)" xml:space="preserve">
     <value>AI（ベクターデータベース）による検索</value>
@@ -232,10 +232,10 @@
     <value>そして、今日新しい料理を発見しましょう。</value>
   </data>
   <data name="result for" xml:space="preserve">
-    <value>result for</value>
+    <value>件の検索結果：</value>
   </data>
   <data name="results for" xml:space="preserve">
-    <value>results for</value>
+    <value>件の検索結果：</value>
   </data>
   <data name="{0} recipes with photos" xml:space="preserve">
     <value>写真付きレシピ {0} 件</value>

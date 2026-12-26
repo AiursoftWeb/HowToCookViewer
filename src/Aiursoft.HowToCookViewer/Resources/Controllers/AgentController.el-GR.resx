@@ -40,7 +40,7 @@
     <value>Ο βοηθός δεν μπόρεσε να ολοκληρώσει αυτόν τον γύρο. Παρακαλώ προσπαθήστε ξανά ή ξεκινήστε μια νέα συνομιλία.</value>
   </data>
   <data name="The assistant is busy or you already have a question in progress. Please try again shortly." xml:space="preserve">
-    <value>Ο βοηθός είναι απασχολημένος ή έχετε ήδη μια ερώτηση σε εξέλιξη. Παρακαλώ δοκιμάστε ξανά shortly.</value>
+    <value>Ο βοηθός είναι απασχολημένος ή έχετε ήδη μια ερώτηση σε εξέλιξη. Παρακαλώ δοκιμάστε ξανά σύντομα.</value>
   </data>
   <data name="The assistant is busy right now. Please try again shortly, or sign in for priority access." xml:space="preserve">
     <value>Ο βοηθός είναι απασχολημένος αυτή τη στιγμή. Παρακαλώ δοκιμάστε ξανά σύντομα ή συνδεθείτε για προτεραιότητα πρόσβασης.</value>
@@ -52,7 +52,7 @@
     <value>Ο βοηθός έφτασε στο όριο βημάτων πριν ολοκληρώσει αυτή την απάντηση. Στείλτε ένα επιπλέον μήνυμα για να συνεχίσετε από την τρέχουσα συνομιλία.</value>
   </data>
   <data name="The indexed recipes and cooking tips do not provide enough evidence to answer this question. Please try asking about the available dishes, ingredients, or cooking tips." xml:space="preserve">
-    <value>Οι κατακεχωρυγημένες συνταγές και τα μαγειρικά tips δεν παρέχουν επαρκή στοιχεία για να απαντηθεί αυτή η ερώτηση. Προσπαθήστε να ρωτήσετε για τα διαθέσιμα πιάτα, τα υλικά ή τα μαγειρικά tips.</value>
+    <value>Οι ευρετηριασμένες συνταγές και οι συμβουλές μαγειρικής δεν παρέχουν επαρκή στοιχεία για να απαντηθεί αυτή η ερώτηση. Δοκιμάστε να ρωτήσετε για τα διαθέσιμα πιάτα, τα υλικά ή τις συμβουλές μαγειρικής.</value>
   </data>
   <data name="The request could not be started. Wait a moment or start a new conversation." xml:space="preserve">
     <value>Η αίτηση δεν μπόρεσε να ξεκινήσει. Περιμένετε μια στιγμή ή ξεκινήστε μια νέα συνομιλία.</value>

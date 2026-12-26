@@ -58,7 +58,7 @@
     <value>質問</value>
   </data>
   <data name="Ready for a follow-up question." xml:space="preserve">
-    <value>追加の質問を受け付け準備ができました。</value>
+    <value>追加の質問を受け付ける準備ができました。</value>
   </data>
   <data name="Recipe search completed" xml:space="preserve">
     <value>レシピ検索が完了しました</value>
@@ -76,7 +76,7 @@
     <value>レシピを検索して回答を作成中…</value>
   </data>
   <data name="Sign in" xml:space="preserve">
-    <value>サインイン</value>
+    <value>ログイン</value>
   </data>
   <data name="Sources" xml:space="preserve">
     <value>出典</value>

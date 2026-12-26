@@ -28,13 +28,13 @@
     <value>모든 레시피</value>
   </data>
   <data name="Anonymous" xml:space="preserve">
-    <value>Anonymous</value>
+    <value>익명</value>
   </data>
   <data name="Are you sure you want to delete this comment and all its replies?" xml:space="preserve">
-    <value>이 댓글과 모든 대화를 삭제하시겠습니까?</value>
+    <value>이 댓글과 모든 답글을 삭제하시겠습니까?</value>
   </data>
   <data name="Are you sure you want to delete this reply?" xml:space="preserve">
-    <value>이 댓글을 삭제하시겠습니까?</value>
+    <value>이 답글을 삭제하시겠습니까?</value>
   </data>
   <data name="Beginner" xml:space="preserve">
     <value>초보자</value>
@@ -49,7 +49,7 @@
     <value>법적 정보를 보려면 여기를 클릭하세요.</value>
   </data>
   <data name="Close" xml:space="preserve">
-    <value>Close</value>
+    <value>닫기</value>
   </data>
   <data name="Comments" xml:space="preserve">
     <value>댓글</value>
@@ -79,10 +79,10 @@
     <value>전문가</value>
   </data>
   <data name="Favorite" xml:space="preserve">
-    <value>Favorite</value>
+    <value>즐겨찾기</value>
   </data>
   <data name="Favorited" xml:space="preserve">
-    <value>Favorited</value>
+    <value>즐겨찾기됨</value>
   </data>
   <data name="Hearty" xml:space="preserve">
     <value>풍성한</value>
@@ -97,10 +97,10 @@
     <value>가벼운</value>
   </data>
   <data name="Like" xml:space="preserve">
-    <value>Like</value>
+    <value>좋아요</value>
   </data>
   <data name="Liked" xml:space="preserve">
-    <value>Liked</value>
+    <value>좋아요 완료</value>
   </data>
   <data name="Login to comment" xml:space="preserve">
     <value>댓글을 남기려면 로그인하세요</value>
@@ -118,7 +118,7 @@
     <value>답글</value>
   </data>
   <data name="Reply to {0}..." xml:space="preserve">
-    <value>Reply to {0}...</value>
+    <value>{0}님에게 답글 남기기...</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>답장 보내기</value>

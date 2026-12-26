@@ -31,7 +31,7 @@
     <value>Anonim Ajanı İzin Ver</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Kullanıcı Adını Ayarlamaya İzin Ver</value>
+    <value>Kullanıcının Takma Adını Değiştirmesine İzin Ver</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Kullanıcıların profil yönetimi sayfasında takma isimlerini ayarlamasına izin ver.</value>
@@ -58,10 +58,10 @@
     <value>Ana sayfada Vultr promosyon bannerını görüntüleyin.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Yanlış Seçim</value>
+    <value>Test Seçeneği</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Yanlış Numara</value>
+    <value>Test Sayısı</value>
   </data>
   <data name="Embedding API Token" xml:space="preserve">
     <value>Gömme API Jetonu</value>
@@ -102,8 +102,8 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Yerelleştirme Modeli</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
-    <value>Anlamsal (vektör tabanlı) tarif arama için ana anahtar. Etkinleştirildiğinde ve tüm bağımlılıklar yapılandırıldığında, arama sonuçları yeşil bir \&quot;Yapay Zeka (Vektör Veritabanı) Tabanlı Arama\&quot; rozeti gösterir ve gömme modeli aracılığıyla kosinüs benzerliği sıralaması kullanır. Devre dışı bırakıldığında veya bağımlılıklar eksik olduğunda, arama rozet olmadan anahtar kelime eşlemesine sessizce düşer. Gömme Ollama Örneği (yedekleme olarak OpenAI Sohbet Uç Noktası) ve Gömme Modeli gerektirir.</value>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>Anlamsal (vektör tabanlı) tarif arama için ana anahtar. Etkinleştirildiğinde ve tüm bağımlılıklar yapılandırıldığında, arama sonuçları yeşil bir &quot;Yapay Zeka (Vektör Veritabanı) Tabanlı Arama&quot; rozeti gösterir ve gömme modeli aracılığıyla kosinüs benzerliği sıralaması kullanır. Devre dışı bırakıldığında veya bağımlılıklar eksik olduğunda, arama rozet olmadan anahtar kelime eşlemesine sessizce düşer. Gömme Ollama Örneği (yedekleme olarak OpenAI Sohbet Uç Noktası) ve Gömme Modeli gerektirir.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Kullanıcı Başına Günde Maksimum Yorum Sayısı</value>
@@ -169,7 +169,7 @@
     <value>HowToCook tariflerini senkronize etmek için Git depo URL&apos;si.</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Çin ana karasında kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
+    <value>Çin ana karasındaki kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
   </data>
   <data name="The LLM model name used for recipe translation and ingredient extraction, e.g. qwen3.5:27b-q8_0. Must be available at the OpenAI Chat Endpoint above. Unrelated to embedding/vector search." xml:space="preserve">
     <value>Tarif çevirisi ve malzeme çıkarma için kullanılan LLM model adı, örn. qwen3.5:27b-q8_0. Yukarıdaki OpenAI Sohbet Uç Noktasında mevcut olmalıdır. Gömme/vektör aramasıyla ilgisi yoktur.</value>
@@ -226,7 +226,7 @@
     <value>Bir kullanıcının günde gönderebileceği maksimum yorum sayısı.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Frontende görüntülenen proje adı.</value>
+    <value>Frontend'de görüntülenen proje adı.</value>
   </data>
   <data name="Use AI Search" xml:space="preserve">
     <value>AI Aramasını Kullan</value>

@@ -55,7 +55,7 @@
     <value>Rollen mit dieser Berechtigung</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Die folgenden Rollen wurde diese Berechtigung erteilt.</value>
+    <value>Den folgenden Rollen wurde diese Berechtigung erteilt.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
     <value>Die folgenden Benutzer haben diese Berechtigung durch ihre Rollenzugehörigkeiten.</value>

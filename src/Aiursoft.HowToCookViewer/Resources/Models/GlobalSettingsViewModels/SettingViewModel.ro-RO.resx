@@ -34,7 +34,7 @@
     <value>Este configurat</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
-    <value>Este anulat de configurare</value>
+    <value>Este suprascris de configurare</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Cheie</value>
@@ -52,7 +52,7 @@
     <value>Subdirector</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Câmpul {0} este obligatoriu.</value>
+    <value>{0} este obligatoriu.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Tip</value>

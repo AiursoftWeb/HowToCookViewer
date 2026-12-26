@@ -25,7 +25,7 @@
     <value>Todas as Receitas</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>Aquáticos</value>
+    <value>Frutos do mar</value>
   </data>
   <data name="Breakfast" xml:space="preserve">
     <value>Café da Manhã</value>
@@ -52,7 +52,7 @@
     <value>Calorias Estimadas</value>
   </data>
   <data name="Highest Calories" xml:space="preserve">
-    <value>Maior Calorias</value>
+    <value>Mais Calorias</value>
   </data>
   <data name="Images" xml:space="preserve">
     <value>Imagens</value>
@@ -70,7 +70,7 @@
     <value>Menos Curtidos</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
-    <value>Menor Calorias</value>
+    <value>Menos Calorias</value>
   </data>
   <data name="Meat Dishes" xml:space="preserve">
     <value>Pratos de Carne</value>
@@ -85,7 +85,7 @@
     <value>Mais curtidos</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
-    <value>Semi-acabado</value>
+    <value>Semiprontos</value>
   </data>
   <data name="Soups" xml:space="preserve">
     <value>Sopas</value>
@@ -100,7 +100,7 @@
     <value>Modelos</value>
   </data>
   <data name="Vegetable Dishes" xml:space="preserve">
-    <value>Pratos Vegetais</value>
+    <value>Pratos com Legumes e Verduras</value>
   </data>
 
 </root>

@@ -40,7 +40,7 @@
     <value>Anahtar</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Maksimum Boyut (MB)</value>
+    <value>Maks. Boyut (MB)</value>
   </data>
   <data name="Max size in MB" xml:space="preserve">
     <value>MB cinsinden maksimum boyut</value>
@@ -52,7 +52,7 @@
     <value>Alt klasör</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} alanı zorunludur.</value>
+    <value>{0} zorunludur.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Tip</value>

@@ -97,7 +97,7 @@
     <value>自動角色同步</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>自動時間區處理</value>
+    <value>自動時區處理</value>
   </data>
   <data name="Automatic UTC/Local conversion" xml:space="preserve">
     <value>自動 UTC/當地時間轉換</value>
@@ -112,7 +112,7 @@
     <value>自動部署至 Docker Swarm 或 Kubernetes 群集。</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>自動同步 OpenID 權限。統一規則管理。</value>
+    <value>自動同步 OpenID 角色。統一規則管理。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>背景工作處理</value>
@@ -136,7 +136,7 @@
     <value>瀏覽最受社群歡迎的食譜。</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>一次建置，随处執行。完全容器化架構。</value>
+    <value>一次建置，隨處執行。完全容器化架構。</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>打造你的下一個大事業，</value>
@@ -193,7 +193,7 @@
     <value>完整說明文件</value>
   </data>
   <data name="Comprehensive usage tutorials in both English and Chinese." xml:space="preserve">
-    <value>完整的中英文使用教學</value>
+    <value>完整的中英文使用教學。</value>
   </data>
   <data name="Concise Docs" xml:space="preserve">
     <value>簡明文件</value>
@@ -244,7 +244,7 @@
     <value>與 DotLang AI 深度整合</value>
   </data>
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
-    <value>預設 SQLite 資料庫，無需設定</value>
+    <value>預設 SQLite 資料庫，無需設定。</value>
   </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>為所有人設計，從新手到專家皆適用。</value>
@@ -259,7 +259,7 @@
     <value>DevOps 原生</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>專注於 UTC 進行開發，而系統會自動將日期轉換並顯示為使用者的本地時間區。</value>
+    <value>全程以 UTC 進行開發，而系統會自動將日期轉換並顯示為使用者的本地時區。</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>開發者體驗</value>
@@ -370,10 +370,10 @@
     <value>完整 RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>全棧開源</value>
+    <value>全端開源</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
-    <value>全棧開源。完全免費軟體，無付費功能。完全基於開放標準建構。</value>
+    <value>全端開源。完全免費軟體，無付費功能。完全基於開放標準建構。</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
     <value>完全離線</value>
@@ -484,7 +484,7 @@
     <value>喜歡、收藏並評論您喜愛的食譜。與社群分享您的烹飪經驗。</value>
   </data>
   <data name="Lint Check" xml:space="preserve">
-    <value>Lint Check</value>
+    <value>Lint 檢查</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
     <value>MIT 授權</value>
@@ -577,7 +577,7 @@
     <value>離線可用</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>一键啟動</value>
+    <value>一鍵啟動</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>開放原始碼</value>
@@ -598,7 +598,7 @@
     <value>強大的搜尋功能</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>為 GitLab 特別預設的 CI/CD 管線</value>
+    <value>專為 GitLab 預先設定的 CI/CD 管線。</value>
   </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>預先配置並經過測試</value>
@@ -709,7 +709,7 @@
     <value>嚴格單元測試</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
-    <value>嚴格的語法檢查規則與預設零警告</value>
+    <value>嚴格的語法檢查規則與預設零警告。</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>嚴格的程式碼檢查規則，預設專案中無警告。</value>
@@ -757,7 +757,7 @@
     <value>時區感知欄位</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>由包括 AnduinOS、StatHub 和 Warp 在內的生產級應用程式所信賴。我們不僅分享這段程式碼；我們整個事業都建立在這之上。</value>
+    <value>深受 AnduinOS、StatHub 和 Warp 等生產級應用程式信賴。我們不僅分享這段程式碼，整個業務更完全運行於其上。</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>統一環境</value>
@@ -820,7 +820,7 @@
     <value>零設定</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
-    <value>零容忍代碼檢查</value>
+    <value>零容忍程式碼檢查</value>
   </data>
   <data name="a provider of top-tier hosting services" xml:space="preserve">
     <value>頂級主機服務供應商</value>

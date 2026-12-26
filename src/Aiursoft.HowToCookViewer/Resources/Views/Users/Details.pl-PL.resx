@@ -76,7 +76,7 @@
     <value>Ten użytkownik nie ma żadnych komentarzy.</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
-    <value>Ten użytkownik nie ma żadnych skutecznych uprawnień.</value>
+    <value>Ten użytkownik nie ma żadnych obowiązujących uprawnień.</value>
   </data>
   <data name="This user has no favorites." xml:space="preserve">
     <value>Ten użytkownik nie ma ulubionych.</value>

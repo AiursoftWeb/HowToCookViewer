@@ -22,10 +22,10 @@
     <value>Akcije</value>
   </data>
   <data name="Configured" xml:space="preserve">
-    <value>Podešeno</value>
+    <value>Konfigurirano</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Podešeno - unesite novu vrijednost za zamjenu</value>
+    <value>Konfigurirano - unesite novu vrijednost za zamjenu</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Opis</value>
@@ -34,16 +34,16 @@
     <value>Onemogućeno</value>
   </data>
   <data name="Enabled" xml:space="preserve">
-    <value>Uključeno</value>
+    <value>Omogućeno</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
     <value>Unesite tajnu</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Upravljajte globalnim postavkama aplikacije. Prekidači konfiguracije su samo za čitanje.</value>
+    <value>Upravljajte globalnim postavkama aplikacije. Izvori nadjačavanja konfiguracije su samo za čitanje.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Nije konfigurirano</value>
@@ -70,7 +70,7 @@
     <value>Vrijednost</value>
   </data>
   <data name="View Current File" xml:space="preserve">
-    <value>Prikaži trenutnu datoteku</value>
+    <value>Pogledaj trenutnu datoteku</value>
   </data>
 
 </root>

@@ -22,19 +22,19 @@
     <value>Посилання на головну сторінку бренду.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Прикладний вибір для тестування.</value>
+    <value>Фіктивний варіант вибору для тестування.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Псевдонімне число для тестування.</value>
+    <value>Фіктивне число для тестування.</value>
   </data>
   <data name="Allow Anonymous Agent" xml:space="preserve">
     <value>Дозволити анонімного агента</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Дозволити користувачеві змінювати прізвисько</value>
+    <value>Дозволити користувачеві змінювати нікнейм</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Дозволити користувачам змінювати свій прізвисько на сторінці керування профілем.</value>
+    <value>Дозволити користувачам змінювати свій нікнейм на сторінці керування профілем.</value>
   </data>
   <data name="Allow visitors who are not signed in to use the Recipe Assistant with stricter rate limits (up to 4 questions per 15 minutes per IP and a site-wide anonymous budget)." xml:space="preserve">
     <value>Дозволити відвідувачам, які не ввійшли в систему, користуватися Асистентом рецептів із суворішими обмеженнями частоти (не більше 4 запитів на 15 хвилин на IP-адресу та загальний анонімний ліміт на весь сайт).</value>
@@ -58,10 +58,10 @@
     <value>Показати банер акції Vultr на головній сторінці.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Спростована вибірка</value>
+    <value>Фіктивний вибір</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Псевдонім</value>
+    <value>Фіктивне число</value>
   </data>
   <data name="Embedding API Token" xml:space="preserve">
     <value>Токен API для вбудовування</value>
@@ -102,7 +102,7 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Модель локалізації</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
     <value>Головний перемикач для семантичного (на основі векторів) пошуку рецептів. Якщо увімкнено та всі залежності налаштовано, результати пошуку відображатимуть зелений значок «Пошук на основі ШІ (Векторна база даних)» та використовуватимуть ранжування за косинусною подібністю через модель вбудовування. Якщо вимкнено або якщо залежності відсутні, пошук мовчки повертається до пошуку за ключовими словами без значка. Потребує екземпляра Ollama для вбудовування (або кінцевої точки чату OpenAI як резервного варіанту) та моделі вбудовування.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">

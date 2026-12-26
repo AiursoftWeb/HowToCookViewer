@@ -52,7 +52,7 @@
     <value>Monitore e gerencie filas de tarefas em segundo plano e seu status de execução.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitore e gerencie filas de jobs em segundo plano. Dispare qualquer job registrado manualmente ou deixe o scheduler executá-lo automaticamente.</value>
+    <value>Monitore e gerencie filas de trabalhos em segundo plano. Dispare qualquer trabalho registrado manualmente ou deixe o agendador executá-lo automaticamente.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Nunca executado</value>
@@ -64,7 +64,7 @@
     <value>Novo Trabalho B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>Nenhum trabalho de fundo foi registrado. Adicione trabalhos usando services.AddBackgroundJob&lt;TJob&gt;() no Startup.cs.</value>
+    <value>Nenhum trabalho em segundo plano foi registrado. Adicione trabalhos usando services.AddBackgroundJob&lt;TJob&gt;() no Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>Nenhum trabalho</value>

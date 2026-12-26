@@ -40,10 +40,10 @@
     <value>Staart bezoekers die niet zijn ingelogd toe de Receptassistent te gebruiken met strengere tariefbeperkingen (maximaal 4 vragen per 15 minuten per IP en een sitebreed anoniem budget).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand Home URL</value>
+    <value>Merk-startpagina-URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
-    <value>Merkenaam</value>
+    <value>Merknaam</value>
   </data>
   <data name="Comma-separated BCP-47 language codes to translate recipes into, e.g. en-US,ja-JP,ko-KR,fr-FR" xml:space="preserve">
     <value>Komma-gescheiden BCP-47-taalcodes om recepten in te vertalen, bijv. en-US,ja-JP,ko-KR,fr-FR</value>
@@ -58,10 +58,10 @@
     <value>Toon de Vultr-promotiebanner op de homepage.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Standaard Keuze</value>
+    <value>Dummykeuze</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Standaardnummer</value>
+    <value>Dummygetal</value>
   </data>
   <data name="Embedding API Token" xml:space="preserve">
     <value>Embedding API-token</value>
@@ -102,8 +102,8 @@
   <data name="Localization Model" xml:space="preserve">
     <value>Lokalisatiemodel</value>
   </data>
-  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green \&quot;Search based on AI (Vector Database)\&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
-    <value>Hoofdschakelaar voor semantische (vectorgebaseerde) receptzoekopdrachten. Wanneer ingeschakeld en alle afhankelijkheden zijn geconfigureerd, tonen zoekresultaten een groen badge \&quot;Zoeken op basis van AI (Vector Database)\&quot; en gebruiken ze cosine-achtigheid rangschikking via het inbeddingsmodel. Wanneer uitgeschakeld, of wanneer afhankelijkheden ontbreken, valt de zoekopdracht stil terug op trefwoordmatching zonder het badge. Vereist Embedding Ollama Instance (of OpenAI Chat Endpoint als fallback) en Embedding Model.</value>
+  <data name="Master switch for semantic (vector-based) recipe search. When enabled and all dependencies are configured, search results display a green &quot;Search based on AI (Vector Database)&quot; badge and use cosine similarity ranking via the embedding model. When disabled, or when dependencies are missing, search silently falls back to keyword matching without the badge. Requires Embedding Ollama Instance (or OpenAI Chat Endpoint as fallback) and Embedding Model." xml:space="preserve">
+    <value>Hoofdschakelaar voor semantische (vectorgebaseerde) receptzoekopdrachten. Wanneer ingeschakeld en alle afhankelijkheden zijn geconfigureerd, tonen zoekresultaten een groen badge &quot;Zoeken op basis van AI (Vector Database)&quot; en gebruiken ze cosine-achtigheid rangschikking via het inbeddingsmodel. Wanneer uitgeschakeld, of wanneer afhankelijkheden ontbreken, valt de zoekopdracht stil terug op trefwoordmatching zonder het badge. Vereist Embedding Ollama Instance (of OpenAI Chat Endpoint als fallback) en Embedding Model.</value>
   </data>
   <data name="Max Comments Per Day Per User" xml:space="preserve">
     <value>Maximaal aantal opmerkingen per dag per gebruiker</value>

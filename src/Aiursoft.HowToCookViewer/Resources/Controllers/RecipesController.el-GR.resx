@@ -25,7 +25,7 @@
     <value>Όλες οι Συνταγές</value>
   </data>
   <data name="Aquatic" xml:space="preserve">
-    <value>Υδρόβια</value>
+    <value>Θαλασσινά</value>
   </data>
   <data name="Breakfast" xml:space="preserve">
     <value>Πρωινό</value>
@@ -61,13 +61,13 @@
     <value>Υλικά και Εξοπλισμός</value>
   </data>
   <data name="Least Commented" xml:space="preserve">
-    <value>Ελάχιστες Σχόλια</value>
+    <value>Λιγότερα Σχόλια</value>
   </data>
   <data name="Least Favorited" xml:space="preserve">
     <value>Τελευταίο σε δημοτικότητα</value>
   </data>
   <data name="Least Liked" xml:space="preserve">
-    <value>Λιγότερες Αγαπήσεις</value>
+    <value>Λιγότερα «Μου αρέσει»</value>
   </data>
   <data name="Lowest Calories" xml:space="preserve">
     <value>Χαμηλότερες Θερμίδες</value>
@@ -76,7 +76,7 @@
     <value>Κρέατα</value>
   </data>
   <data name="Most Commented" xml:space="preserve">
-    <value>Τα περισσότερα σχολιά</value>
+    <value>Περισσότερα Σχόλια</value>
   </data>
   <data name="Most Favorited" xml:space="preserve">
     <value>Τα πιο αγαπημένα</value>
@@ -85,7 +85,7 @@
     <value>Τα πιο δημοφιλή</value>
   </data>
   <data name="Semi-finished" xml:space="preserve">
-    <value>Ημιτελή</value>
+    <value>Ημικατεργασμένα</value>
   </data>
   <data name="Soups" xml:space="preserve">
     <value>Σούπες</value>
