@@ -230,8 +230,15 @@
         }
 
         function autoResizeTextarea() {
-            input.style.height = 'auto';
-            input.style.height = `${Math.min(input.scrollHeight, 108)}px`;
+            if (!input.value) {
+                input.style.height = '';
+                input.style.overflowY = 'hidden';
+            } else {
+                input.style.height = 'auto';
+                const nextHeight = Math.min(input.scrollHeight, 108);
+                input.style.height = `${nextHeight}px`;
+                input.style.overflowY = input.scrollHeight > 108 ? 'auto' : 'hidden';
+            }
             updateSendDisabled();
         }
 
