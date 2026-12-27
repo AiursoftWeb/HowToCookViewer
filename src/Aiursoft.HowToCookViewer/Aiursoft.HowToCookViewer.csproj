@@ -17,7 +17,7 @@
     <PackageReference Include="Aiursoft.AgentKit.AgentRunner" Version="10.2.0" />
     <PackageReference Include="Aiursoft.ClickhouseLoggerProvider" Version="10.0.32" />
     <PackageReference Include="Aiursoft.DbTools.Switchable" Version="10.0.33" />
-    <PackageReference Include="Aiursoft.Dotlang.AspNetTranslate" Version="10.0.113" />
+    <PackageReference Include="Aiursoft.Dotlang.AspNetTranslate" Version="10.0.117" />
     <PackageReference Include="Aiursoft.GitRunner" Version="10.0.50" />
     <PackageReference Include="Aiursoft.Scanner" Version="10.0.17" />
     <PackageReference Include="Aiursoft.UiStack" Version="10.1.8" />
