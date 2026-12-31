@@ -12,6 +12,7 @@ namespace Aiursoft.HowToCookViewer.Controllers;
 [LimitPerMin]
 public class CultureController(IStringLocalizer<CultureController> localizer) : ControllerBase
 {
+    [HttpPost]
     public IActionResult Set(string culture, string returnUrl)
     {
         if (string.IsNullOrEmpty(culture))
